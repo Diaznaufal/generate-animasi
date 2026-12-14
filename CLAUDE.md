@@ -2,6 +2,32 @@
 
 Repository produksi video animasi dua channel, The Architales (arsitektur, rekayasa, sejarah bangunan) dan Negeri Dongeng (kisah hidup sehari-hari), format vertikal (1080x1920 9:16 Shorts / TikTok / Reels @ 30 FPS) berbasis Remotion, React, dan Dual-Engine AI TTS (powered by Hybrid Harness Engineering + `ai-memory`). Sistem produksi (gate, style library, motion-kit, skill) mengikuti repo Animation Video; niche dan channel milik repo ini sendiri.
 
+## Video Baru: Wajib Baca Dulu
+
+Berlaku untuk setiap agent (Claude, Codex, Gemini) di setiap mesin, terutama setelah `git pull`.
+
+**Kata lama di prompt hanya menunjuk channel, bukan tampilan:**
+
+| Kata di prompt | Artinya |
+|---|---|
+| `timeforge`, `.timeforge`, `time forge` | channel The Architales (`output/the-architales/`) |
+| `dedaun`, `dedaun sore` | channel Negeri Dongeng (`output/negeri-dongeng/`) |
+
+Skill lama (`timeforge-2d-short`, `timeforge-qa`, `timeforge-style`, `dedaun-2d-short`, `channel-atm`, `animation-director`, `viral-3d-explainer`) sudah dihapus. Jangan mencarinya, dan jangan meniru gayanya. Contoh: prompt "Angkor Wat ... .timeforge" artinya video baru The Architales lewat `motion-new-video`, dengan tampilan channel sekarang.
+
+**Selalu:**
+1. Jalankan skill `motion-new-video`. Buat project baru di `output/<channel>/<slug>/`, dengan `<slug>` huruf kecil dan tanda hubung (contoh `angkor-wat`).
+2. Lewati 6 gate secara berurutan. Berhenti di setiap gate dan tunggu persetujuan user. Kalau user menjawab "approve all", pakai default di `channel-defaults.json`.
+3. Ambil komponen dari `motion-video-plugin/motion-kit/` sesuai `motion-remotion-bridge` (`sync-motion-kit.mjs`, salin file kit). Adegan ditulis baru dari storyboard video itu sendiri.
+
+**Jangan pernah:**
+- Menambah komposisi baru ke `output/*/_legacy/` (misalnya `AngkorWatExplainer.tsx`), atau meniru pola `<Topik>Explainer.tsx`, `components/timeforge/`, Stickman atau ParchmentBg dari folder itu.
+- Menyalin `tes-edge-15s`, `tes-edge-15s-3d` atau `_look-reference` lalu hanya mengganti teks dan topiknya. Ketiganya video tes atau contoh; adegannya dibuat untuk topik lain. Boleh dibaca sebagai acuan tampilan dan cara memakai kit.
+- Memakai `references/channel-profiles/` (TimeForge, Dedaun Sore) sebagai acuan tampilan. Isinya hanya data riset.
+- Melompati gate, atau menulis kode Remotion sebelum Gate 5 disetujui.
+
+Kalau `./init.sh` memperingatkan ada skill lama di `.claude/skills/` atau `~/.claude/skills/`, hapus folder itu sebelum membuat video. Skill di luar repo tidak ikut terhapus oleh `git pull` dan tetap bisa dijalankan.
+
 ## Startup Workflow
 
 Before writing code or producing a video:

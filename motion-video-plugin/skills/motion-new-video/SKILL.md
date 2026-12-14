@@ -29,6 +29,7 @@ Every new video project MUST pass through these sequential approval checkpoints:
 ## Execution Pipeline
 
 ### Stage 1: Creative Development
+0. Old channel words in the prompt name the channel only: `timeforge` means `the-architales`, `dedaun` means `negeri-dongeng`. They never mean the old look. Never add a composition to `output/*/_legacy/`, and never copy `tes-edge-15s`, `tes-edge-15s-3d` or `_look-reference` and only swap the topic. Write each video's scenes from its own storyboard, using `motion-kit` (see CLAUDE.md, "Video Baru: Wajib Baca Dulu").
 1. Confirm the channel, then create the project at `output/<channel-slug>/<project-slug>/` with a `.motion/` folder. Never create a project directly under `output/`. Link secrets with `ln -s ../../../.env.local .env.local`.
 2. Activate `motion-brainstorming`.
 3. **STOP at Gate 1:** Write and approve `.motion/creative-brief.md`.

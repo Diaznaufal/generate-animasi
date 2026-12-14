@@ -28,6 +28,25 @@ for dir in motion-video-plugin/skills/*/; do
 done
 echo "Skills in sync."
 
+echo "=== Old-skill check (removed TimeForge/Dedaun skills) ==="
+OLD_SKILLS="timeforge-2d-short timeforge-qa timeforge-style dedaun-2d-short channel-atm animation-director viral-3d-explainer"
+stale=""
+for name in $OLD_SKILLS; do
+  for base in ".claude/skills" "$HOME/.claude/skills" "$HOME/.agents/skills" "$HOME/.codex/skills" "$HOME/.gemini/skills"; do
+    [ -e "$base/$name" ] && stale="$stale $base/$name"
+  done
+done
+for dir in .claude/skills/*/; do
+  name="$(basename "$dir")"
+  [ -n "$(git ls-files ".claude/skills/$name" | head -1)" ] || stale="$stale .claude/skills/$name(untracked)"
+done
+if [ -n "$stale" ]; then
+  echo "Old or untracked skills found. They make agents copy the old TimeForge/Dedaun look. Delete them:"
+  for s in $stale; do echo "  $s"; done
+  exit 1
+fi
+echo "No old skills."
+
 echo "=== Verification Complete ==="
 echo ""
 echo "Next steps:"
