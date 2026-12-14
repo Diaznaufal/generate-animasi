@@ -172,7 +172,7 @@ const cam = depthCameraAt(KEYS, frame, { drift: 3, impacts });
 - Label/sparkle di atas stage: `projectPoint(cam, x, y, k, anchor)` dengan `k` bidang subjeknya. Benda yang pindah bidang (piring dari rak dinding ke tangan): `reproject`.
 - Hidup terus: `Birds`, `Motes`, `Sway` (pelepah, tirai, lampu gantung), `Flame`, `flicker`, `twinkle`.
 - Isi 9:16: bidang foreground punya pita lantai dekat dan benda di bawah, jadi sepertiga bawah tidak kosong; jaga di luar zona kartu dan pita caption.
-- Contoh 2D channel ini: `output/the-architales/benteng-buton`.
+- Contoh 2D channel ini: `output/the-architales/tes-edge-15s` (baca saja, jangan disalin).
 
 ## Tekstur buku cerita (`cinema/Texture.tsx`, semua channel, default)
 
@@ -185,7 +185,7 @@ Permukaan set diberi tekstur SVG yang deterministik: tidak bergantung frame (tid
 - `<GrassTuft x y fill stroke sway />`: rumput besar di foreground, helai terpisah dengan urat tengah terang, bayangan di pangkal dan ujung, dan warna tiap helai sedikit beda.
 - `Rough` (displacement) ada tetapi mati: di 1080p tepinya bergerigi dan render 2-2,5x lebih lama. `PaperGrain` (layar penuh) hanya untuk scene kartu tanpa tokoh, karena ikut menutup wajah.
 - Jangan pernah membungkus caption, badge, kartu, teks, tokoh, atau wajah. Biaya: sekitar 30% lebih lama per frame (26 s jadi 34 s untuk 60 frame di pilot pertama).
-- Contoh 2D channel ini: `output/the-architales/benteng-buton`.
+- Contoh 2D channel ini: `output/the-architales/tes-edge-15s` (baca saja, jangan disalin).
 
 ## Caption Narasi (`<NarrationCaptions>`)
 

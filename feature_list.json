@@ -1,8 +1,8 @@
 {
   "active_context": {
     "current_feature_id": "feat-002",
-    "last_updated": "2026-12-12",
-    "summary": "12 Dec (feat-001): repo ported to the Animation Video production system (motion-video-plugin, motion-* skills, 6 gates, style library, motion-kit with 2D stage and 3D POV, regional costumes). Merged Diaz's main (8ca0a74, 163 videos) and split into two channels, the-architales and negeri-dongeng, both with the Akal dan Otak look; the old videos live unchanged in output/<channel>/_legacy/. Branch feat/motion-system-port, PR to Diaznaufal/generate-animasi.",
+    "last_updated": "2026-12-14",
+    "summary": "14 Dec: Diaz's agent built AngkorWatExplainer from a prompt ending in '.timeforge' and copied old patterns (_legacy <Topic>Explainer.tsx, tes-edge-15s), so the look differed. Added guardrails: CLAUDE.md 'Video Baru: Wajib Baca Dulu' (old words = channel only, never copy _legacy/tes-edge/_look-reference), motion-new-video step 0, init.sh old-skill check, fixed dead benteng-buton references, disabled direct ElevenLabs in _legacy voiceover scripts (init.sh was failing on main). 12 Dec (feat-001): repo ported to the Animation Video production system (motion-video-plugin, motion-* skills, 6 gates, style library, motion-kit with 2D stage and 3D POV, regional costumes). Merged Diaz's main (8ca0a74, 163 videos) and split into two channels, the-architales and negeri-dongeng, both with the Akal dan Otak look; the old videos live unchanged in output/<channel>/_legacy/. Branch feat/motion-system-port, PR to Diaznaufal/generate-animasi.",
     "blockers": [
       "Channel handles @thearchitales and @negeridongeng are placeholders until Randy confirms them."
     ],
@@ -36,6 +36,16 @@
       ],
       "status": "todo",
       "evidence": ""
+    },
+    {
+      "id": "fix-001",
+      "name": "Agent guardrails against the old TimeForge/Dedaun look",
+      "description": "New sessions on any machine route old channel words to motion-new-video and never copy legacy or test projects",
+      "dependencies": [
+        "feat-001"
+      ],
+      "status": "done",
+      "evidence": "2026-12-14: ./init.sh npm test 278/278, validate passed, skills in sync, old-skill check passes and fails on a planted .claude/skills/timeforge-2d-short"
     }
   ]
 }

@@ -30,7 +30,7 @@ Translates narrative scripts into scene-by-scene visual blueprints. Uses the app
 
 ## Depth Stage (all channels)
 
-The one place for the depth stack; `motion-style-direction` records it per set and points here. Reference: `output/the-architales/benteng-buton`. A flat wall plus a floor turns every zoom into zooming a picture.
+The one place for the depth stack; `motion-style-direction` records it per set and points here. Reference: `output/the-architales/tes-edge-15s` (read only, never copy it as a template). A flat wall plus a floor turns every zoom into zooming a picture.
 
 **Two depth scales, never mixed:**
 

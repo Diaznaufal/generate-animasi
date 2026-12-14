@@ -167,73 +167,13 @@ async function generateEdgeTTS(text, voice) {
 // ============================================================================
 // 5. GENERATOR ELEVENLABS API (UNTUK KEBUTUHAN FINAL)
 // ============================================================================
-async function generateElevenLabs(text, voiceId) {
-  console.log(`\n🎙️  [Provider: ElevenLabs API]`);
-  console.log(`🔊 Voice ID: ${voiceId}`);
-
-  const apiKey = env.ELEVENLABS_API_KEY;
-  if (!apiKey) {
-    console.error(
-      `❌ Error: ELEVENLABS_API_KEY tidak ditemukan di .env atau .env.local.`,
-    );
-    console.error(
-      `   Jika belum punya key, gunakan default Edge TTS (gratis): npm run generate-audio`,
-    );
-    process.exit(1);
-  }
-
-  if (!apiKey.startsWith("sk_")) {
-    console.warn(
-      `⚠️  Peringatan: Kunci ElevenLabs yang valid biasanya diawali dengan 'sk_'.`,
-    );
-  }
-
-  console.log(`⏳ Menghubungi ElevenLabs API...`);
-  try {
-    const response = await fetch(
-      `https://api.elevenlabs.io/v1/text-to-speech/${voiceId}`,
-      {
-        method: "POST",
-        headers: {
-          "xi-api-key": apiKey,
-          "Content-Type": "application/json",
-          Accept: "audio/mpeg",
-        },
-        body: JSON.stringify({
-          text: text,
-          model_id: "eleven_multilingual_v2",
-          voice_settings: {
-            stability: 0.5,
-            similarity_boost: 0.8,
-            style: 0.35,
-            use_speaker_boost: true,
-          },
-        }),
-      },
-    );
-
-    if (!response.ok) {
-      const errText = await response.text();
-      console.error(
-        `❌ Gagal memanggil ElevenLabs (${response.status}):`,
-        errText,
-      );
-      process.exit(1);
-    }
-
-    const buffer = Buffer.from(await response.arrayBuffer());
-    const targetAudio = path.resolve("public/audio/narasi.mp3");
-    fs.writeFileSync(targetAudio, buffer);
-
-    console.log(`✅ Audio ElevenLabs berhasil dibuat!`);
-    console.log(
-      `📁 Lokasi: ${targetAudio} (${(buffer.length / 1024).toFixed(1)} KB)`,
-    );
-
-  } catch (err) {
-    console.error(`❌ Kesalahan jaringan ElevenLabs:`, err.message);
-    process.exit(1);
-  }
+async function generateElevenLabs() {
+  // Direct calls to api.elevenlabs.io are forbidden (CLAUDE.md, "Never Test ElevenLabs Keys
+  // Directly"): they lock free-tier accounts. ElevenLabs goes through OmniRoute only.
+  console.error(`❌ --provider=elevenlabs dimatikan di project legacy.`);
+  console.error(`   Pakai: node ../../../motion-video-plugin/scripts/generate-omniroute-tts.mjs (lihat skill motion-voice-production),`);
+  console.error(`   atau Edge TTS gratis: npm run generate-audio`);
+  process.exit(1);
 }
 
 // ============================================================================
