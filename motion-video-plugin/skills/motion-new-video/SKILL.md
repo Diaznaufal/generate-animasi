@@ -47,14 +47,15 @@ Every new video project MUST pass through these sequential approval checkpoints:
 ### Stage 3: Pre-Production
 12. If voiceover is required, activate `motion-voice-production`; otherwise set visual durations directly.
 13. If external assets are needed, activate `motion-asset-production`. It must consume the approved style tokens.
-14. Activate `motion-production-planning` to create `.motion/production-spec.json`. This step is required, even when the spec looks simple to write by hand.
-15. **STOP at Gate 5:** Present frame timing and scene breakdown for approval.
+14. Start the shared code: `node motion-video-plugin/scripts/sync-motion-kit.mjs new output/<channel-slug>/<project-slug>`. It replaces copying kit files and `npm install`. Exceptions (Linux, `clay-3d`) and the extra step for `cel-3d`: section 1 of `motion-remotion-bridge`.
+15. Activate `motion-production-planning` to create `.motion/production-spec.json`. This step is required, even when the spec looks simple to write by hand.
+16. **STOP at Gate 5:** Present frame timing and scene breakdown for approval.
 
 ### Stage 4: Implementation & Delivery
-16. Activate `motion-remotion-bridge` and delegate implementation to official Remotion skills. This step is required: loading Remotion skills directly does not replace it.
-17. Activate `motion-video-qa` to inspect still frames, audio sync and technical conformance.
-18. Activate `motion-upload-copy` to write `UPLOAD.md`.
-19. **STOP at Gate 6:** Deliver verified MP4, QA report and upload text.
+17. Activate `motion-remotion-bridge` and delegate implementation to official Remotion skills. This step is required: loading Remotion skills directly does not replace it.
+18. Activate `motion-video-qa` to inspect still frames, audio sync and technical conformance.
+19. Activate `motion-upload-copy` to write `UPLOAD.md`.
+20. **STOP at Gate 6:** Deliver verified MP4, QA report and upload text.
 
 
 ## Modular visual system rules

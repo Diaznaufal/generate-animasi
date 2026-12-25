@@ -21,7 +21,7 @@
  * transition length: use `seriesFrames()` for the composition length. An overlay does not shorten it.
  */
 import React from "react";
-import { AbsoluteFill, Easing, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
 import { linearTiming } from "@remotion/transitions";
 import { fade } from "@remotion/transitions/fade";
 import type { TransitionPresentation, TransitionPresentationComponentProps, TransitionTiming } from "@remotion/transitions";

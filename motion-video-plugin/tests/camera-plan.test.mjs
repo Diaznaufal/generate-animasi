@@ -1,7 +1,9 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { readFile } from "node:fs/promises";
-import { checkCameraPlan, checkJokeBeats, measurePovPlan, withShotKeys } from "../scripts/check-camera-plan.mjs";
+import { mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import path from "node:path";
+import { checkCameraPlan, checkJokeBeats, measurePovPlan, readSources, withShotKeys } from "../scripts/check-camera-plan.mjs";
 import { channelLook } from "../scripts/channel-look.mjs";
 
 const { channels } = JSON.parse(await readFile(new URL("../style-library/channel-defaults.json", import.meta.url), "utf8"));
@@ -211,6 +213,15 @@ test("texture: planned surfaces fail when src never mounts TextureProvider", asy
   assert.deepEqual(checkTextureSource(planned, undefined, ""), []);
 });
 
+test("texture: the locked TextureProvider in src/kit does not count as mounted", async (t) => {
+  const dir = await mkdtemp(path.join(tmpdir(), "camera-plan-"));
+  t.after(() => rm(dir, { recursive: true, force: true }));
+  await mkdir(path.join(dir, "kit/cinema"), { recursive: true });
+  await writeFile(path.join(dir, "kit/cinema/Texture.tsx"), "export const TextureProvider = 1;");
+  await writeFile(path.join(dir, "kitchen.tsx"), "export const Kitchen = 1;");
+  assert.equal(await readSources(dir), "export const Kitchen = 1;");
+});
+
 import { checkPovPlan } from "../scripts/check-camera-plan.mjs";
 
 const pov = sn.staging["pov-3d"];
@@ -395,4 +406,40 @@ test("3D: a snap or settle has a limit of its own", () => {
   // the approved Sepatu pilot's strongest accent (2.7 px/frame) and a gentle settle pass
   const gentle = povScene([pkey(0, [0, 1.5, -4], [0, 1.5, 0]), pkey(40, [0.6, 1.5, -3.9], [0, 1.5, 0], { ease: "settle" })]);
   assert.deepEqual(measurePovPlan(gentle, snPov).errors, []);
+});
+
+import { checkCelPlan, checkClayPlan } from "../scripts/check-camera-plan.mjs";
+
+test("cel-3d: allowed on The Architales only, and its kit exists", async () => {
+  const using = Object.keys(channels).filter((slug) => channels[slug].staging?.allowed.includes("cel-3d"));
+  assert.deepEqual(using, ["the-architales"]);
+  const { kit } = channels["the-architales"].staging["cel-3d"];
+  for (const file of ["cel.js", "page.js", "CelFilm.tsx", "film.example.js", "README.md"]) await readFile(new URL(`../../${kit}${file}`, import.meta.url));
+});
+
+test("cel-3d: the film must exist, match the spec length and have a cover", async () => {
+  const cel = { staging: "cel-3d", composition: { totalDurationFrames: 300 }, cover: { badge: "THE ARCHITALES", title: "Rahasia Benteng Terluas" } };
+  assert.deepEqual(checkCelPlan(cel, "export const END = 300;"), []);
+  assert.match(checkCelPlan(cel, "export const END = 90;").join(), /END = 90/);
+  assert.match(checkCelPlan(cel, "").join(), /needs src\/cel\/film\.js/);
+  assert.match(checkCelPlan({ ...cel, cover: undefined }, "export const END = 300;").join(), /cover/);
+  // the kit's own example passes its own check
+  const example = await readFile(new URL("../motion-kit/cel/film.example.js", import.meta.url), "utf8");
+  assert.deepEqual(checkCelPlan(cel, example), []);
+});
+
+test("clay-3d: on request on The Architales only, never offered at Gate 1, and its kit still exists", async () => {
+  const using = Object.keys(channels).filter((slug) => channels[slug].staging?.onRequest?.includes("clay-3d"));
+  assert.deepEqual(using, ["the-architales"]);
+  assert.deepEqual(Object.keys(channels).filter((slug) => channels[slug].staging?.allowed.includes("clay-3d")), []);
+  const { kit } = channels["the-architales"].staging["clay-3d"];
+  for (const file of ["clay.h", "clay.sh", "finish.py", "film.example.cpp", "README.md"]) await readFile(new URL(`../../${kit}${file}`, import.meta.url));
+});
+
+test("clay-3d: the film must exist and match the spec length", () => {
+  const clay = { staging: "clay-3d", composition: { totalDurationFrames: 150 }, cover: { badge: "THE ARCHITALES", title: "Benteng Terluas" } };
+  assert.deepEqual(checkClayPlan(clay, "constexpr int FRAMES = 150;"), []);
+  assert.match(checkClayPlan(clay, "constexpr int FRAMES = 90;").join(), /FRAMES = 90/);
+  assert.match(checkClayPlan(clay, "").join(), /needs src-3d/);
+  assert.match(checkClayPlan({ ...clay, cover: undefined }, "constexpr int FRAMES = 150;").join(), /cover/);
 });

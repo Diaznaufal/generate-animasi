@@ -40,3 +40,9 @@ Read the existing `.motion/` artifacts and identify the earliest point of change
 4. Apply edits to the invalidated artifact.
 5. Seek user sign-off at the corresponding Hard Gate before executing downstream updates.
 6. Re-render and re-verify through `motion-video-qa`.
+
+## Shared Code
+
+- **Video with `video-kit.json`:** on a new computer or worktree, run `node motion-video-plugin/scripts/sync-motion-kit.mjs setup output/<channel-slug>/<project-slug>` instead of `npm install`. Fixes to `src/kit/` go into the kit, never into the copy.
+- **`update` changes how a video looks.** Run it only on a video that is not published, and re-check the stills after it. A published video keeps its kit version.
+- **Video without `video-kit.json`:** keep its own files and packages. Do not convert it (`motion-remotion-bridge/references/hand-copies.md`).

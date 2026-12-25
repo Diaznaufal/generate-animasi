@@ -328,10 +328,14 @@
     "reference": "Animation Video repo output/akal-dan-otak/langganan-terima-kasih (LanggananTerimaKasihCinema); props {\"texture\": false} gives the before version"
    },
    "staging": {
-    "rule": "Dua cara panggung, dipilih per video di Gate 1: stage-2d (panggung datar lama: kamera geser/zoom di bidang art) atau pov-3d (kamera berdiri di dalam dunia 3D: dinding 3/4, tinggi kamera berubah, tokoh terlihat dari depan dan belakang). Agen merekomendasikan satu dengan alasan dari referensi dan ide video, lalu user memutuskan. Tidak ada default: pilih dari isi cerita, bukan kebiasaan. Run otomatis tanpa user (approve all, runner harian) memakai stage-2d. Spec mencatat 'staging'; tanpa field itu video dianggap stage-2d.",
+    "rule": "Tiga cara panggung, dipilih per video di Gate 1: stage-2d (panggung datar lama: kamera geser/zoom di bidang art), pov-3d (kamera berdiri di dalam dunia 3D: dinding 3/4, tinggi kamera berubah, tokoh terlihat dari depan dan belakang) atau cel-3d (dunia 3D bernada rata dengan garis tinta, three.js di dalam Remotion). clay-3d (film mainan plastisin, render C++ di PC desktop) tidak ditawarkan: hanya dipakai kalau user menyebut clay (onRequest). \"3D\" tanpa nama: tanyakan pov-3d atau cel-3d. Agen merekomendasikan satu dengan alasan dari referensi dan ide video, lalu user memutuskan. Tidak ada default: pilih dari isi cerita, bukan kebiasaan. Run otomatis tanpa user (approve all, runner harian) memakai stage-2d. Spec mencatat 'staging'; tanpa field itu video dianggap stage-2d.",
     "allowed": [
      "stage-2d",
-     "pov-3d"
+     "pov-3d",
+     "cel-3d"
+    ],
+    "onRequest": [
+     "clay-3d"
     ],
     "guide": "motion-video-plugin/skills/motion-brainstorming/references/staging.md",
     "pov-3d": {
@@ -342,6 +346,18 @@
      "minCutTurn": 20,
      "minCutDistanceRatio": 1.25,
      "cast": "Person dari motion-kit/art/Kit.tsx lewat motion-kit/pov/person.tsx (figure, sitFor, hipAt, handAt)."
+    },
+    "cel-3d": {
+     "kit": "motion-video-plugin/motion-kit/cel/",
+     "reference": "motion-video-plugin/motion-kit/cel/film.example.js (contoh 10 detik dari kit); belum ada video cel-3d di channel ini",
+     "cast": "Dimodel per video dari bagian bulat sederhana (add, ball, cyl, rbox di motion-kit/cel/cel.js); tanpa wajah.",
+     "renderHost": "PC Windows dengan GPU, --gl=angle; 21 detik untuk 10 detik di 1080x1920 (GTX 1060). Runner server belum pernah memakainya."
+    },
+    "clay-3d": {
+     "kit": "motion-video-plugin/motion-kit/clay/",
+     "reference": "motion-video-plugin/motion-kit/clay/film.example.cpp (contoh dari kit); belum ada video clay-3d di channel ini",
+     "cast": "person() dan head() di motion-kit/clay/clay.h: kepala bulat, hidung bola, mata titik.",
+     "renderHost": "PC desktop dengan compiler C++ (Zig, clang++ atau g++); sekitar 4 jam untuk 63 detik di 1080x1920. Runner server tidak memakainya."
     }
    }
   },
