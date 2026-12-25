@@ -497,11 +497,45 @@ export function checkJokeBeats(spec, humor) {
   );
 }
 
-async function readSources(dir) {
+/** The video's own code. `src/kit/` is left out: it always holds every kit component, used or not. */
+export async function readSources(dir) {
   const entries = await readdir(dir, { withFileTypes: true, recursive: true }).catch(() => []);
-  const files = entries.filter((entry) => entry.isFile() && /\.(tsx?|jsx?)$/.test(entry.name));
-  const texts = await Promise.all(files.map((entry) => readFile(path.join(entry.parentPath ?? entry.path, entry.name), "utf8")));
+  const kit = path.join(dir, "kit");
+  const files = entries
+    .filter((entry) => entry.isFile() && /\.(tsx?|jsx?)$/.test(entry.name))
+    .map((entry) => path.join(entry.parentPath ?? entry.path, entry.name))
+    .filter((file) => !file.startsWith(kit + path.sep));
+  const texts = await Promise.all(files.map((file) => readFile(file, "utf8")));
   return texts.join("\n");
+}
+
+/**
+ * clay-3d staging (kit motion-kit/clay/): the picture comes from src-3d/film.cpp, not Remotion, so the 2D/POV camera,
+ * depth, cinema and texture targets do not apply. The film must exist and be exactly as long as the spec, and finish.py draws the badge and cover title from `cover`.
+ */
+export function checkClayPlan(spec, source) {
+  if (!source) return ["clay-3d needs src-3d/film.cpp (start from motion-kit/clay/film.example.cpp)"];
+  const total = spec.composition?.totalDurationFrames;
+  const frames = Number(source.match(/\bFRAMES\s*=\s*(\d+)/)?.[1]);
+  const errors = [];
+  if (frames !== total) errors.push(`src-3d/film.cpp has FRAMES = ${frames || "(not found)"}, but the spec's composition.totalDurationFrames is ${total}`);
+  if (!spec.cover?.badge || !spec.cover?.title) errors.push('clay-3d needs "cover": { "badge", "title" } in the spec: every video shows both from frame 0');
+  return errors;
+}
+
+/**
+ * cel-3d staging (kit motion-kit/cel/): the picture comes from src/cel/film.js (three.js inside Remotion), so the 2D/POV
+ * camera, depth and texture targets do not apply. The film must exist and be exactly as long as the spec, and the page
+ * layer draws the badge and cover title from `cover`.
+ */
+export function checkCelPlan(spec, source) {
+  if (!source) return ["cel-3d needs src/cel/film.js (start from motion-kit/cel/film.example.js)"];
+  const total = spec.composition?.totalDurationFrames;
+  const end = Number(source.match(/\bexport const END\s*=\s*(\d+)/)?.[1]);
+  const errors = [];
+  if (end !== total) errors.push(`src/cel/film.js has END = ${end || "(not found)"}, but the spec's composition.totalDurationFrames is ${total}`);
+  if (!spec.cover?.badge || !spec.cover?.title) errors.push('cel-3d needs "cover": { "badge", "title" } in the spec: every video shows both from frame 0');
+  return errors;
 }
 
 async function main(projectArg) {
@@ -519,12 +553,16 @@ async function main(projectArg) {
   // Staging: absent or "stage-2d" is the 2D stage (all checks as before); "pov-3d" swaps the 2D camera and depth
   // targets for the 3D shot rules and must be allowed by the channel's staging block.
   const pov = spec.staging === "pov-3d";
+  const clay = spec.staging === "clay-3d";
+  const cel = spec.staging === "cel-3d";
   const srcText = await readSources(path.join(project, "src"));
   // AmalKit renders one camera track across scenes (amal/SceneTrack.ts buildCamTrack); a remake keeps that look
   // without the format name, so the project code decides too.
   const track = /AmalKit/.test(channel?.components ?? "") || /\bbuildCamTrack\b/.test(srcText) ? "continuous" : "scene";
-  const result = pov ? { errors: [], stats: {}, targetsChecked: false } : checkCameraPlan(spec, channel?.camera, sources, { track });
-  if (spec.staging && !(channel?.staging?.allowed ?? ["stage-2d"]).includes(spec.staging)) {
+  const result = pov || clay || cel ? { errors: [], stats: {}, targetsChecked: false } : checkCameraPlan(spec, channel?.camera, sources, { track });
+  // A staging in `onRequest` (clay-3d) is no longer offered at Gate 1 but still builds when the user asks for it.
+  const usable = [...(channel?.staging?.allowed ?? ["stage-2d"]), ...(channel?.staging?.onRequest ?? [])];
+  if (spec.staging && !usable.includes(spec.staging)) {
     result.errors.push(`staging "${spec.staging}" is not allowed for this channel (${(channel?.staging?.allowed ?? ["stage-2d"]).join(", ")})`);
   } else if (pov) {
     const rules = channel.staging["pov-3d"];
@@ -540,6 +578,20 @@ async function main(projectArg) {
     });
     result.errors.push(...measured.errors);
     result.stats = measured.stats;
+  }
+  if (cel) {
+    result.errors.push(...checkCelPlan(spec, await readFile(path.join(project, "src/cel/film.js"), "utf8").catch(() => "")));
+    result.errors.push(...checkJokeBeats(spec, channel?.humor));
+    console.log(JSON.stringify(result, null, 2));
+    process.exitCode = result.errors.length ? 1 : 0;
+    return;
+  }
+  if (clay) {
+    result.errors.push(...checkClayPlan(spec, await readFile(path.join(project, "src-3d/film.cpp"), "utf8").catch(() => "")));
+    result.errors.push(...checkJokeBeats(spec, channel?.humor));
+    console.log(JSON.stringify(result, null, 2));
+    process.exitCode = result.errors.length ? 1 : 0;
+    return;
   }
   if (!channel && !spec.cameraOverride) {
     result.errors.push(`channel "${path.basename(path.dirname(project))}" has no entry in channel-defaults.json, so camera targets cannot be checked; add one (motion-brainstorming, New channel)`);

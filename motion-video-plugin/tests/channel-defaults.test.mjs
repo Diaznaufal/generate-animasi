@@ -95,7 +95,8 @@ test("staging: every channel lists allowed stagings, and pov-3d names a kit and 
   for (const [slug, channel] of Object.entries(channels)) {
     const { staging } = channel;
     assert.ok(staging?.rule && staging.allowed?.length, `${slug}: staging block missing`);
-    assert.ok(staging.allowed.every((value) => ["stage-2d", "pov-3d"].includes(value)), `${slug}: unknown staging`);
+    assert.ok([...staging.allowed, ...(staging.onRequest ?? [])].every((value) => ["stage-2d", "pov-3d", "cel-3d", "clay-3d"].includes(value)), `${slug}: unknown staging`);
+    assert.ok(!(staging.onRequest ?? []).some((value) => staging.allowed.includes(value)), `${slug}: a staging is either offered or on request, not both`);
     assert.ok(staging.allowed.includes("stage-2d"), `${slug}: the 2D stage stays available`);
     await access(repo(staging.guide));
     if (staging.allowed.includes("pov-3d")) {
