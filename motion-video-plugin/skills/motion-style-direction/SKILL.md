@@ -32,7 +32,8 @@ For the series itself, run this workflow once from `motion-series` and save the 
    - `.motion/style-direction.md`: human-readable rules for this project (using `motion-video-plugin/templates/style-direction.template.md`).
    - `.motion/style-tokens.json`: semantic tokens (color, typography, stroke/outline, spacing, motion/easing) consumed by scene components.
 6. If references are supplied, record at least three original deviations in `.motion/style-direction.md`.
-7. Present the style direction for approval before storyboard production.
+7. Set the cast's costumes and the props from the video's own theme (see "Costumes and props follow the theme").
+8. Present the style direction for approval before storyboard production.
 
 ## Depth stack (all channels)
 
@@ -41,6 +42,16 @@ Every channel has a `depth` block in `channel-defaults.json`. Record in `.motion
 ## Storybook texture (all channels)
 
 Every channel has a textured `style.traits.texture` (The Architales: `storybook-paper`) and a `texture` block in `channel-defaults.json` (kit `motion-kit/cinema/Texture.tsx`). Record in `.motion/style-direction.md` which set surfaces get which layers, for example walls `plaster` or `stucco`, ground `sand`, `grass` or `patches`, wood `wood`/`woodV`, cloth `fabric`, trees and bushes `Foliage`, big foreground grass `GrassTuft`. Paper tooth (0.4) and the hand-drawn offset line (0.32) are on by default. Texture is for the set only: never captions, badges, cards, text, characters or faces. A user-chosen flat look goes in `textureOverride`.
+
+## Costumes and props follow the theme (all channels)
+
+Every figure and prop belongs to the place and the time of the video, never to a neutral default. The channel profile states the rule ("Kostum sesuai daerah dan zaman"); this gate applies it.
+
+1. Read the place and the era from `.motion/script.md`. For each figure, write its role, its place and its era in `.motion/style-direction.md`.
+2. Pick the costume from `motion-video-plugin/motion-kit/art/costumes.ts` (`costume="<id>"`, the same in 2D and 3D).
+3. If the file has no costume for that region or era, add one in this gate, with its sources and its status (`terverifikasi` or `rekonstruksi`). List a `rekonstruksi` costume in `Fakta & Sumber`. Draw only the parts the sources show. Where a source is silent, use a plain shape and write down the doubt. Do not invent a motif or a colour.
+4. Do not put a figure in plain modern clothes to skip step 3. A figure wears modern clothes only when the script places that figure in the present day. Say so in the style direction, and ask the user at this gate.
+5. Props, tools, flags, weapons and maps follow the same place and era. An item that did not exist then is a defect.
 
 ## Painted AI layers
 
