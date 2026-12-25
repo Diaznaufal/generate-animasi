@@ -67,7 +67,7 @@ If `.env.local` is missing or `OMNIROUTE_BASE_URL` is empty on this machine, run
 
 **Forbidden:** bare `curl https://api.elevenlabs.io/...`, direct `fetch` from any script, running `voice_server.py` or `generate-omniroute-tts.mjs` without `OMNIROUTE_BASE_URL` set to the correct endpoint for this host.
 
-**Only exception: Randy's premium key.** `ELEVENLABS_PREMIUM_API_KEY` holds Randy's own paid ElevenLabs account, and only that key may go to `api.elevenlabs.io` directly, through `generate-omniroute-tts.mjs` (`TTS_PROVIDER=elevenlabs` tries it first; the default `omniroute` keeps it as OmniRoute's backup). Be sure a key is the premium one before any direct call: never put a free or harvested key in `ELEVENLABS_PREMIUM_API_KEY`, never send `ELEVENLABS_API_KEY*` keys direct, and if unsure, don't call.
+**Only exception: the owner's premium key.** `ELEVENLABS_PREMIUM_API_KEY` holds the owner's own paid ElevenLabs account, and only that key may go to `api.elevenlabs.io` directly, through `generate-omniroute-tts.mjs` (`TTS_PROVIDER=elevenlabs` tries it first; the default `omniroute` keeps it as OmniRoute's backup). Be sure a key is the premium one before any direct call: never put a free or harvested key in `ELEVENLABS_PREMIUM_API_KEY`, never send `ELEVENLABS_API_KEY*` keys direct, and if unsure, don't call.
 
 **Allowed test paths and the full rule set:** `~/.claude/skills/omniroute-sync-keys/SKILL.md` (canonical reference, see the top-of-file warning block).
 
