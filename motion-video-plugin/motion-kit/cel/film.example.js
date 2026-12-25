@@ -1,4 +1,5 @@
-// Example film for the cel-3d staging: a 10-second scene from the Animation Video repo (25 Dec 2026).
+// Example film for the cel-3d staging: a 10-second scene from the Animation Video repo (25 Dec 2026). The badge, title
+// and chips are placeholders.
 // A night kitchen: a swaying pendant lamp that paints the wall, moonlight, a blinking skyline, a pull-back, a snap
 // zoom, a whip to the spoon and a macro push into it. Copy it to src/cel/film.js and replace the set, the cast, the
 // camera keys and the page. create() returns { draw(frame), ready, frames }; draw must be pure: same frame, same picture.
@@ -92,10 +93,10 @@ export function create(root, fontUrl) {
     const lookNow = { near: lerp(c.p[2] < 1.2 ? 1.4 : 4.5, 0.4, macro), eps: lerp(0.02, 0.0015, macro), seed: Math.floor(f / 3) * 17, vig: 0.3 };
     // the page
     const P = [{ id: "badge", t: "badge", text: "THE ARCHITALES", x: 540, y: f < 88 ? 262 : 236, size: f < 88 ? 34 : 24, sc: 1 }];
-    if (f < 88) P.push({ id: "title", t: "title", text: "Ini Nasib Sperma|yang Ditelan", x: 540, y: 420, size: 78, sc: 1 });
+    if (f < 88) P.push({ id: "title", t: "title", text: "Judul Sampul|Dua Baris", x: 540, y: 420, size: 78, sc: 1 });
     const chip = (id, text, x, y, s, size, fg = "#f5b82e", bg = "#22303c") => { if (s > 0.01) P.push({ id, t: "chip", text, x, y, size, sc: s, fg, bg }); };
     chip("kamu", "KAMU", 430, 560, span(f, 44, 86), 44); chip("seru", "!", 720, 520, span(f, 101, 119), 150, "#ffffff", "#c9352a"); chip("sdt", "±1 SENDOK TEH", 540, 520, span(f, 173, 214), 56);
-    chip("juta", f < 285 ? "PULUHAN JUTA" : "RATUSAN JUTA SPERMA", 540, 500, f < 285 ? pop(f, 259) : 1 + 0.12 * Math.exp(-(f - 285) / 6), f < 285 ? 60 : 58);
+    chip("juta", f < 285 ? "PULUHAN JUTA" : "RATUSAN JUTA", 540, 500, f < 285 ? pop(f, 259) : 1 + 0.12 * Math.exp(-(f - 285) / 6), f < 285 ? 60 : 58);
     const cap = CAPS.filter((q) => f >= q.a).pop(); if (cap) P.push({ id: "cap", t: "cap", text: cap.t, x: 540, y: 1344, size: 68, sc: 1 });
     stage.render({ ...lookNow, page: P });
   }

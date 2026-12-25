@@ -2,7 +2,7 @@
 
 A 3D world drawn as flat cel tones with a thin ink line: three.js inside Remotion. It replaced `clay-3d` in the Gate 1 staging choice on 25 Dec 2026. The clay kit stays in `../clay/` and is used only when the user asks for clay by name.
 
-**Reference:** `film.example.js`, a 10-second night kitchen scene from the Animation Video repo. Its badge, title and chips are that scene's own: replace them. No published video uses this staging yet.
+**Reference:** `film.example.js`, a 10-second night kitchen scene from the Animation Video repo. Its title and chips are placeholders: replace them. No published video uses this staging yet.
 
 ## What the look is
 
