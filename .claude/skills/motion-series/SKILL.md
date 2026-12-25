@@ -99,15 +99,17 @@ Viewers notice a series that repeats its sentences more than one that repeats it
 
 ## Continuity Rules
 
-1. **Copy, don't redraw.** Copy the previous episode's `scripts/`, `src/components/`, `src/theme.ts` and the layers that recur. Record copied layers in `asset-manifest.json` with `reusedFrom`.
+1. **Copy, don't redraw.** Start the episode with `node motion-video-plugin/scripts/sync-motion-kit.mjs new output/<channel-slug>/<project-slug>` (exceptions: section 1 of `motion-remotion-bridge`), then copy the art and layers that recur. Record copied layers in `asset-manifest.json` with `reusedFrom`.
+   - **Previous episode has `video-kit.json`:** also copy its `src/theme.ts`, `src/components/`, `scripts/build-spec.mjs` and `scripts/make-bed.py`, then change the content. Never copy `src/kit/` or `video-kit.json`: `new` writes today's version.
+   - **Older previous episode:** copy only its art and its own components, not its kit copies, `theme.ts` or `generate-sfx.py`. Where that art imports `../components/Camera` or `../components/Cinema`, add the re-export file from section 1 of `motion-remotion-bridge`. Where it needs a theme name the starter lacks, add it to `src/theme.ts`.
 2. **Recap from the real file.** The recap shot reuses the previous episode's final layers and camera end position, not a new drawing.
 3. **One narrative question per episode.** Each episode answers the previous cliffhanger, then opens one new question. The last sentence opens it; it does not echo the hook.
 4. **The next card names the bible's next title exactly.** If the bible changes, update the card and `UPLOAD.md` of the episode before it.
-5. **Shared components:** copy `motion-kit/series/*`, `motion-kit/SeriesBadge.tsx` and `motion-kit/CoverBadge.tsx` into `src/components/` (see `motion-kit/series/README.md`). Do not copy overlay code from an older episode when the kit has it.
+5. **Shared components:** `SeriesBadge` and `CoverBadge` are in `src/kit/`. Hand-copy the parts of `motion-kit/series/` you use into `src/components/`, with the `Camera.tsx` re-export file (see `motion-kit/series/README.md`). Do not copy overlay code from an older episode when the kit has it.
 
 ## Batch Revision
 
-When feedback touches several episodes (a new label, a closing line, a shared card), use `motion-revision`, then:
+When feedback touches several episodes (a new label, a closing line, a shared card), use `motion-revision`, then follow the steps below. An episode with `video-kit.json` finds its frames by word, so it skips steps 3 to 5: run `node scripts/build-spec.mjs`, `npx tsc --noEmit` and the camera gate, then render, master and export the cover as in `motion-remotion-bridge`.
 
 1. Edit section 3 and 3a of each script; check they hold the same words.
 2. Re-record each narration (`motion-voice-production`).
@@ -122,7 +124,7 @@ Reference production: no stage series in this channel yet. Episodes may be made 
 
 1. **Stage list:** a `<series>-stages.json` file in `src/components/` holds the stage ids and labels, passed to `NextEpisodeCard` as `stages` (see `NextEpisodeScene.example.tsx`). Add a stage only when its episode is made.
 2. **Badge and cover:** mount `SeriesBadge` with `stage={n} total={N}` and a short cover title. Number by stage, not by release order. Every video exports `out/cover.png` at frame 30 (`motion-remotion-bridge`).
-3. **Ending:** the script follows `motion-scriptwriting/references/formats/series-tahap.md`. The closing card is `motion-kit/series/NextEpisodeCard.tsx` (finished episodes ticked, the next one glowing with its bible title; the last episode shows every stage ticked), mounted as in `NextEpisodeScene.example.tsx`. Set `nextTag`, `footer` and `showRoad` to the channel's tone. Never show a stage after `nextId`.
+3. **Ending:** the script follows `motion-scriptwriting/references/formats/series-tahap.md`. The closing card is `motion-kit/series/NextEpisodeCard.tsx` (finished episodes ticked, the next one glowing with its bible title; the last episode shows every stage ticked), mounted as in `NextEpisodeScene.example.tsx` (with `Layer` from `src/kit/Camera` and `sceneClock` from `src/timing`). Set `nextTag`, `footer` and `showRoad` to the channel's tone. Never show a stage after `nextId`.
 4. **One visual bridge per neighbour:** carry one image across from the stage before or after, by copying its art code: for example the same wall half-built in one stage and finished in the next. The bridge is illustration, never a claim from the source.
 5. **Topic overlap:** before the brief, search older scripts in the channel for the same event, place or source (`grep -l "<name>" output/<channel-slug>/*/.motion/script.md`). Name each overlap and its YouTube slot in the brief.
 6. **Mood per stage:** the user picks it. A tense stage may ask for "mencekam": tense sound effects, shaking camera, `cameraOverride` in the spec. Calm stages use `calm-documentary`.

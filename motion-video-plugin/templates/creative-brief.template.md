@@ -23,7 +23,7 @@
 
 ## 3. Visual & Motion Intent (not final style selection)
 - **Desired mood:** {{MOOD}}
-- **Staging:** `{{STAGING}}` (`stage-2d` | `pov-3d`), because {{STAGING_REASON}}
+- **Staging:** `{{STAGING}}` (`stage-2d` | `pov-3d` | `cel-3d`; `clay-3d` only on request), because {{STAGING_REASON}}
 - **Motion package:** `{{MOTION_PACKAGE_ID}}` (`calm-documentary` | `explorer-2-5d` | `dramatic-cinematic` | `clean-technical`)
 - **Preferred camera presets:** `{{CAMERA_PRESET_IDS}}` (`static-locked`, `slow-push-in`, `focus-dive`, `parallax-2-5d`, `seismic-handheld`)
 - **Preferred object motion presets:** `{{OBJECT_MOTION_PRESET_IDS}}` (`spring-pop`, `staggered-cascade`, `puppet-sway`, `kinetic-whip`, `pulse-ripple`)

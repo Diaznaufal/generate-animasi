@@ -51,6 +51,14 @@ Channel tone wins: follow the channel's `camera` block (whip only between sets w
 
 **Texture (all channels, `texture` block):** per set, list the textured surfaces and their kit layers (wall, ground or floor, wood, cloth, plants), at least the channel's `texture.minSurfaces`. Mark what stays untextured: text, cards, badges, characters and faces.
 
+## 3D Cel staging (brief `Staging: cel-3d`)
+
+Plan each scene as a set in metres with world camera keys (frame, eye position, look-at point, ease), as in `motion-video-plugin/motion-kit/cel/film.example.js`. For each scene name the mood (`night`, `day` or a new one), the key light direction, and the one painting lamp if there is one. List every prop and character to model, since each is built in code. Plan at least one light beat and one camera beat per scene (a flicker, a sway, a snap zoom, a whip, a macro push): this staging is chosen for movement and light. No Depth Stage plan, 2D `cameraKeys` or texture plan. Keep the badge corner and the caption band clear in every shot.
+
+## Clay 3D staging (brief `Staging: clay-3d`, on request only)
+
+Plan each scene as a set in metres with world camera keys (time, position, target, lens), reusing the props in `motion-video-plugin/motion-kit/clay/README.md`. Mark which props are new, since each one is modelled in C++. No Depth Stage plan, 2D `cameraKeys` or texture plan. Scenes with overlay labels use a locked camera. Plan the cover title over the first 2.4 seconds, and keep the badge corner (top-left, x 50 to 310, y 240 to 300) free of signs and labels in every scene.
+
 ## 3D POV staging (brief `Staging: pov-3d`)
 
 The camera stands inside a world built in metres (`motion-kit/pov/`), so this replaces the Depth Stage plan above (planes, `k`, 2D `cameraKeys`). Read the **Rules for pov-3d** section of `motion-video-plugin/skills/motion-brainstorming/references/staging.md` and open `motion-kit/pov/host.example.tsx` as the template (no pov-3d pilot yet in this channel).

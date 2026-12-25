@@ -32,6 +32,8 @@ Performs comprehensive technical, visual, and auditory quality assurance on the 
   - Frame Rate: Exactly matches target FPS (e.g. 30 fps).
   - Total Duration: Actual duration matches spec `totalDurationFrames / fps` within 0.05s tolerance.
 
+- **Shared code (videos with `video-kit.json`):** run `node motion-video-plugin/scripts/sync-motion-kit.mjs check output/<channel-slug>/<project-slug>` and copy its result into the QA report. A FAIL is a defect.
+
 ### 3. Visual Still Frame Audit
 - Read and visually inspect exported frames in `out/qa-stills/*.png` using Read tool:
   - **Hook Frame (e.g. frame 45):** Is headline typography high contrast? Is it free of cutoff/clipping?
@@ -57,6 +59,12 @@ Performs comprehensive technical, visual, and auditory quality assurance on the 
 - Run `node motion-video-plugin/scripts/check-camera-plan.mjs output/<channel-slug>/<project-slug>` and copy its result into the QA report. Any error is a defect.
 - Run `node motion-video-plugin/scripts/check-render-motion.mjs <rendered.mp4> output/<channel-slug>/<project-slug> --strips <qa folder>/jumps` on the final MP4. It reads the pixels: it fails when the picture is frozen for 3 s or more, and lists every frame where the picture jumps without a planned cut (the caption band is ignored). Open the strip of each listed frame: a planned beat is fine; a figure or prop that jumps, turns or appears in one frame is a defect to fix in the scene code. Always pass the project folder, or every cut is listed. Copy the result into the QA report.
 - The script measures the plan only. It cannot judge whether motion feels smooth, so say plainly if playback was not watched.
+
+### 4b00. 3D Cel Audit (spec `"staging": "cel-3d"`)
+Look at stills of every shot, right after every cut and in the middle of every camera move. Each finding is a defect: the camera inside a wall, a head or a prop; a blurred or doubled ink line; a part with no line against its background where it must read; a lit band that cuts a face in an ugly place; a label cut at the frame edge or behind the badge; no badge and title at frame 0; something important under the captions; a frame that differs between two renders (the film is not pure). `check-render-motion.mjs` does not know this film's cuts, so it lists them: compare each one with the camera keys in `src/cel/film.js`.
+
+### 4b0. Clay 3D Audit (spec `"staging": "clay-3d"`, on request only)
+Look at `clay.sh sheet` stills of every shot, right after every cut and in the middle of every camera move. Each finding is a defect: the camera inside a head, seat or roof; a sign or label cut at the frame edge or behind the badge; no badge and title at frame 0; a prop floating or sunk; something important under the captions. `check-render-motion.mjs` does not know this film's cuts, so it lists them: compare each one with the camera keys in `src-3d/film.cpp`.
 
 ### 4b1. 3D POV Audit (spec `"staging": "pov-3d"`)
 Check stills at every cut and in the middle of every camera move, using the rules in `motion-video-plugin/skills/motion-brainstorming/references/staging.md`. Each finding is a defect:

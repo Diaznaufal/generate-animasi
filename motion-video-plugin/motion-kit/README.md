@@ -2,6 +2,26 @@
 
 Library komponen dan hook gerakan kamera & objek yang 100% frame-driven untuk semua project Remotion di workspace ini. Terhubung langsung dengan preset pada `motion-video-plugin/style-library/motion-catalog.json`.
 
+## Kode bersama untuk video baru (`src/kit/`)
+
+Satu perintah menyalin kode kit ke `src/kit/`, mencatat hash tiap file di `video-kit.json`, dan memakai satu pemasangan paket per komputer. Semua video baru memakai cara ini lewat skill `motion-remotion-bridge` (bagian 1). Contoh: repo Animation Video `output/akal-dan-otak/_pilot-video-kit/` (repo ini belum punya pilot). Baru diuji di Windows: di Linux, termasuk server pembuat draf, video masih memakai cara salin (`skills/motion-remotion-bridge/references/hand-copies.md`).
+
+```bash
+node motion-video-plugin/scripts/sync-motion-kit.mjs new output/<channel>/<project> pop whoosh   # mulai video, dengan dua suara
+node motion-video-plugin/scripts/sync-motion-kit.mjs setup output/<channel>/<project>            # di komputer lain, ganti npm install
+node motion-video-plugin/scripts/sync-motion-kit.mjs check output/<channel>/<project>            # gagal kalau file terkunci diubah
+node motion-video-plugin/scripts/sync-motion-kit.mjs update output/<channel>/<project>           # ambil kit terbaru, hanya untuk video yang belum selesai
+node motion-video-plugin/scripts/sync-motion-kit.mjs sounds output/<channel>/<project> ding      # tambah suara
+```
+
+- **"Salin" di bagian-bagian bawah:** hanya untuk video lama, dan untuk `art/`, `pov/`, `cast/`, `amal/`, `series/`, `cel/` dan `clay/`. File lain sudah ada di `src/kit/` dengan nama folder yang sama.
+- **Terkunci:** jangan ubah `src/kit/`. Perbaiki di kit, lalu jalankan `update`. Yang khusus satu video ditulis di luar `src/kit/`.
+- **Video selesai:** tetap sama walau kit atau versi Remotion berubah, karena salinan dan daftar paketnya ikut di-commit.
+- **Paket:** daftar dan versinya ada di `runtime/`. Setelah mengubahnya: `npm install --package-lock-only` di folder itu. Pemasangan disimpan di `~/.cache/animation-video/runtime/`, atau di folder `VIDEO_KIT_STORE`.
+- **Paket tambahan:** masukkan ke `runtime/`, jangan `npm install` di folder video. Di sana npm hanya memasang paket itu, tanpa Remotion, jadi video tidak bisa dirender sampai `setup` dijalankan lagi.
+- **`theme.ts`, `timing.ts`, `spec-kit.mjs`:** warna per cahaya, waktu kata, dan pembuat `production-spec.json`. Contoh lengkap ada di video uji coba (`src/theme.ts`, `src/timing.ts`, `scripts/build-spec.mjs`).
+- **Suara (`sfx/`):** resepnya di `sfx/sfxlib.py`. Tiap suara punya angka acak sendiri, jadi suara baru tidak mengubah suara lama.
+
 ## 1. Camera Movement Presets (`<CameraRig>`)
 
 | Preset ID | Perilaku | Rekomendasi Penggunaan |
@@ -237,7 +257,12 @@ Every video shows a badge and a cover title from frame 0. `CoverBadge.tsx` draws
 
 ## View
 
-`View.tsx` is a camera drawn as an SVG `transform` instead of a CSS `scale`. Use it when a shot zooms past about 3×, for example from a whole figure into a small detail, so vector art stays sharp. It takes the same `cameraKeys` as `Layer`. `useZoom(keys)` returns the zoom at the current frame, for fading detail in as the camera goes deep.
+`View.tsx` (copy it with `Camera.tsx` and `cinema/keyCurve.ts`) is a camera drawn as an SVG `transform` instead of a CSS `scale`. Use it when a shot zooms past about 3×, for example from a whole figure into a small detail, so vector art stays sharp. It takes the same `cameraKeys` as `Layer`. `useZoom(keys)` returns the zoom at the current frame, for fading detail in as the camera goes deep.
+
+
+## Plane
+
+`Plane.tsx` is `View` with a `depth`: one parallax plane that stays sharp when it zooms. Copy it with `Camera.tsx` and `cinema/keyCurve.ts`.
 
 
 
@@ -259,6 +284,14 @@ Kostum digambar oleh satu gambar tokoh di `art/Kit.tsx`, jadi `Person` (3D POV) 
 - Tampak belakang (`pov/Figure.tsx`): kepala tertutup warna penutup kepala, kerah tokoh kamu disembunyikan.
 - Setiap kostum mencatat `region`, `era`, `sources` dan `status`. `rekonstruksi` berarti ada bagian yang disimpulkan; tulis itu di `Fakta & Sumber`. Kostum baru wajib punya sumber.
 - Isi sekarang: `buton-adat` (terverifikasi) dan `buton-prajurit` (rekonstruksi: tombak dan perisai). Contoh: `output/the-architales/tes-edge-15s` (2D) dan `tes-edge-15s-3d` (3D).
+
+## 3D Cel Tinta: dunia 3D bernada rata dengan garis tinta (`cel/`, The Architales)
+
+three.js di dalam Remotion. Menggantikan clay di pilihan staging Gate 1 sejak 25 Des 2026. Panduan dan perintah ada di [`cel/README.md`](cel/README.md).
+
+## Clay 3D: film mainan plastisin (`clay/`, The Architales, hanya atas permintaan)
+
+Bukan Remotion: renderer C++ sendiri. Tidak lagi ditawarkan di Gate 1; dipakai hanya kalau user menyebut clay. Panduan dan perintah ada di [`clay/README.md`](clay/README.md).
 
 ## 3D POV: kamera di dalam dunia (`pov/`, semua channel)
 
