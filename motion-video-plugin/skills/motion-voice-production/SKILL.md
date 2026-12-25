@@ -42,7 +42,7 @@ node ../../../motion-video-plugin/scripts/generate-omniroute-tts.mjs
 ```
 
 - **Output:** `public/audio/narration.mp3`, `public/audio/narration-words.json` and `.motion/tts-report.json`. The report's `engine` is the record of what was used.
-- **Routes:** `TTS_PROVIDER=omniroute` (default) tries OmniRoute first, then Randy's premium key `ELEVENLABS_PREMIUM_API_KEY` (direct to ElevenLabs, engine `elevenlabs-premium`). `TTS_PROVIDER=elevenlabs` swaps the order. A route without its settings is skipped. Only the premium key may go direct; never put a free key there.
+- **Routes:** `TTS_PROVIDER=omniroute` (default) tries OmniRoute first, then the owner's premium key `ELEVENLABS_PREMIUM_API_KEY` (direct to ElevenLabs, engine `elevenlabs-premium`). `TTS_PROVIDER=elevenlabs` swaps the order. A route without its settings is skipped. Only the premium key may go direct; never put a free key there.
 - **Fallback:** when every ElevenLabs route fails, the script switches the whole track to Edge-TTS and prints a `WARNING`. Tell the reviewer when that happens.
 - **Options:** `--voice`, `--model`, `--speed` (default 1.15), `--gap`, `--text-file`. Free keys return `402` for library voices, so use premade voice IDs.
 - **Channel voice:** the script reads the channel's `voice` block in `channel-defaults.json` (channel = the folder two levels up, or `--channel`). Explicit `--voice`, `--model`, `--speed` still win.

@@ -13,7 +13,7 @@
    "handle": "@thearchitales",
    "language": "id",
    "referenceVideo": "output/the-architales/_look-reference",
-   "lookNote": "Look copied verbatim from Animation Video channel Akal dan Otak (Randy, 2026-12-12): brief, style, sound, camera, components, cinema, voice, depth, texture and staging rules. _look-reference is that channel's reference video (kopi-lalu-tidur), kept as the look and tempo reference only; its topic is not this channel's niche. Old TimeForge/Dedaun looks are measurements only (references/channel-profiles/).",
+   "lookNote": "Look copied verbatim from Animation Video channel Akal dan Otak (owner, 2026-12-12): brief, style, sound, camera, components, cinema, voice, depth, texture and staging rules. _look-reference is that channel's reference video (kopi-lalu-tidur), kept as the look and tempo reference only; its topic is not this channel's niche. Old TimeForge/Dedaun looks are measurements only (references/channel-profiles/).",
    "formula": {
     "id": "paradox-reveal",
     "hookArchetype": "Absurd Action"
@@ -366,7 +366,7 @@
    "handle": "@negeridongeng",
    "language": "id",
    "referenceVideo": "output/the-architales/_look-reference",
-   "lookNote": "Look copied verbatim from Animation Video channel Akal dan Otak (Randy, 2026-12-12): brief, style, sound, camera, components, cinema, voice, depth, texture and staging rules. _look-reference is that channel's reference video (kopi-lalu-tidur), kept as the look and tempo reference only; its topic is not this channel's niche. Old Dedaun-style videos stay in output/negeri-dongeng/_legacy/; that look is not used for new videos.",
+   "lookNote": "Look copied verbatim from Animation Video channel Akal dan Otak (owner, 2026-12-12): brief, style, sound, camera, components, cinema, voice, depth, texture and staging rules. _look-reference is that channel's reference video (kopi-lalu-tidur), kept as the look and tempo reference only; its topic is not this channel's niche. Old Dedaun-style videos stay in output/negeri-dongeng/_legacy/; that look is not used for new videos.",
    "formula": {
     "id": "paradox-reveal",
     "hookArchetype": "Absurd Action"

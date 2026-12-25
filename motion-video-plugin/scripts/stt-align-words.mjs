@@ -294,7 +294,7 @@ export function driftStats(words, reference) {
   };
 }
 
-// Free keys first, Randy's premium key (ELEVENLABS_PREMIUM_API_KEY) last, so word timing only spends
+// Free keys first, the owner's premium key (ELEVENLABS_PREMIUM_API_KEY) last, so word timing only spends
 // paid credits when every free key fails.
 export function elevenLabsKeys(env = process.env) {
   const keys = Object.keys(env)

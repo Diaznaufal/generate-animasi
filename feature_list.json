@@ -4,7 +4,7 @@
     "last_updated": "2026-12-14",
     "summary": "14 Dec: Diaz's agent built AngkorWatExplainer from a prompt ending in '.timeforge' and copied old patterns (_legacy <Topic>Explainer.tsx, tes-edge-15s), so the look differed. Added guardrails: CLAUDE.md 'Video Baru: Wajib Baca Dulu' (old words = channel only, never copy _legacy/tes-edge/_look-reference), motion-new-video step 0, init.sh old-skill check, fixed dead benteng-buton references, disabled direct ElevenLabs in _legacy voiceover scripts (init.sh was failing on main). 12 Dec (feat-001): repo ported to the Animation Video production system (motion-video-plugin, motion-* skills, 6 gates, style library, motion-kit with 2D stage and 3D POV, regional costumes). Merged Diaz's main (8ca0a74, 163 videos) and split into two channels, the-architales and negeri-dongeng, both with the Akal dan Otak look; the old videos live unchanged in output/<channel>/_legacy/. Branch feat/motion-system-port, PR to Diaznaufal/generate-animasi.",
     "blockers": [
-      "Channel handles @thearchitales and @negeridongeng are placeholders until Randy confirms them."
+      "Channel handles @thearchitales and @negeridongeng are placeholders until the owner confirms them."
     ],
     "next_step": "feat-002: make the first gated video (Gate 1-6) for each channel; the first approved one replaces _look-reference as that channel's referenceVideo."
   },

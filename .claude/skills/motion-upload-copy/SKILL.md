@@ -90,7 +90,7 @@ Check for current limits when in doubt; platforms change them.
 
 - **Cover:** frame timestamp and what it shows.
 - **TikTok:** auto-captions off when captions are burned in; AI-generated label off (code-made video).
-- **Instagram:** AI label Off (Randy, 9 Dec 2026: the label is only for pure AI-generated video or photos; code-made animation with ElevenLabs voices is not). To tag accounts on the Reel (a museum, historian or source shown in the video), add `Tag people: @handle` with one or more `@handle`s; the upload tool reads only the handles and tags them through the API. Leave the line out when nobody is tagged.
+- **Instagram:** AI label Off (owner, 9 Dec 2026: the label is only for pure AI-generated video or photos; code-made animation with ElevenLabs voices is not). To tag accounts on the Reel (a museum, historian or source shown in the video), add `Tag people: @handle` with one or more `@handle`s; the upload tool reads only the handles and tags them through the API. Leave the line out when nobody is tagged.
 - **YouTube Shorts:** audience, category, and the altered-content answer. Check YouTube's question against the video; a cartoon that shows no realistic people or events normally answers No.
 
 ## Deliverable & Gate

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Makes one narration track with ElevenLabs, falling back whole to Edge-TTS. Two ElevenLabs routes:
-// OmniRoute (OMNIROUTE_BASE_URL + OMNIROUTE_API_KEY) and Randy's premium key (ELEVENLABS_PREMIUM_API_KEY).
+// OmniRoute (OMNIROUTE_BASE_URL + OMNIROUTE_API_KEY) and the owner's premium key (ELEVENLABS_PREMIUM_API_KEY).
 // TTS_PROVIDER=omniroute (default) tries OmniRoute first, TTS_PROVIDER=elevenlabs tries the premium key first;
 // the other route is the backup, then Edge-TTS.
 // The whole text goes in one request: short clips sent alone get read as English or Malay.

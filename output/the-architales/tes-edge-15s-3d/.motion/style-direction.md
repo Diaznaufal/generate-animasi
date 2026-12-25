@@ -55,5 +55,5 @@
 - On-screen words written fresh: HARI 1–3, 60 LANTAI, BUAT MEREKA: 1 DETIK, 400 ORANG SELAMAT, KEAJAIBAN!, STRIKE!, MOBIL BARU, NAMAMU!, $ 3.000.000, UMUR 26 · BELUM PERNAH KALAH, LEMPAR GELANG, GELANG TERAKHIR, UMUR 34, ± 1 TAHUN, MUNGKIN KURANG, TAHUN 1–10, 10 TAHUN BAGIMU / 0 DETIK BAGINYA, MINGGU 1–4, MELESET.
 
 ## 7. Sign-Off
-- **Status:** APPROVED with channel defaults (overnight batch, Randy asleep).
+- **Status:** APPROVED with channel defaults (overnight batch, owner asleep).
 - **Date:** 2026-12-09

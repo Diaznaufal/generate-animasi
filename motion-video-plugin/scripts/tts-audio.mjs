@@ -118,7 +118,7 @@ export async function speakOmniroute({ baseUrl, apiKey, model, voice, input, lan
   throw err;
 }
 
-// Randy's own paid ElevenLabs account, called directly (not through OmniRoute). Only this premium key may
+// the owner's own paid ElevenLabs account, called directly (not through OmniRoute). Only this premium key may
 // go straight to api.elevenlabs.io: free keys get locked for "unusual activity" from server IPs.
 export const ELEVENLABS_URL = "https://api.elevenlabs.io";
 export const PREMIUM_ATTEMPTS = 3;

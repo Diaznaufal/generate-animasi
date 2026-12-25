@@ -36,5 +36,5 @@ light_states: [warm, night, gold]
 approval:
   gate: 3
   status: APPROVED
-  note: Auto-approved with channel defaults (overnight batch 8-9 Dec 2026, Randy asleep)
+  note: Auto-approved with channel defaults (overnight batch 8-9 Dec 2026, owner asleep)
   date: 2026-12-09

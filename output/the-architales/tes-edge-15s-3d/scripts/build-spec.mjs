@@ -116,7 +116,7 @@ const spec = {
   })),
   sfx: SFX.map((c) => ({ name: c.name, atFrame: c.at, volume: c.volume })),
   cameraCheck: { keys: keyCount, seconds: +(TOTAL / 30).toFixed(1), biggestPanPx: Math.round(biggest), problems },
-  approval: { gate: 5, status: "APPROVED", note: "Auto-approved with channel defaults (overnight batch 8-9 Dec 2026, Randy asleep)", date: "2026-12-09" },
+  approval: { gate: 5, status: "APPROVED", note: "Auto-approved with channel defaults (overnight batch 8-9 Dec 2026, owner asleep)", date: "2026-12-09" },
 };
 fs.writeFileSync(".motion/production-spec.json", `${JSON.stringify(spec, null, 2)}\n`);
 console.log(`${SCENES.length} scenes, ${TOTAL} frames (${(TOTAL / 30).toFixed(1)} s), ${keyCount} camera keys, biggest pan ${Math.round(biggest)} px, ${SFX.length} cues`);
