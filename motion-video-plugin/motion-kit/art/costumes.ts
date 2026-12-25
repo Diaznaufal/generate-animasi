@@ -33,6 +33,11 @@ const BUTON_SOURCES = [
   "Traveloka, Pakaian Adat Buton: kampurui (pria), bia (sarung tenun Buton)",
 ];
 
+const NIAS_SELATAN_SOURCES = [
+  "Museum Pusaka Nias (museum-nias.org): Baru Oholu sebagai pakaian tradisional pria Nias serta tiga warna utama busana adat Nias (merah, kuning/emas, hitam)",
+  "Studi etnografi pakaian adat Nias (Repositori USU & dokumentasi budaya Nias Selatan): simbolisme warna merah (keberanian), kuning/emas (kemuliaan), hitam (tanah air/keteguhan)",
+];
+
 export const COSTUMES: Record<string, Costume> = {
   "buton-adat": {
     id: "buton-adat",
@@ -66,6 +71,19 @@ export const COSTUMES: Record<string, Costume> = {
     keris: true,
     tombak: true,
     shield: { color: "#8A5A2E", rim: "#E2B04A" },
+  },
+  "nias-selatan-adat": {
+    id: "nias-selatan-adat",
+    label: "Pria Nias Selatan, pakaian adat sederhana (Baru Oholu)",
+    region: "Nias Selatan (Sumatera Utara)",
+    era: "Tradisi adat Nias Selatan (abad 18 hingga pelestarian kini)",
+    status: "rekonstruksi",
+    sources: NIAS_SELATAN_SOURCES,
+    note: "Tiga warna utama (merah, kuning/emas, hitam) dan nama Baru Oholu bersumber dari Museum Pusaka Nias (museum-nias.org) dan kajian etnografi Nias. Detail yang disederhanakan/belum terverifikasi dari foto arsip primer: potongan rompi tanpa lengan (rig Kit.tsx memakai lengan penuh), tanpa motif segitiga ni'ohulayo detail agar tidak mengarang pola, celana gelap panjang sederhana sebagai pengganti bawahan tradisional, serta tanpa penutup kepala bangsawan (Takula/Saembu Ana'a) dan tanpa senjata perang (Tolögu/Baluse) karena figur adalah warga pengamat non-perang. Catat 'rekonstruksi' di Fakta & Sumber.",
+    shirt: "#A62B24",
+    trousers: "#232122",
+    collar: "#E0A82E",
+    sash: "#E0A82E",
   },
 };
 
