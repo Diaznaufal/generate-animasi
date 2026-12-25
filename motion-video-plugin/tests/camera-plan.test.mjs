@@ -410,11 +410,13 @@ test("3D: a snap or settle has a limit of its own", () => {
 
 import { checkCelPlan, checkClayPlan } from "../scripts/check-camera-plan.mjs";
 
-test("cel-3d: allowed on The Architales only, and its kit exists", async () => {
-  const using = Object.keys(channels).filter((slug) => channels[slug].staging?.allowed.includes("cel-3d"));
-  assert.deepEqual(using, ["the-architales"]);
-  const { kit } = channels["the-architales"].staging["cel-3d"];
-  for (const file of ["cel.js", "page.js", "CelFilm.tsx", "film.example.js", "README.md"]) await readFile(new URL(`../../${kit}${file}`, import.meta.url));
+test("cel-3d: every channel names it with a warning and never offers it plainly, and its kit exists", async () => {
+  for (const [slug, { staging }] of Object.entries(channels)) {
+    assert.deepEqual(staging.allowed, ["stage-2d", "pov-3d"], `${slug}: Gate 1 offers stage-2d and pov-3d`);
+    assert.deepEqual(staging.withWarning, ["cel-3d"], `${slug}: cel-3d is named with its warning`);
+    assert.ok(staging["cel-3d"]?.warning?.length > 40, `${slug}: cel-3d needs its warning text`);
+    for (const file of ["cel.js", "page.js", "CelFilm.tsx", "film.example.js", "README.md"]) await readFile(new URL(`../../${staging["cel-3d"].kit}${file}`, import.meta.url));
+  }
 });
 
 test("cel-3d: the film must exist, match the spec length and have a cover", async () => {

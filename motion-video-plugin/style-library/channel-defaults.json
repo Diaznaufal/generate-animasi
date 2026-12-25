@@ -328,10 +328,12 @@
     "reference": "Animation Video repo output/akal-dan-otak/langganan-terima-kasih (LanggananTerimaKasihCinema); props {\"texture\": false} gives the before version"
    },
    "staging": {
-    "rule": "Tiga cara panggung, dipilih per video di Gate 1: stage-2d (panggung datar lama: kamera geser/zoom di bidang art), pov-3d (kamera berdiri di dalam dunia 3D: dinding 3/4, tinggi kamera berubah, tokoh terlihat dari depan dan belakang) atau cel-3d (dunia 3D bernada rata dengan garis tinta, three.js di dalam Remotion). clay-3d (film mainan plastisin, render C++ di PC desktop) tidak ditawarkan: hanya dipakai kalau user menyebut clay (onRequest). \"3D\" tanpa nama: tanyakan pov-3d atau cel-3d. Agen merekomendasikan satu dengan alasan dari referensi dan ide video, lalu user memutuskan. Tidak ada default: pilih dari isi cerita, bukan kebiasaan. Run otomatis tanpa user (approve all, runner harian) memakai stage-2d. Spec mencatat 'staging'; tanpa field itu video dianggap stage-2d.",
+    "rule": "Dua cara panggung ditawarkan di Gate 1, dipilih per video: stage-2d (panggung datar: kamera geser/zoom di bidang art) atau pov-3d (kamera berdiri di dalam dunia 3D: dinding 3/4, tinggi kamera berubah, tokoh terlihat dari depan dan belakang). Agen merekomendasikan satu dari dua itu dengan alasan dari referensi dan ide video, lalu user memutuskan. Tidak ada default: pilih dari isi cerita, bukan kebiasaan. cel-3d (dunia 3D bernada rata dengan garis tinta, three.js di dalam Remotion) disebut sebagai pilihan tambahan (withWarning): selalu bersama peringatan di staging.cel-3d.warning, dan tidak pernah jadi rekomendasi. clay-3d (film mainan plastisin, render C++ di PC desktop) tidak ditawarkan: hanya dipakai kalau user menyebut clay (onRequest). \"3D\" tanpa nama berarti pov-3d. Run otomatis tanpa user (approve all, runner harian) memakai stage-2d. Spec mencatat 'staging'; tanpa field itu video dianggap stage-2d.",
     "allowed": [
      "stage-2d",
-     "pov-3d",
+     "pov-3d"
+    ],
+    "withWarning": [
      "cel-3d"
     ],
     "onRequest": [
@@ -349,6 +351,7 @@
     },
     "cel-3d": {
      "kit": "motion-video-plugin/motion-kit/cel/",
+     "warning": "Berat dan lama. Setiap tempat, properti dan tokoh dimodel dengan kode per video, jadi pembuatannya jauh lebih lama daripada stage-2d atau pov-3d. Render butuh GPU (--gl=angle): 21 detik untuk 10 detik video di PC dengan GTX 1060; di laptop tanpa GPU khusus belum pernah diukur dan bisa jauh lebih lama. Belum ada video cel-3d yang terbit.",
      "reference": "motion-video-plugin/motion-kit/cel/film.example.js (contoh 10 detik dari kit); belum ada video cel-3d di channel ini",
      "cast": "Dimodel per video dari bagian bulat sederhana (add, ball, cyl, rbox di motion-kit/cel/cel.js); tanpa wajah.",
      "renderHost": "PC Windows dengan GPU, --gl=angle; 21 detik untuk 10 detik di 1080x1920 (GTX 1060). Runner server belum pernah memakainya."
@@ -681,10 +684,13 @@
     "reference": "Animation Video repo output/akal-dan-otak/langganan-terima-kasih (LanggananTerimaKasihCinema); props {\"texture\": false} gives the before version"
    },
    "staging": {
-    "rule": "Dua cara panggung, dipilih per video di Gate 1: stage-2d (panggung datar lama: kamera geser/zoom di bidang art) atau pov-3d (kamera berdiri di dalam dunia 3D: dinding 3/4, tinggi kamera berubah, tokoh terlihat dari depan dan belakang). Agen merekomendasikan satu dengan alasan dari referensi dan ide video, lalu user memutuskan. Tidak ada default: pilih dari isi cerita, bukan kebiasaan. Run otomatis tanpa user (approve all, runner harian) memakai stage-2d. Spec mencatat 'staging'; tanpa field itu video dianggap stage-2d.",
+    "rule": "Dua cara panggung ditawarkan di Gate 1, dipilih per video: stage-2d (panggung datar: kamera geser/zoom di bidang art) atau pov-3d (kamera berdiri di dalam dunia 3D: dinding 3/4, tinggi kamera berubah, tokoh terlihat dari depan dan belakang). Agen merekomendasikan satu dari dua itu dengan alasan dari referensi dan ide video, lalu user memutuskan. Tidak ada default: pilih dari isi cerita, bukan kebiasaan. cel-3d (dunia 3D bernada rata dengan garis tinta, three.js di dalam Remotion) disebut sebagai pilihan tambahan (withWarning): selalu bersama peringatan di staging.cel-3d.warning, dan tidak pernah jadi rekomendasi. \"3D\" tanpa nama berarti pov-3d. Run otomatis tanpa user (approve all, runner harian) memakai stage-2d. Spec mencatat 'staging'; tanpa field itu video dianggap stage-2d.",
     "allowed": [
      "stage-2d",
      "pov-3d"
+    ],
+    "withWarning": [
+     "cel-3d"
     ],
     "guide": "motion-video-plugin/skills/motion-brainstorming/references/staging.md",
     "pov-3d": {
@@ -695,6 +701,13 @@
      "minCutTurn": 20,
      "minCutDistanceRatio": 1.25,
      "cast": "Person dari motion-kit/art/Kit.tsx lewat motion-kit/pov/person.tsx (figure, sitFor, hipAt, handAt)."
+    },
+    "cel-3d": {
+     "kit": "motion-video-plugin/motion-kit/cel/",
+     "warning": "Berat dan lama. Setiap tempat, properti dan tokoh dimodel dengan kode per video, jadi pembuatannya jauh lebih lama daripada stage-2d atau pov-3d. Render butuh GPU (--gl=angle): 21 detik untuk 10 detik video di PC dengan GTX 1060; di laptop tanpa GPU khusus belum pernah diukur dan bisa jauh lebih lama. Belum ada video cel-3d yang terbit.",
+     "reference": "motion-video-plugin/motion-kit/cel/film.example.js (contoh 10 detik dari kit); belum ada video cel-3d di channel ini",
+     "cast": "Dimodel per video dari bagian bulat sederhana (add, ball, cyl, rbox di motion-kit/cel/cel.js); tanpa wajah.",
+     "renderHost": "PC Windows dengan GPU, --gl=angle; 21 detik untuk 10 detik di 1080x1920 (GTX 1060). Runner server belum pernah memakainya."
     }
    }
   }

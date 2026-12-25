@@ -560,8 +560,9 @@ async function main(projectArg) {
   // without the format name, so the project code decides too.
   const track = /AmalKit/.test(channel?.components ?? "") || /\bbuildCamTrack\b/.test(srcText) ? "continuous" : "scene";
   const result = pov || clay || cel ? { errors: [], stats: {}, targetsChecked: false } : checkCameraPlan(spec, channel?.camera, sources, { track });
-  // A staging in `onRequest` (clay-3d) is no longer offered at Gate 1 but still builds when the user asks for it.
-  const usable = [...(channel?.staging?.allowed ?? ["stage-2d"]), ...(channel?.staging?.onRequest ?? [])];
+  // A staging in `withWarning` (cel-3d) is named at Gate 1 with its warning, and one in `onRequest` (clay-3d) is not offered:
+  // both still build when the user chooses them.
+  const usable = [...(channel?.staging?.allowed ?? ["stage-2d"]), ...(channel?.staging?.withWarning ?? []), ...(channel?.staging?.onRequest ?? [])];
   if (spec.staging && !usable.includes(spec.staging)) {
     result.errors.push(`staging "${spec.staging}" is not allowed for this channel (${(channel?.staging?.allowed ?? ["stage-2d"]).join(", ")})`);
   } else if (pov) {

@@ -1,19 +1,19 @@
-# Staging: 2D stage, 3D POV or 3D cel
+# Staging: 2D stage or 3D POV (3D cel as an extra, with a warning)
 
-Every new video picks one staging at Gate 1. Since 25 Dec 2026 `cel-3d` takes the place of `clay-3d` in this choice; the clay kit stays and is used only on request (see the end of "How to choose"). The agent chooses from the reference and the idea, because 3D does not suit every video.
+Every new video picks one staging at Gate 1. Two stagings are offered on every channel: `stage-2d` and `pov-3d`. The agent recommends one of the two from the reference and the idea, because 3D does not suit every video. `cel-3d` is an extra choice on every channel: it is named after the recommendation, always with its warning, and is never the recommendation. `clay-3d` is used only on request (see the end of "How to choose").
 
 | Staging | Camera | Kit | Reference |
 |---|---|---|---|
 | `stage-2d` | Pans and zooms across flat or depth planes of art, like a stage seen from the stalls | `motion-kit/cinema/` (Cinema, DepthStage, Texture) | the channel's `referenceVideo` |
 | `pov-3d` | Stands inside a world built in metres: walls at 3/4, camera height changes per shot, figures seen from the front and the back | `motion-kit/pov/` (+ Cinema, Texture) | No pilot yet in this channel: start from `motion-kit/pov/host.example.tsx`; the first approved pov-3d video becomes the reference (`staging.pov-3d.reference`) |
-| `cel-3d` (The Architales only) | Real 3D world in flat cel tones with a thin ink line: a free camera, lamps that paint hard bands of light, hard shadows | `motion-kit/cel/` (three.js inside Remotion) | `motion-kit/cel/film.example.js` (no published video yet) |
+| `cel-3d` (extra choice, named with its warning) | Real 3D world in flat cel tones with a thin ink line: a free camera, lamps that paint hard bands of light, hard shadows | `motion-kit/cel/` (three.js inside Remotion) | `motion-kit/cel/film.example.js` (no published video yet) |
 
-**When the user just says "3D"** on a channel that allows `cel-3d`, ask which one: `pov-3d` (the channel's cartoon drawings, camera inside the room) or `cel-3d` (a modelled 3D world, cel tones and ink line). "Cel", "cel tinta", "toon" or "anime" means `cel-3d`. "Clay", "plastisin" or "playdough" means `clay-3d`, which is on request only.
+**When the user just says "3D"**, that means `pov-3d` (the channel's cartoon drawings, camera inside the room). "Cel", "cel tinta", "toon" or "anime" means `cel-3d`: give its warning first, then build it if the user still wants it. "Clay", "plastisin" or "playdough" means `clay-3d`, which is on request only.
 
-Every channel allows `stage-2d` and `pov-3d` (`staging.allowed` in `style-library/channel-defaults.json`).
+Every channel offers `stage-2d` and `pov-3d` (`staging.allowed` in `style-library/channel-defaults.json`) and names `cel-3d` with a warning (`staging.withWarning`).
 
 - **The cast is the real cost.** Each video draws its own characters, mostly in profile. In 3D every character needs a front and a back view, drawn in the same units as its side art: about 30-45 minutes per character. Without them the cast is only ever seen from the side, the look 3D is meant to leave behind. Soldiers and townsfolk use the `Person` rig, which already has front and back views (`motion-kit/pov/person.tsx`), so they cost no new art (`staging.pov-3d.cast`). Only new characters outside that rig (a ruler in period dress, an animal) need it.
-- **Unattended runs** (the daily runner, "approve all") use `stage-2d`. `pov-3d` and `cel-3d` are only chosen with the user at Gate 1.
+- **Unattended runs** (the daily runner, "approve all") use `stage-2d`. `pov-3d` is only chosen with the user at Gate 1, and `cel-3d` only by the user after its warning.
 
 ## How to choose
 
@@ -35,16 +35,29 @@ Score the idea against both columns. Recommend the side with more matches, give 
 
 When the idea is half and half, choose by the opening and the climax: where they happen in a place, `pov-3d`; where they happen in an idea, `stage-2d`.
 
-**`cel-3d` fits when** the user asks for it, or when light and camera carry the video: a night room with a lamp, a storm, a macro push into a small object, a snap zoom or a whip between two things in one place. Tell the user the cost before they choose:
-- Every place, prop and character is modelled in code per video. The kit has the look, the page layer and one example set, not a library of props.
-- The cast is simple rounded parts. Do not use it when the video needs detailed drawn faces or many different characters.
-- Rendering is fast: 10 seconds took 21 s on a Windows PC with a GTX 1060 (25 Dec 2026). The automation server has not rendered it.
+## What the staging part of the Gate 1 message holds
+
+Three parts, in this order:
+
+1. **The two options and the recommendation.** `stage-2d` and `pov-3d`, each in one line, then the one you recommend with a one-sentence reason that names the matches from the lists above.
+2. **One line for `cel-3d`, with its warning.** Say that `cel-3d` (a modelled 3D world in cel tones with an ink line) is also possible, and give the warning from `staging.cel-3d.warning` in the channel's defaults: it is heavy and slow.
+3. **The question.** Ask the user to choose.
+
+`cel-3d` suits a video where light and camera carry the story: a night room with a lamp, a storm, a macro push into a small object. Say so in part 2 when the idea is like that. The recommendation in part 1 still names `stage-2d` or `pov-3d`.
+
+**Why `cel-3d` is heavy and slow:**
+- Every place, prop and character is modelled in code per video. The kit has the look, the page layer and one example set, not a library of props. This takes much longer than `stage-2d` art or a `pov-3d` set.
+- The cast is simple rounded parts, with no drawn faces. It does not suit a video with detailed faces or many different characters.
+- Rendering needs a GPU (`--gl=angle`). 10 seconds took 21 s on a Windows PC with a GTX 1060 (25 Dec 2026). On a laptop without a dedicated GPU it has not been measured and can take much longer. The automation server has not rendered it.
+- No published video uses it yet, so there is no reference video to match.
+
+When the user picks `cel-3d` after the warning, record it with the note that the warning was given.
 
 How to build it: `motion-kit/cel/README.md`.
 
 **`clay-3d` is on request only.** It is not offered at Gate 1 (since 25 Dec 2026). Use it only when the user names clay. Its kit, checks and guide: `motion-kit/clay/README.md`. The cost: about 4 hours of rendering for 63 seconds on a desktop PC, with new props modelled in C++; the automation server does not render it.
 
-Write the result in `.motion/creative-brief.md` as `Staging: stage-2d | pov-3d | cel-3d` (or `clay-3d` on request) with the reason, and later as `"staging"` in `production-spec.json`. A spec without the field is `stage-2d`.
+Write the result in `.motion/creative-brief.md` as `Staging: stage-2d | pov-3d` (or `cel-3d` after its warning, or `clay-3d` on request) with the reason, and later as `"staging"` in `production-spec.json`. A spec without the field is `stage-2d`.
 
 ## Rules for pov-3d (from the reviews of 9 Dec 2026)
 
