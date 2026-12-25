@@ -27,7 +27,7 @@ diaz/
 ./init.sh
 ```
 
-Video baru: minta agen membuat video (skill `motion-director` → `motion-new-video`). Project dibuat di `output/<channel>/<slug>/` dan melewati Gate 1–6. Di Gate 1 agen merekomendasikan panggung `stage-2d` atau `pov-3d`. Tampilan channel disalin dari Akal dan Otak; pilihan akhir di tanganmu.
+Video baru: minta agen membuat video (skill `motion-director` → `motion-new-video`). Project dibuat di `output/<channel>/<slug>/` dan melewati Gate 1–6. Di Gate 1 agen merekomendasikan panggung `stage-2d` atau `pov-3d` (The Architales: juga `cel-3d`). Tampilan channel disalin dari Akal dan Otak; pilihan akhir di tanganmu.
 
 Per project:
 
