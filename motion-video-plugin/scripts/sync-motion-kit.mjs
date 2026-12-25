@@ -5,9 +5,18 @@
 //
 // Parts (default: all): fonts, transitions, shot-cuts, cinema. Code lands in <project>/<to>/ under its kit folder (fonts/, transitions/, cinema/) and font files
 // in <project>/public/fonts/. Running it again overwrites the copies with the kit's current version.
+//
+// New videos use locked copies in src/kit/ and one shared install per machine instead (code in video-kit.mjs):
+//
+//   sync-motion-kit.mjs new <project-dir> [sound...]     start a video, then link the shared install
+//   sync-motion-kit.mjs setup <project-dir>              link the shared install, installing it once per machine
+//   sync-motion-kit.mjs check <project-dir>              fail if a locked file was edited
+//   sync-motion-kit.mjs update <project-dir>             move an unfinished video to today's kit
+//   sync-motion-kit.mjs sounds <project-dir> <sound...>  add shared sounds to public/sfx/
 import { cp, mkdir, readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { addSounds, checkProject, newProject, setupProject, storeSizes, updateProject } from "./video-kit.mjs";
 
 const kitDir = fileURLToPath(new URL("../motion-kit/", import.meta.url));
 
@@ -61,8 +70,54 @@ async function missingPackages(project, parts) {
   return out;
 }
 
+function setup(project) {
+  const { dir, installed } = setupProject({ project });
+  console.log(`video kit: ${installed ? "installed" : "reused"} ${dir}`);
+  if (installed) for (const { name, mb } of storeSizes()) console.log(`video kit: store ${name} ${mb} MB`);
+}
+
+/** Locked-copy commands. Each gets the project folder and the remaining arguments. */
+const COMMANDS = {
+  new: (project, sounds) => {
+    newProject({ project, sounds });
+    setup(project);
+  },
+  setup,
+  check: (project) => {
+    const { errors, warnings } = checkProject({ project });
+    for (const line of warnings) console.log(`video kit: warning: ${line}`);
+    if (errors.length > 0) throw new Error(`KIT CHECK: FAIL\n  ${errors.join("\n  ")}`);
+    console.log("KIT CHECK: PASS");
+  },
+  update: (project) => {
+    const { changed } = updateProject({ project });
+    console.log(changed.length > 0 ? `video kit: updated ${changed.length} files\n  ${changed.join("\n  ")}` : "video kit: already current");
+    setup(project);
+  },
+  sounds: (project, names) => {
+    if (names.length === 0) throw new Error("name at least one sound");
+    addSounds({ project, names });
+    console.log(`video kit: added ${names.join(", ")}`);
+  },
+};
+
+function runCommand([name, project, ...rest]) {
+  if (!project) {
+    console.error(`usage: sync-motion-kit.mjs ${name} <project-dir>`);
+    process.exit(2);
+  }
+  try {
+    COMMANDS[name](path.resolve(project), rest);
+    process.exit(0);
+  } catch (error) {
+    console.error(`video kit: ${error.message}`);
+    process.exit(1);
+  }
+}
+
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const args = process.argv.slice(2);
+  if (Object.hasOwn(COMMANDS, args[0])) runCommand(args);
   const toAt = args.indexOf("--to");
   const to = toAt >= 0 ? args.splice(toAt, 2)[1] : undefined;
   const [project, ...parts] = args;
