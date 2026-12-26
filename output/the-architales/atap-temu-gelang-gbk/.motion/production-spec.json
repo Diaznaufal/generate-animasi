@@ -1,0 +1,1225 @@
+{
+  "project": "Atap Temu Gelang Stadion Utama Gelora Bung Karno — Cincin Baja Tanpa Tiang Tengah",
+  "version": "1.0.0",
+  "channel": "the-architales",
+  "format": "kisah-sejarah",
+  "staging": "stage-2d",
+  "composition": {
+    "id": "AtapTemuGelangGbk",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "totalDurationFrames": 1584
+  },
+  "cover": {
+    "badge": "THE ARCHITALES",
+    "title": "Atap Baja GBK Tanpa Tiang"
+  },
+  "style": {
+    "selectionPath": ".motion/style-selection.yaml",
+    "directionPath": ".motion/style-direction.md",
+    "tokensPath": ".motion/style-tokens.json",
+    "motionPackage": "explorer-2-5d"
+  },
+  "requiredRemotionSkills": [
+    "remotion-best-practices",
+    "remotion-markup",
+    "remotion-captions",
+    "remotion-render"
+  ],
+  "audio": {
+    "narration": {
+      "file": "public/audio/narration.mp3",
+      "wordTimings": "public/audio/narration-words.json",
+      "manifest": ".motion/audio-manifest.json",
+      "durationSeconds": 51.984,
+      "durationFrames": 1560,
+      "startFrame": 0,
+      "volume": 1,
+      "engine": "edge-tts id-ID-ArdiNeural (rate +0%)",
+      "wordTimingMethod": "edge-tts-word-boundary"
+    },
+    "music": {
+      "file": "public/sfx/bed.mp3",
+      "volume": 0.2
+    },
+    "sfxDir": "public/sfx",
+    "sfxGenerator": "scripts/make-bed.py"
+  },
+  "captions": {
+    "maxWordsPerGroup": 2,
+    "mergeWordsUpToChars": 3,
+    "centerY": 1344,
+    "switchOn": "spoken word start",
+    "stripPunctuation": true,
+    "replacements": [
+      {
+        "words": [
+          "lima",
+          "ribu",
+          "ton"
+        ],
+        "text": "5.000 ton"
+      },
+      {
+        "words": [
+          "sembilan",
+          "belas",
+          "enam",
+          "puluh",
+          "dua"
+        ],
+        "text": "1962"
+      },
+      {
+        "words": [
+          "seratus",
+          "ribu"
+        ],
+        "text": "100.000"
+      },
+      {
+        "words": [
+          "empat",
+          "puluh",
+          "delapan",
+          "meter"
+        ],
+        "text": "48 meter"
+      },
+      {
+        "words": [
+          "sembilan",
+          "puluh",
+          "enam"
+        ],
+        "text": "96"
+      },
+      {
+        "words": [
+          "delapan",
+          "belas",
+          "meter"
+        ],
+        "text": "18 meter"
+      },
+      {
+        "words": [
+          "sembilan",
+          "belas",
+          "sembilan",
+          "puluh",
+          "tiga"
+        ],
+        "text": "1993"
+      }
+    ]
+  },
+  "jokeBeats": [],
+  "texture": {
+    "kit": "motion-kit/cinema/Texture.tsx",
+    "paper": 0.4,
+    "line": 0.32,
+    "rough": false,
+    "surfaces": [
+      {
+        "target": "stadium-concrete-walls",
+        "layers": [
+          "plaster",
+          "stucco",
+          "slab"
+        ]
+      },
+      {
+        "target": "plaza-and-tribune-floor",
+        "layers": [
+          "stone",
+          "patches"
+        ]
+      },
+      {
+        "target": "tribune-wood-benches",
+        "layers": [
+          "wood",
+          "woodV"
+        ]
+      },
+      {
+        "target": "spectator-fabric-flags",
+        "layers": [
+          "fabric"
+        ]
+      },
+      {
+        "target": "senayan-park-foliage",
+        "layers": [
+          "leaf",
+          "grass",
+          "grass2"
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S01_Hook_AtapMelayang",
+      "startFrame": 0,
+      "durationInFrames": 169,
+      "wordsFrom": 3,
+      "componentPath": "src/scenes/S01HookAtapMelayang.tsx",
+      "beat": "Beat 1 — Inversion Hook",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "new:gbk-tribune-wide",
+        "new:gbk-steel-overhang",
+        "kit:Figure(modern-spectator)"
+      ],
+      "light": "warm",
+      "anchor": {
+        "x": 540,
+        "y": 840
+      },
+      "cameraPreset": "parallax-2-5d",
+      "objectMotionPresets": [
+        "spring-pop",
+        "pulse-ripple",
+        "puppet-sway"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 540,
+          "cy": 760,
+          "zoom": 1.44,
+          "ease": "glide"
+        },
+        {
+          "at": 30,
+          "cx": 540,
+          "cy": 735,
+          "zoom": 1.48,
+          "ease": "snap"
+        },
+        {
+          "at": 61,
+          "cx": 540,
+          "cy": 820,
+          "zoom": 1.34,
+          "ease": "settle"
+        },
+        {
+          "at": 93,
+          "cx": 540,
+          "cy": 835,
+          "zoom": 1.32,
+          "ease": "glide"
+        },
+        {
+          "at": 135,
+          "cx": 540,
+          "cy": 860,
+          "zoom": 1,
+          "ease": "settle"
+        },
+        {
+          "at": 169,
+          "cx": 540,
+          "cy": 855,
+          "zoom": 0.99,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 14,
+        "reason": "Perpindahan dari ruang dalam tribun GBK menuju kartu peta lokasi Jakarta."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          }
+        ],
+        "lights": [
+          {
+            "x": 910,
+            "y": 260,
+            "radius": 340,
+            "color": "#FFF3C8",
+            "kind": "glow",
+            "source": "midday sun over Senayan"
+          }
+        ],
+        "rays": [
+          {
+            "x": 910,
+            "y": 260,
+            "angle": 126,
+            "length": 1320,
+            "spread": 34,
+            "count": 5,
+            "color": "#FFF3C8",
+            "intensity": 0.36,
+            "source": "sun through stadium ring opening"
+          }
+        ],
+        "beats": [
+          {
+            "at": 32,
+            "kind": "sweep",
+            "color": "#FFF3C8",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 3,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "sky",
+          "k": 40
+        },
+        {
+          "id": "senayan-skyline",
+          "k": 5.5
+        },
+        {
+          "id": "stadium-far-bowl",
+          "k": 2.2
+        },
+        {
+          "id": "truss-mid-frame",
+          "k": 1.3
+        },
+        {
+          "id": "actors",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.62
+        }
+      ],
+      "ambient": [
+        "clouds drift",
+        "stadium birds",
+        "spectator fabric flags wave",
+        "sun dust motes"
+      ],
+      "namedMoves": [
+        {
+          "move": "pull-back",
+          "at": 93,
+          "seconds": 1.4,
+          "beat": "membuka lebar tribun lapang GBK tanpa tiang di depan penonton"
+        }
+      ]
+    },
+    {
+      "id": "S02_Lokasi_Skala48m",
+      "startFrame": 155,
+      "durationInFrames": 330,
+      "wordsFrom": 162,
+      "componentPath": "src/scenes/S02LokasiSkala48m.tsx",
+      "beat": "Beat 2 — Peta Senayan, 1962, 100.000 & Bentang 48 m",
+      "archetypeId": "split-screen",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "new:map-jakarta-senayan",
+        "new:gbk-steel-overhang",
+        "kit:Figure(modern-spectator)"
+      ],
+      "light": "warm",
+      "anchor": {
+        "x": 540,
+        "y": 850
+      },
+      "cameraPreset": "slow-push-in",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "puppet-sway"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 520,
+          "cy": 840,
+          "zoom": 1.05,
+          "ease": "glide"
+        },
+        {
+          "at": 37,
+          "cx": 490,
+          "cy": 820,
+          "zoom": 1.36,
+          "ease": "settle"
+        },
+        {
+          "at": 113,
+          "cx": 525,
+          "cy": 835,
+          "zoom": 1.24,
+          "ease": "glide"
+        },
+        {
+          "at": 145,
+          "cx": 545,
+          "cy": 845,
+          "zoom": 1.18,
+          "ease": "settle"
+        },
+        {
+          "at": 199,
+          "cx": 380,
+          "cy": 860,
+          "zoom": 1.32,
+          "ease": "whip"
+        },
+        {
+          "at": 224,
+          "cx": 385,
+          "cy": 855,
+          "zoom": 1.3,
+          "ease": "glide"
+        },
+        {
+          "at": 297,
+          "cx": 695,
+          "cy": 830,
+          "zoom": 1.12,
+          "ease": "settle"
+        },
+        {
+          "at": 330,
+          "cx": 640,
+          "cy": 845,
+          "zoom": 1.06,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 14,
+        "reason": "Perpindahan dari pengukuran skala siang hari menuju simulasi ancaman beban gravitasi dan angin."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          }
+        ],
+        "lights": [
+          {
+            "x": 900,
+            "y": 270,
+            "radius": 320,
+            "color": "#FFF3C8",
+            "kind": "glow",
+            "source": "midday sun"
+          },
+          {
+            "x": 490,
+            "y": 820,
+            "radius": 150,
+            "color": "#FFD76A",
+            "kind": "glow",
+            "source": "Senayan Jakarta map pin",
+            "on": [
+              15,
+              110
+            ]
+          }
+        ],
+        "rays": [
+          {
+            "x": 900,
+            "y": 270,
+            "angle": 124,
+            "length": 1240,
+            "spread": 30,
+            "count": 4,
+            "color": "#FFF3C8",
+            "intensity": 0.3,
+            "source": "midday sun"
+          }
+        ],
+        "beats": [
+          {
+            "at": 33,
+            "kind": "pulse",
+            "color": "#FFD76A",
+            "length": 14
+          }
+        ]
+      },
+      "drift": 3,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "sky",
+          "k": 40
+        },
+        {
+          "id": "senayan-skyline",
+          "k": 5.5
+        },
+        {
+          "id": "stadium-far-bowl",
+          "k": 2.2
+        },
+        {
+          "id": "truss-mid-frame",
+          "k": 1.3
+        },
+        {
+          "id": "actors",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.62
+        }
+      ],
+      "ambient": [
+        "map pin pulse",
+        "clouds drift",
+        "spectator breathes",
+        "senayan park foliage sways"
+      ],
+      "namedMoves": [
+        {
+          "move": "truck",
+          "at": 224,
+          "seconds": 2.43,
+          "beat": "kamera menyusuri panjang bentang baja 48 meter di atas figur penonton"
+        }
+      ]
+    },
+    {
+      "id": "S03_Ancaman_BebanPandang",
+      "startFrame": 471,
+      "durationInFrames": 338,
+      "wordsFrom": 477,
+      "componentPath": "src/scenes/S03AncamanBebanPandang.tsx",
+      "beat": "Beat 3 — Ancaman Gravitasi, Angin & Pandangan Terhalang",
+      "archetypeId": "comparison",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "new:single-cantilever-stress",
+        "flow-arrow-connector",
+        "kit:Figure(modern-spectator)"
+      ],
+      "light": "night",
+      "anchor": {
+        "x": 540,
+        "y": 820
+      },
+      "cameraPreset": "seismic-handheld",
+      "objectMotionPresets": [
+        "pulse-ripple",
+        "kinetic-whip",
+        "spring-pop"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 520,
+          "cy": 820,
+          "zoom": 1.12,
+          "ease": "glide",
+          "roll": -2
+        },
+        {
+          "at": 70,
+          "cx": 555,
+          "cy": 800,
+          "zoom": 1.34,
+          "ease": "settle",
+          "roll": -4
+        },
+        {
+          "at": 114,
+          "cx": 485,
+          "cy": 785,
+          "zoom": 1.46,
+          "ease": "glide",
+          "roll": -3
+        },
+        {
+          "at": 158,
+          "cx": 470,
+          "cy": 775,
+          "zoom": 1.54,
+          "ease": "snap",
+          "roll": 3
+        },
+        {
+          "at": 195,
+          "cx": 605,
+          "cy": 855,
+          "zoom": 1.24,
+          "ease": "whip",
+          "roll": 0
+        },
+        {
+          "at": 249,
+          "cx": 580,
+          "cy": 845,
+          "zoom": 1.36,
+          "ease": "snap",
+          "roll": 0
+        },
+        {
+          "at": 301,
+          "cx": 540,
+          "cy": 840,
+          "zoom": 1.16,
+          "ease": "settle",
+          "roll": 0
+        },
+        {
+          "at": 338,
+          "cx": 540,
+          "cy": 835,
+          "zoom": 1.12,
+          "ease": "glide",
+          "roll": 0
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "iris",
+        "origin": [
+          0.5,
+          0.5
+        ],
+        "durationInFrames": 18,
+        "move": "lingkaran terbuka dari titik tumpu rangka baja menuju bedah sistem atap temu gelang"
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "tension"
+          }
+        ],
+        "lights": [
+          {
+            "x": 520,
+            "y": 420,
+            "radius": 280,
+            "color": "#FF9E75",
+            "kind": "glow",
+            "source": "stadium floodlight tension"
+          },
+          {
+            "x": 470,
+            "y": 775,
+            "radius": 180,
+            "color": "#EF4444",
+            "kind": "glow",
+            "source": "steel stress fracture highlight",
+            "on": [
+              110,
+              175
+            ]
+          }
+        ],
+        "rays": [
+          {
+            "x": 260,
+            "y": 360,
+            "angle": 44,
+            "length": 1020,
+            "spread": 28,
+            "count": 4,
+            "color": "#FFB48C",
+            "intensity": 0.3,
+            "source": "stadium roof gap floodlight"
+          }
+        ],
+        "beats": [
+          {
+            "at": 156,
+            "kind": "flash",
+            "color": "#FF785A",
+            "length": 14
+          }
+        ]
+      },
+      "drift": 5,
+      "impacts": [
+        156,
+        249
+      ],
+      "planes": [
+        {
+          "id": "sky",
+          "k": 40
+        },
+        {
+          "id": "far-senayan",
+          "k": 4
+        },
+        {
+          "id": "outer-ring-back",
+          "k": 1.35
+        },
+        {
+          "id": "actors",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.62
+        }
+      ],
+      "ambient": [
+        "wind gusts sweep",
+        "distant stadium lamps flicker",
+        "falling tension dust"
+      ],
+      "namedMoves": []
+    },
+    {
+      "id": "S04_Rahasia_TemuGelang",
+      "startFrame": 791,
+      "durationInFrames": 454,
+      "wordsFrom": 798,
+      "componentPath": "src/scenes/S04RahasiaTemuGelang.tsx",
+      "beat": "Beat 4 — 96 Rangka Jungkat-Jungkit, Ekor 18 m & Cincin 360 Derajat",
+      "archetypeId": "cutaway",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "new:cantilever-seesaw-cutaway",
+        "flow-arrow-connector"
+      ],
+      "light": "night",
+      "anchor": {
+        "x": 540,
+        "y": 820
+      },
+      "cameraPreset": "focus-dive",
+      "objectMotionPresets": [
+        "spring-pop",
+        "pulse-ripple",
+        "staggered-cascade"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 440,
+          "cy": 840,
+          "zoom": 1.12,
+          "ease": "glide",
+          "lens": 1
+        },
+        {
+          "at": 52,
+          "cx": 430,
+          "cy": 830,
+          "zoom": 1.24,
+          "ease": "glide",
+          "lens": 1
+        },
+        {
+          "at": 93,
+          "cx": 415,
+          "cy": 820,
+          "zoom": 1.32,
+          "ease": "settle",
+          "lens": 1
+        },
+        {
+          "at": 164,
+          "cx": 415,
+          "cy": 820,
+          "zoom": 1.32,
+          "ease": "glide",
+          "lens": 1.42
+        },
+        {
+          "at": 221,
+          "cx": 670,
+          "cy": 795,
+          "zoom": 1.26,
+          "ease": "settle",
+          "lens": 1.05
+        },
+        {
+          "at": 282,
+          "cx": 560,
+          "cy": 860,
+          "zoom": 1.22,
+          "ease": "glide",
+          "lens": 1
+        },
+        {
+          "at": 343,
+          "cx": 540,
+          "cy": 875,
+          "zoom": 1.2,
+          "ease": "glide",
+          "lens": 1
+        },
+        {
+          "at": 396,
+          "cx": 540,
+          "cy": 760,
+          "zoom": 1.02,
+          "ease": "settle",
+          "lens": 1
+        },
+        {
+          "at": 431,
+          "cx": 540,
+          "cy": 775,
+          "zoom": 1.06,
+          "ease": "glide",
+          "lens": 1
+        },
+        {
+          "at": 454,
+          "cx": 540,
+          "cy": 785,
+          "zoom": 1.08,
+          "ease": "glide",
+          "lens": 1
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "light-leak",
+        "move": "sapuan cahaya emas membawa diagram cincin terkunci menuju panorama senja GBK"
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "aha"
+          }
+        ],
+        "lights": [
+          {
+            "x": 420,
+            "y": 560,
+            "radius": 260,
+            "color": "#9CD8FF",
+            "kind": "glow",
+            "source": "structural roof truss opening"
+          },
+          {
+            "x": 540,
+            "y": 760,
+            "radius": 240,
+            "color": "#FFD76A",
+            "kind": "glow",
+            "source": "360 degree ring lock glow",
+            "on": [
+              300,
+              454
+            ]
+          }
+        ],
+        "rays": [
+          {
+            "x": 250,
+            "y": 400,
+            "angle": 40,
+            "length": 1020,
+            "spread": 26,
+            "count": 4,
+            "color": "#B8E2FF",
+            "intensity": 0.34,
+            "source": "steel truss opening"
+          }
+        ],
+        "beats": [
+          {
+            "at": 160,
+            "kind": "pulse",
+            "color": "#9CD8FF",
+            "length": 14
+          },
+          {
+            "at": 384,
+            "kind": "sweep",
+            "color": "#FFD76A",
+            "length": 18
+          }
+        ]
+      },
+      "drift": 3,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "sky",
+          "k": 40
+        },
+        {
+          "id": "far-senayan",
+          "k": 4
+        },
+        {
+          "id": "outer-ring-back",
+          "k": 1.35
+        },
+        {
+          "id": "actors",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.62
+        }
+      ],
+      "ambient": [
+        "analytical dust motes",
+        "balanced seesaw oscillation",
+        "360 ring force pulse"
+      ],
+      "namedMoves": [
+        {
+          "move": "dolly-zoom",
+          "at": 93,
+          "seconds": 2.37,
+          "beat": "titik tumpu kantilever tetap ukuran sementara deretan kolom luar di latar membesar"
+        },
+        {
+          "move": "crane",
+          "at": 343,
+          "seconds": 1.77,
+          "beat": "kamera terangkat membuka 96 rangka yang menyatu menjadi cincin oval 360 derajat"
+        }
+      ]
+    },
+    {
+      "id": "S05_Warisan_CagarBudaya",
+      "startFrame": 1245,
+      "durationInFrames": 339,
+      "wordsFrom": 1251,
+      "componentPath": "src/scenes/S05WarisanCagarBudaya.tsx",
+      "beat": "Beat 5 — Warisan Hari Ini, Cagar Budaya 1993 & Payoff Senja",
+      "archetypeId": "close-up-detail",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "new:gbk-steel-overhang",
+        "new:gbk-tribune-wide",
+        "kit:Figure(modern-spectator)"
+      ],
+      "light": "gold",
+      "anchor": {
+        "x": 540,
+        "y": 840
+      },
+      "cameraPreset": "parallax-2-5d",
+      "objectMotionPresets": [
+        "staggered-cascade",
+        "spring-pop",
+        "puppet-sway"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 540,
+          "cy": 780,
+          "zoom": 1.4,
+          "ease": "glide"
+        },
+        {
+          "at": 42,
+          "cx": 560,
+          "cy": 800,
+          "zoom": 1.3,
+          "ease": "settle"
+        },
+        {
+          "at": 96,
+          "cx": 525,
+          "cy": 815,
+          "zoom": 1.22,
+          "ease": "glide"
+        },
+        {
+          "at": 164,
+          "cx": 540,
+          "cy": 835,
+          "zoom": 1.16,
+          "ease": "settle"
+        },
+        {
+          "at": 192,
+          "cx": 540,
+          "cy": 840,
+          "zoom": 1.14,
+          "ease": "glide"
+        },
+        {
+          "at": 282,
+          "cx": 540,
+          "cy": 860,
+          "zoom": 1,
+          "ease": "settle"
+        },
+        {
+          "at": 339,
+          "cx": 540,
+          "cy": 855,
+          "zoom": 0.99,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "gold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 180,
+            "y": 500,
+            "radius": 380,
+            "color": "#FFDD8A",
+            "kind": "glow",
+            "source": "sunset sun over Senayan horizon"
+          }
+        ],
+        "rays": [
+          {
+            "x": 180,
+            "y": 500,
+            "angle": 28,
+            "length": 1360,
+            "spread": 38,
+            "count": 6,
+            "color": "#FFDD8A",
+            "intensity": 0.42,
+            "source": "sunset sun over Senayan horizon"
+          }
+        ],
+        "beats": [
+          {
+            "at": 96,
+            "kind": "pulse",
+            "color": "#FFE8A8",
+            "length": 14
+          },
+          {
+            "at": 274,
+            "kind": "sweep",
+            "color": "#FFDD8A",
+            "length": 22
+          }
+        ]
+      },
+      "drift": 3,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "sky",
+          "k": 40
+        },
+        {
+          "id": "senayan-skyline",
+          "k": 5.5
+        },
+        {
+          "id": "stadium-far-bowl",
+          "k": 2.2
+        },
+        {
+          "id": "truss-mid-frame",
+          "k": 1.3
+        },
+        {
+          "id": "actors",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.62
+        }
+      ],
+      "ambient": [
+        "golden sunset shimmer",
+        "evening birds",
+        "plaza flags wave",
+        "senayan park grass sways"
+      ],
+      "namedMoves": [
+        {
+          "move": "land",
+          "at": 192,
+          "seconds": 3,
+          "beat": "mendarat lebar ke seluruh oval Stadion Utama GBK bermandikan cahaya senja emas"
+        }
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "name": "breeze-loop",
+      "atFrame": 0,
+      "volume": 0.05
+    },
+    {
+      "name": "pop",
+      "atFrame": 28,
+      "volume": 0.28
+    },
+    {
+      "name": "clunk",
+      "atFrame": 97,
+      "volume": 0.3
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 107,
+      "volume": 0.16
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 159,
+      "volume": 0.16
+    },
+    {
+      "name": "ping",
+      "atFrame": 188,
+      "volume": 0.3
+    },
+    {
+      "name": "tap",
+      "atFrame": 254,
+      "volume": 0.27
+    },
+    {
+      "name": "sparkle",
+      "atFrame": 298,
+      "volume": 0.27
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 356,
+      "volume": 0.17
+    },
+    {
+      "name": "tick",
+      "atFrame": 395,
+      "volume": 0.28
+    },
+    {
+      "name": "wind-tension-loop",
+      "atFrame": 473,
+      "volume": 0.08
+    },
+    {
+      "name": "pulse",
+      "atFrame": 537,
+      "volume": 0.28
+    },
+    {
+      "name": "wind-gust",
+      "atFrame": 561,
+      "volume": 0.18
+    },
+    {
+      "name": "crack",
+      "atFrame": 625,
+      "volume": 0.34
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 666,
+      "volume": 0.17
+    },
+    {
+      "name": "clunk",
+      "atFrame": 720,
+      "volume": 0.32
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 793,
+      "volume": 0.16
+    },
+    {
+      "name": "ding",
+      "atFrame": 843,
+      "volume": 0.3
+    },
+    {
+      "name": "slide",
+      "atFrame": 947,
+      "volume": 0.16
+    },
+    {
+      "name": "tap",
+      "atFrame": 1012,
+      "volume": 0.28
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 1138,
+      "volume": 0.17
+    },
+    {
+      "name": "ring-chime",
+      "atFrame": 1175,
+      "volume": 0.34
+    },
+    {
+      "name": "pop",
+      "atFrame": 1206,
+      "volume": 0.25
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1249,
+      "volume": 0.17
+    },
+    {
+      "name": "birds-loop",
+      "atFrame": 1281,
+      "volume": 0.04
+    },
+    {
+      "name": "sparkle",
+      "atFrame": 1285,
+      "volume": 0.27
+    },
+    {
+      "name": "ring-chime",
+      "atFrame": 1341,
+      "volume": 0.3
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1478,
+      "volume": 0.17
+    }
+  ]
+}
