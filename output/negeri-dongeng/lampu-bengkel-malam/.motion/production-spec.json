@@ -1,0 +1,1828 @@
+{
+  "project": "Lampu Bengkel Malam — Satu Bohlam Kuning di Pinggir Jalan Sepi",
+  "version": "1.0.0",
+  "channel": "negeri-dongeng",
+  "format": "kisah-hidup",
+  "staging": "pov-3d",
+  "fps": 30,
+  "composition": {
+    "id": "LampuBengkelMalam",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "totalDurationFrames": 2663
+  },
+  "cover": {
+    "badge": "NEGERI DONGENG",
+    "title": "Lampu Bengkel Tengah Malam"
+  },
+  "style": {
+    "selectionPath": ".motion/style-selection.yaml",
+    "directionPath": ".motion/style-direction.md",
+    "tokensPath": ".motion/style-tokens.json",
+    "motionPackage": "explorer-2-5d"
+  },
+  "requiredRemotionSkills": [
+    "remotion-best-practices",
+    "remotion-markup",
+    "remotion-captions",
+    "remotion-render"
+  ],
+  "audio": {
+    "narration": {
+      "file": "public/audio/narration.mp3",
+      "wordTimings": "public/audio/narration-words.json",
+      "manifest": ".motion/audio-manifest.json",
+      "durationSeconds": 87.904,
+      "durationFrames": 2638,
+      "startFrame": 0,
+      "volume": 1,
+      "engine": "edge-tts id-ID-ArdiNeural (rate +10%)",
+      "wordTimingMethod": "edge-tts-word-boundary"
+    },
+    "music": {
+      "file": "public/sfx/bed.mp3",
+      "volume": 0.2
+    },
+    "sfxDir": "public/sfx",
+    "sfxGenerator": "scripts/make-bed.py"
+  },
+  "captions": {
+    "maxWordsPerGroup": 2,
+    "mergeWordsUpToChars": 3,
+    "centerY": 1344,
+    "switchOn": "spoken word start",
+    "stripPunctuation": true,
+    "replacements": [
+      {
+        "words": [
+          "jam",
+          "lima",
+          "sore"
+        ],
+        "text": "jam 5 sore"
+      },
+      {
+        "words": [
+          "Dua",
+          "belas",
+          "tahun"
+        ],
+        "text": "12 tahun"
+      },
+      {
+        "words": [
+          "tiga",
+          "malam"
+        ],
+        "text": "3 malam"
+      },
+      {
+        "words": [
+          "angka",
+          "satu"
+        ],
+        "text": "01.00"
+      },
+      {
+        "words": [
+          "Pagi",
+          "keempat"
+        ],
+        "text": "Pagi ke-4"
+      }
+    ]
+  },
+  "jokeBeats": [],
+  "texture": {
+    "kit": "motion-kit/cinema/Texture.tsx",
+    "paper": 0.4,
+    "line": 0.32,
+    "rough": false,
+    "surfaces": [
+      {
+        "target": "workshop-and-interior-walls",
+        "layers": [
+          "plaster",
+          "stucco"
+        ]
+      },
+      {
+        "target": "road-asphalt-and-cement-floor",
+        "layers": [
+          "stone",
+          "patches",
+          "sand"
+        ]
+      },
+      {
+        "target": "bench-table-door-and-bed-wood",
+        "layers": [
+          "wood",
+          "woodV"
+        ]
+      },
+      {
+        "target": "curtain-rag-and-blanket-cloth",
+        "layers": [
+          "fabric"
+        ]
+      },
+      {
+        "target": "roadside-trees-and-grass",
+        "layers": [
+          "leaf",
+          "grass",
+          "grass2"
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S01_Kontras_Dua_Bengkel",
+      "startFrame": 0,
+      "durationInFrames": 320,
+      "wordsFrom": 3,
+      "componentPath": "src/pov/LampuBengkelPov.tsx",
+      "beat": "Babak 1 — Kontras Dua Bengkel & Lompatan Waktu",
+      "archetypeId": "comparison",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:workshop-roadside-3d",
+        "new:folding-iron-gate",
+        "new:hanging-bulb-glow",
+        "kit:Person(pak-wawan)",
+        "kit:Person(opposite-owner)"
+      ],
+      "light": "warm",
+      "objectMotionPresets": [
+        "puppet-sway",
+        "spring-pop"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S01_1_SeberangTutup",
+          "start": 0,
+          "end": 4.433,
+          "drift": 2,
+          "focus": 7.4,
+          "dof": 2,
+          "keys": [
+            {
+              "at": 0,
+              "pos": [
+                -4.2,
+                1.75,
+                2.2
+              ],
+              "target": [
+                0,
+                1.35,
+                8.4
+              ],
+              "f": 935,
+              "ease": "glide",
+              "roll": 0
+            },
+            {
+              "at": 82,
+              "pos": [
+                -3.4,
+                1.65,
+                3
+              ],
+              "target": [
+                0.2,
+                1.3,
+                8.4
+              ],
+              "f": 935,
+              "ease": "settle",
+              "roll": 0
+            },
+            {
+              "at": 133,
+              "pos": [
+                -3.1,
+                1.62,
+                3.2
+              ],
+              "target": [
+                0.3,
+                1.28,
+                8.4
+              ],
+              "f": 935,
+              "ease": "glide",
+              "roll": 0
+            }
+          ]
+        },
+        {
+          "id": "S01_2_BohlamWawan",
+          "start": 4.433,
+          "end": 10.667,
+          "drift": 2,
+          "focus": 5.5,
+          "dof": 2,
+          "keys": [
+            {
+              "at": 133,
+              "pos": [
+                3.6,
+                1.05,
+                3.8
+              ],
+              "target": [
+                -0.2,
+                1.45,
+                -1.8
+              ],
+              "f": 935,
+              "ease": "glide",
+              "roll": 0
+            },
+            {
+              "at": 200,
+              "pos": [
+                2.8,
+                1.18,
+                2.6
+              ],
+              "target": [
+                -0.2,
+                1.4,
+                -1.8
+              ],
+              "f": 935,
+              "ease": "snap",
+              "roll": 0
+            },
+            {
+              "at": 320,
+              "pos": [
+                2.1,
+                1.25,
+                1.6
+              ],
+              "target": [
+                -0.2,
+                1.35,
+                -1.8
+              ],
+              "f": 935,
+              "ease": "settle",
+              "roll": 0
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "cut",
+        "reason": "Potongan bersih dari perbandingan dua bengkel menuju rutinitas malam Pak Wawan."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          },
+          {
+            "at": 133,
+            "mood": "night"
+          }
+        ],
+        "lights": [
+          {
+            "x": 900,
+            "y": 260,
+            "radius": 320,
+            "color": "#F6C87A",
+            "kind": "glow",
+            "source": "dusk sun over road"
+          },
+          {
+            "x": 540,
+            "y": 520,
+            "radius": 280,
+            "color": "#FFD36E",
+            "kind": "pool",
+            "source": "Pak Wawan hanging yellow bulb"
+          }
+        ],
+        "rays": [
+          {
+            "x": 540,
+            "y": 500,
+            "angle": 90,
+            "length": 900,
+            "spread": 42,
+            "count": 4,
+            "color": "#FFD36E",
+            "intensity": 0.32,
+            "source": "yellow bulb cone"
+          }
+        ],
+        "beats": [
+          {
+            "at": 139,
+            "kind": "pulse",
+            "color": "#FFD36E",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 2,
+      "impacts": []
+    },
+    {
+      "id": "S02_Rutinitas_Sepi",
+      "startFrame": 320,
+      "durationInFrames": 301,
+      "wordsFrom": 329,
+      "componentPath": "src/pov/LampuBengkelPov.tsx",
+      "beat": "Babak 2a — Rutinitas Malam & Jalan Sepi",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "new:workshop-roadside-3d",
+        "new:water-tub-tire",
+        "new:wooden-bench-3d",
+        "new:counter-badge-3malam",
+        "kit:Person(pak-wawan)"
+      ],
+      "light": "night",
+      "objectMotionPresets": [
+        "puppet-sway",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S02_1_BangkuBakAir",
+          "start": 10.667,
+          "end": 17.533,
+          "drift": 3,
+          "focus": 3.4,
+          "dof": 2.5,
+          "keys": [
+            {
+              "at": 320,
+              "pos": [
+                2.4,
+                1.55,
+                -0.2
+              ],
+              "target": [
+                -0.5,
+                0.95,
+                -2.2
+              ],
+              "f": 935,
+              "ease": "glide",
+              "roll": 0
+            },
+            {
+              "at": 452,
+              "pos": [
+                1.9,
+                1.48,
+                -0.5
+              ],
+              "target": [
+                -0.4,
+                0.95,
+                -2.1
+              ],
+              "f": 935,
+              "ease": "settle",
+              "roll": 0
+            },
+            {
+              "at": 526,
+              "pos": [
+                1.7,
+                1.45,
+                -0.6
+              ],
+              "target": [
+                -0.3,
+                0.96,
+                -2
+              ],
+              "f": 935,
+              "ease": "glide",
+              "roll": 0
+            }
+          ]
+        },
+        {
+          "id": "S02_2_AspalSepi3Malam",
+          "start": 17.533,
+          "end": 20.7,
+          "drift": 3,
+          "focus": 6.8,
+          "dof": 2,
+          "keys": [
+            {
+              "at": 526,
+              "pos": [
+                -6.5,
+                0.72,
+                2.4
+              ],
+              "target": [
+                0,
+                1.15,
+                -1.4
+              ],
+              "f": 935,
+              "ease": "glide",
+              "roll": 0
+            },
+            {
+              "at": 583,
+              "pos": [
+                -5.2,
+                0.8,
+                2.1
+              ],
+              "target": [
+                0.1,
+                1.12,
+                -1.5
+              ],
+              "f": 935,
+              "ease": "glide",
+              "roll": 0
+            },
+            {
+              "at": 621,
+              "pos": [
+                -4.5,
+                0.85,
+                1.9
+              ],
+              "target": [
+                0.2,
+                1.1,
+                -1.6
+              ],
+              "f": 935,
+              "ease": "settle",
+              "roll": 0
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "cut",
+        "reason": "Sorot lampu motor memecah kesepian jalan malam menuju S03."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "night"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 480,
+            "radius": 300,
+            "color": "#FFD36E",
+            "kind": "pool",
+            "source": "hanging yellow workshop bulb"
+          }
+        ],
+        "rays": [],
+        "beats": []
+      },
+      "drift": 3,
+      "impacts": []
+    },
+    {
+      "id": "S03_Menolong_Malam",
+      "startFrame": 621,
+      "durationInFrames": 405,
+      "wordsFrom": 630,
+      "componentPath": "src/pov/LampuBengkelPov.tsx",
+      "beat": "Babak 2b — Menolong Pengendara & Ketimpangan",
+      "archetypeId": "close-up-detail",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "new:motorcycle-flat-tire",
+        "new:water-tub-tire",
+        "new:inner-tube-bubbles",
+        "kit:Person(pak-wawan)",
+        "kit:Person(factory-worker)",
+        "kit:Person(night-nurse)"
+      ],
+      "light": "night",
+      "objectMotionPresets": [
+        "puppet-sway",
+        "spring-pop",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S03_1_SorotMotorMasuk",
+          "start": 20.7,
+          "end": 23.467,
+          "drift": 3,
+          "focus": 4.5,
+          "dof": 2,
+          "keys": [
+            {
+              "at": 621,
+              "pos": [
+                -1.4,
+                1.42,
+                -2.9
+              ],
+              "target": [
+                1.6,
+                1.1,
+                1.2
+              ],
+              "f": 935,
+              "ease": "glide",
+              "roll": 0
+            },
+            {
+              "at": 667,
+              "pos": [
+                -1.1,
+                1.45,
+                -2.5
+              ],
+              "target": [
+                1.2,
+                1.05,
+                0.2
+              ],
+              "f": 935,
+              "ease": "settle",
+              "roll": 0
+            },
+            {
+              "at": 704,
+              "pos": [
+                -0.9,
+                1.46,
+                -2.3
+              ],
+              "target": [
+                1.1,
+                0.95,
+                -0.6
+              ],
+              "f": 935,
+              "ease": "glide",
+              "roll": 0
+            }
+          ]
+        },
+        {
+          "id": "S03_2_BakAirMelambai",
+          "start": 23.467,
+          "end": 31.3,
+          "drift": 2,
+          "focus": 1.8,
+          "dof": 3,
+          "transition": {
+            "type": "whip",
+            "direction": "right",
+            "durationInFrames": 14
+          },
+          "keys": [
+            {
+              "at": 704,
+              "pos": [
+                2.35,
+                1.25,
+                -0.35
+              ],
+              "target": [
+                1.1,
+                0.52,
+                -1.35
+              ],
+              "f": 935,
+              "ease": "glide",
+              "roll": 0
+            },
+            {
+              "at": 822,
+              "pos": [
+                2.05,
+                1.18,
+                -0.55
+              ],
+              "target": [
+                0.95,
+                0.72,
+                -1.45
+              ],
+              "f": 935,
+              "ease": "snap",
+              "roll": 0
+            },
+            {
+              "at": 939,
+              "pos": [
+                1.95,
+                1.22,
+                -0.65
+              ],
+              "target": [
+                0.65,
+                1.05,
+                -1.65
+              ],
+              "f": 935,
+              "ease": "settle",
+              "roll": 0
+            }
+          ]
+        },
+        {
+          "id": "S03_3_SeberangGelap",
+          "start": 31.3,
+          "end": 34.2,
+          "drift": 2,
+          "focus": 8.2,
+          "dof": 1.8,
+          "keys": [
+            {
+              "at": 939,
+              "pos": [
+                -2.8,
+                1.85,
+                0.4
+              ],
+              "target": [
+                0.4,
+                1.25,
+                8.4
+              ],
+              "f": 935,
+              "ease": "glide",
+              "roll": 0
+            },
+            {
+              "at": 984,
+              "pos": [
+                -2.2,
+                1.78,
+                0.8
+              ],
+              "target": [
+                0.3,
+                1.25,
+                8.4
+              ],
+              "f": 935,
+              "ease": "settle",
+              "roll": 0
+            },
+            {
+              "at": 1026,
+              "pos": [
+                -1.8,
+                1.75,
+                1
+              ],
+              "target": [
+                0.2,
+                1.25,
+                8.4
+              ],
+              "f": 935,
+              "ease": "glide",
+              "roll": 0
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "cut",
+        "reason": "Beralih ke malam hujan deras dan momen keraguan sunyi di S04."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "night"
+          },
+          {
+            "at": 83,
+            "mood": "aha"
+          },
+          {
+            "at": 318,
+            "mood": "night"
+          }
+        ],
+        "lights": [
+          {
+            "x": 640,
+            "y": 760,
+            "radius": 260,
+            "color": "#FFF2C2",
+            "kind": "glow",
+            "source": "approaching motorcycle headlight"
+          },
+          {
+            "x": 520,
+            "y": 520,
+            "radius": 260,
+            "color": "#FFD36E",
+            "kind": "pool",
+            "source": "workshop yellow bulb"
+          }
+        ],
+        "rays": [
+          {
+            "x": 760,
+            "y": 840,
+            "angle": 165,
+            "length": 900,
+            "spread": 24,
+            "count": 3,
+            "color": "#FFF2C2",
+            "intensity": 0.35,
+            "source": "motorcycle headlight beam"
+          }
+        ],
+        "beats": [
+          {
+            "at": 50,
+            "kind": "sweep",
+            "color": "#FFF2C2",
+            "length": 16
+          },
+          {
+            "at": 268,
+            "kind": "pulse",
+            "color": "#FFD36E",
+            "length": 14
+          }
+        ]
+      },
+      "drift": 3,
+      "impacts": []
+    },
+    {
+      "id": "S04_Keraguan_Hujan",
+      "startFrame": 1026,
+      "durationInFrames": 509,
+      "wordsFrom": 1034,
+      "componentPath": "src/pov/LampuBengkelPov.tsx",
+      "beat": "Babak 3 — Keraguan Sunyi di Malam Hujan",
+      "archetypeId": "close-up-detail",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "new:corner-table-bill-tea",
+        "new:wall-clock-0100",
+        "new:wall-light-switch",
+        "new:heavy-rain-curtain",
+        "kit:Person(pak-wawan)"
+      ],
+      "light": "night",
+      "objectMotionPresets": [
+        "puppet-sway",
+        "spring-pop"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S04_1_TagihanJamSatu",
+          "start": 34.2,
+          "end": 45.067,
+          "drift": 4,
+          "focus": 1.9,
+          "dof": 3,
+          "keys": [
+            {
+              "at": 1026,
+              "pos": [
+                0.55,
+                1.18,
+                -1.25
+              ],
+              "target": [
+                1.85,
+                0.78,
+                -2.45
+              ],
+              "f": 935,
+              "ease": "glide",
+              "roll": 0
+            },
+            {
+              "at": 1205,
+              "pos": [
+                0.65,
+                1.24,
+                -1.35
+              ],
+              "target": [
+                1.75,
+                0.86,
+                -2.45
+              ],
+              "f": 935,
+              "ease": "glide",
+              "roll": 1.5
+            },
+            {
+              "at": 1352,
+              "pos": [
+                0.75,
+                1.52,
+                -1.45
+              ],
+              "target": [
+                0.7,
+                1.92,
+                -3.15
+              ],
+              "f": 935,
+              "ease": "settle",
+              "roll": 2.5
+            }
+          ]
+        },
+        {
+          "id": "S04_2_SakelarPadam",
+          "start": 45.067,
+          "end": 51.167,
+          "drift": 4,
+          "focus": 1.2,
+          "dof": 3,
+          "keys": [
+            {
+              "at": 1352,
+              "pos": [
+                1.85,
+                1.55,
+                -2.35
+              ],
+              "target": [
+                1.25,
+                1.32,
+                -3.15
+              ],
+              "f": 935,
+              "ease": "glide",
+              "roll": 2.5
+            },
+            {
+              "at": 1398,
+              "pos": [
+                1.72,
+                1.48,
+                -2.48
+              ],
+              "target": [
+                1.25,
+                1.32,
+                -3.15
+              ],
+              "f": 935,
+              "ease": "snap",
+              "roll": 3.5
+            },
+            {
+              "at": 1500,
+              "pos": [
+                2.45,
+                1.35,
+                -1.15
+              ],
+              "target": [
+                0.45,
+                1.25,
+                -2.45
+              ],
+              "f": 935,
+              "ease": "settle",
+              "roll": 2
+            },
+            {
+              "at": 1535,
+              "pos": [
+                2.75,
+                1.32,
+                -0.75
+              ],
+              "target": [
+                0.35,
+                1.22,
+                -2.35
+              ],
+              "f": 935,
+              "ease": "glide",
+              "roll": 0
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "cut",
+        "reason": "Menutup malam keraguan dalam gelap sebelum kartu lompatan waktu 12 tahun di S05."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "cold"
+          },
+          {
+            "at": 426,
+            "mood": "tension"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 420,
+            "radius": 240,
+            "color": "#E8B95B",
+            "kind": "glow",
+            "source": "dim bulb before switch-off",
+            "on": [
+              0,
+              426
+            ]
+          },
+          {
+            "x": 260,
+            "y": 680,
+            "radius": 320,
+            "color": "#7CA2C9",
+            "kind": "glow",
+            "source": "cold rain ambient from road"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 426,
+            "kind": "flash",
+            "color": "#9CB6D4",
+            "length": 10
+          }
+        ]
+      },
+      "drift": 4,
+      "impacts": [
+        426
+      ]
+    },
+    {
+      "id": "S05_Lompatan_12_Tahun",
+      "startFrame": 1535,
+      "durationInFrames": 410,
+      "wordsFrom": 1543,
+      "componentPath": "src/pov/LampuBengkelPov.tsx",
+      "beat": "Babak 4 — Lompatan Waktu 12 Tahun & Jatuh Sakit",
+      "archetypeId": "kinetic-interlude",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:time-leap-card-12tahun",
+        "new:sick-bed-interior",
+        "new:dark-bulb-3malam",
+        "kit:Person(pak-wawan-older)"
+      ],
+      "light": "night",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S05_1_Kartu12Tahun",
+          "start": 51.167,
+          "end": 56.9,
+          "drift": 2,
+          "focus": 6.5,
+          "dof": 1.8,
+          "keys": [
+            {
+              "at": 1535,
+              "pos": [
+                -5.4,
+                2.55,
+                3.6
+              ],
+              "target": [
+                0.5,
+                1.25,
+                -1
+              ],
+              "f": 935,
+              "ease": "glide",
+              "roll": 0
+            },
+            {
+              "at": 1635,
+              "pos": [
+                -4,
+                2.3,
+                2.8
+              ],
+              "target": [
+                0.3,
+                1.25,
+                -1.4
+              ],
+              "f": 935,
+              "ease": "settle",
+              "roll": 0
+            },
+            {
+              "at": 1707,
+              "pos": [
+                -3.4,
+                2.2,
+                2.4
+              ],
+              "target": [
+                0.2,
+                1.25,
+                -1.6
+              ],
+              "f": 935,
+              "ease": "glide",
+              "roll": 0
+            }
+          ]
+        },
+        {
+          "id": "S05_2_DipanDemam",
+          "start": 56.9,
+          "end": 60.633,
+          "drift": 2,
+          "focus": 2.8,
+          "dof": 2.5,
+          "keys": [
+            {
+              "at": 1707,
+              "pos": [
+                1.45,
+                1.38,
+                -3.85
+              ],
+              "target": [
+                -1.15,
+                0.85,
+                -5.2
+              ],
+              "f": 935,
+              "ease": "glide",
+              "roll": 0
+            },
+            {
+              "at": 1819,
+              "pos": [
+                1.05,
+                1.3,
+                -4.05
+              ],
+              "target": [
+                -1.15,
+                0.82,
+                -5.2
+              ],
+              "f": 935,
+              "ease": "settle",
+              "roll": 0
+            }
+          ]
+        },
+        {
+          "id": "S05_3_BohlamPadam3Malam",
+          "start": 60.633,
+          "end": 64.833,
+          "drift": 2,
+          "focus": 3.6,
+          "dof": 2,
+          "keys": [
+            {
+              "at": 1819,
+              "pos": [
+                -2.15,
+                0.95,
+                1.45
+              ],
+              "target": [
+                0,
+                2.25,
+                -1.65
+              ],
+              "f": 935,
+              "ease": "glide",
+              "roll": 0
+            },
+            {
+              "at": 1945,
+              "pos": [
+                -1.85,
+                1.02,
+                1.05
+              ],
+              "target": [
+                0,
+                2.3,
+                -1.65
+              ],
+              "f": 935,
+              "ease": "glide",
+              "roll": 0
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "light-leak",
+        "move": "Sapuan cahaya fajar keemasan membawa malam ketiga yang padam menuju pagi keempat di S06."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "cold"
+          },
+          {
+            "at": 284,
+            "mood": "night"
+          }
+        ],
+        "lights": [
+          {
+            "x": 780,
+            "y": 540,
+            "radius": 260,
+            "color": "#7C9BC2",
+            "kind": "glow",
+            "source": "night bedroom window gap"
+          }
+        ],
+        "rays": [],
+        "beats": []
+      },
+      "drift": 2,
+      "impacts": []
+    },
+    {
+      "id": "S06_Ketukan_Pagi",
+      "startFrame": 1945,
+      "durationInFrames": 378,
+      "wordsFrom": 1954,
+      "componentPath": "src/pov/LampuBengkelPov.tsx",
+      "beat": "Babak 5a — Ketukan Pagi Keempat & Kedatangan Warga",
+      "archetypeId": "split-screen",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:wooden-door-morning-ray",
+        "new:porridge-thermos-steam",
+        "new:medicine-bag-envelope",
+        "kit:Person(factory-worker)",
+        "kit:Person(night-nurse)"
+      ],
+      "light": "warm",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "puppet-sway"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S06_1_PintuPagiBubur",
+          "start": 64.833,
+          "end": 72.733,
+          "drift": 2,
+          "focus": 2.9,
+          "dof": 2,
+          "keys": [
+            {
+              "at": 1945,
+              "pos": [
+                -1.65,
+                1.42,
+                -5.65
+              ],
+              "target": [
+                -0.2,
+                1.25,
+                -3.2
+              ],
+              "f": 935,
+              "ease": "glide",
+              "roll": 0
+            },
+            {
+              "at": 2059,
+              "pos": [
+                -1.35,
+                1.4,
+                -5.2
+              ],
+              "target": [
+                -0.2,
+                1.28,
+                -3.05
+              ],
+              "f": 935,
+              "ease": "settle",
+              "roll": 0
+            },
+            {
+              "at": 2182,
+              "pos": [
+                -1.05,
+                1.38,
+                -4.85
+              ],
+              "target": [
+                -0.15,
+                1.25,
+                -2.95
+              ],
+              "f": 935,
+              "ease": "glide",
+              "roll": 0
+            }
+          ]
+        },
+        {
+          "id": "S06_2_MejaObatAmplop",
+          "start": 72.733,
+          "end": 77.433,
+          "drift": 2,
+          "focus": 1.7,
+          "dof": 2.6,
+          "keys": [
+            {
+              "at": 2182,
+              "pos": [
+                2.25,
+                1.82,
+                -3.65
+              ],
+              "target": [
+                1.15,
+                0.85,
+                -4.6
+              ],
+              "f": 935,
+              "ease": "glide",
+              "roll": 0
+            },
+            {
+              "at": 2260,
+              "pos": [
+                1.95,
+                1.65,
+                -3.8
+              ],
+              "target": [
+                1.15,
+                0.82,
+                -4.6
+              ],
+              "f": 935,
+              "ease": "settle",
+              "roll": 0
+            },
+            {
+              "at": 2323,
+              "pos": [
+                1.75,
+                1.55,
+                -3.95
+              ],
+              "target": [
+                1.15,
+                0.82,
+                -4.6
+              ],
+              "f": 935,
+              "ease": "glide",
+              "roll": 0
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "cut",
+        "reason": "Jeda singkat menuju tangan warga yang menyalakan kembali sakelar dinding teras di S07."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          },
+          {
+            "at": 237,
+            "mood": "gold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 660,
+            "radius": 360,
+            "color": "#FFE59E",
+            "kind": "glow",
+            "source": "morning sun through open wooden door"
+          }
+        ],
+        "rays": [
+          {
+            "x": 540,
+            "y": 640,
+            "angle": 112,
+            "length": 1100,
+            "spread": 34,
+            "count": 5,
+            "color": "#FFE59E",
+            "intensity": 0.4,
+            "source": "morning doorway god rays"
+          }
+        ],
+        "beats": [
+          {
+            "at": 112,
+            "kind": "sweep",
+            "color": "#FFE59E",
+            "length": 20
+          }
+        ]
+      },
+      "drift": 2,
+      "impacts": []
+    },
+    {
+      "id": "S07_Lampu_Menyala_Lagi",
+      "startFrame": 2323,
+      "durationInFrames": 340,
+      "wordsFrom": 2331,
+      "componentPath": "src/pov/LampuBengkelPov.tsx",
+      "beat": "Babak 5b — Lampu Menyala Lagi & Penutup Hangat",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "new:wall-light-switch",
+        "new:hanging-bulb-glow",
+        "new:wooden-bench-3d",
+        "kit:Person(pak-wawan-older)",
+        "kit:Person(factory-worker)",
+        "kit:Person(night-nurse)",
+        "kit:Person(neighbors)"
+      ],
+      "light": "gold",
+      "objectMotionPresets": [
+        "spring-pop",
+        "puppet-sway",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S07_1_SakelarMenyala",
+          "start": 77.433,
+          "end": 83.967,
+          "drift": 2,
+          "focus": 1.2,
+          "dof": 2.6,
+          "keys": [
+            {
+              "at": 2323,
+              "pos": [
+                0.55,
+                1.22,
+                -2.3
+              ],
+              "target": [
+                1.25,
+                1.32,
+                -3.15
+              ],
+              "f": 935,
+              "ease": "glide",
+              "roll": 0
+            },
+            {
+              "at": 2382,
+              "pos": [
+                0.68,
+                1.28,
+                -2.42
+              ],
+              "target": [
+                1.25,
+                1.32,
+                -3.15
+              ],
+              "f": 935,
+              "ease": "snap",
+              "roll": 0
+            },
+            {
+              "at": 2519,
+              "pos": [
+                0.62,
+                1.32,
+                -2.25
+              ],
+              "target": [
+                0.85,
+                1.75,
+                -2.65
+              ],
+              "f": 935,
+              "ease": "settle",
+              "roll": 0
+            }
+          ]
+        },
+        {
+          "id": "S07_2_BangkuPenuhPayoff",
+          "start": 83.967,
+          "end": 88.767,
+          "drift": 2,
+          "focus": 4.5,
+          "dof": 1.8,
+          "keys": [
+            {
+              "at": 2519,
+              "pos": [
+                2.25,
+                1.68,
+                0.85
+              ],
+              "target": [
+                -0.35,
+                1.22,
+                -2.05
+              ],
+              "f": 935,
+              "ease": "glide",
+              "roll": 0
+            },
+            {
+              "at": 2608,
+              "pos": [
+                3.45,
+                1.78,
+                2.55
+              ],
+              "target": [
+                -0.3,
+                1.28,
+                -1.95
+              ],
+              "f": 935,
+              "ease": "settle",
+              "roll": 0
+            },
+            {
+              "at": 2663,
+              "pos": [
+                3.85,
+                1.82,
+                3.05
+              ],
+              "target": [
+                -0.28,
+                1.3,
+                -1.9
+              ],
+              "f": 935,
+              "ease": "glide",
+              "roll": 0
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "gold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 480,
+            "radius": 400,
+            "color": "#FFDD8A",
+            "kind": "pool",
+            "source": "warm yellow bulb glowing bright again"
+          }
+        ],
+        "rays": [
+          {
+            "x": 540,
+            "y": 460,
+            "angle": 90,
+            "length": 1100,
+            "spread": 48,
+            "count": 6,
+            "color": "#FFDD8A",
+            "intensity": 0.44,
+            "source": "golden porch bulb rays"
+          }
+        ],
+        "beats": [
+          {
+            "at": 156,
+            "kind": "flash",
+            "color": "#FFF0B8",
+            "length": 16
+          },
+          {
+            "at": 270,
+            "kind": "sweep",
+            "color": "#FFDD8A",
+            "length": 24
+          }
+        ]
+      },
+      "drift": 2,
+      "impacts": [
+        59
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "name": "evening-road",
+      "atFrame": 0,
+      "volume": 0.05
+    },
+    {
+      "name": "iron-gate",
+      "atFrame": 95,
+      "volume": 0.17
+    },
+    {
+      "name": "clunk",
+      "atFrame": 116,
+      "volume": 0.28
+    },
+    {
+      "name": "switch-click",
+      "atFrame": 139,
+      "volume": 0.32
+    },
+    {
+      "name": "bulb-hum",
+      "atFrame": 145,
+      "volume": 0.04
+    },
+    {
+      "name": "ping",
+      "atFrame": 224,
+      "volume": 0.26
+    },
+    {
+      "name": "night-crickets",
+      "atFrame": 322,
+      "volume": 0.06
+    },
+    {
+      "name": "tap",
+      "atFrame": 380,
+      "volume": 0.25
+    },
+    {
+      "name": "water",
+      "atFrame": 402,
+      "volume": 0.24
+    },
+    {
+      "name": "bulb-hum",
+      "atFrame": 459,
+      "volume": 0.04
+    },
+    {
+      "name": "motor-pass",
+      "atFrame": 534,
+      "volume": 0.15
+    },
+    {
+      "name": "tick",
+      "atFrame": 538,
+      "volume": 0.26
+    },
+    {
+      "name": "motor-approach",
+      "atFrame": 625,
+      "volume": 0.18
+    },
+    {
+      "name": "clunk",
+      "atFrame": 686,
+      "volume": 0.3
+    },
+    {
+      "name": "splash",
+      "atFrame": 708,
+      "volume": 0.32
+    },
+    {
+      "name": "water",
+      "atFrame": 741,
+      "volume": 0.08
+    },
+    {
+      "name": "tap",
+      "atFrame": 776,
+      "volume": 0.28
+    },
+    {
+      "name": "cloth",
+      "atFrame": 820,
+      "volume": 0.24
+    },
+    {
+      "name": "motor-leave",
+      "atFrame": 909,
+      "volume": 0.16
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 939,
+      "volume": 0.16
+    },
+    {
+      "name": "heavy-rain",
+      "atFrame": 1028,
+      "volume": 0.09
+    },
+    {
+      "name": "page",
+      "atFrame": 1119,
+      "volume": 0.25
+    },
+    {
+      "name": "rattle",
+      "atFrame": 1187,
+      "volume": 0.26
+    },
+    {
+      "name": "tick",
+      "atFrame": 1241,
+      "volume": 0.06
+    },
+    {
+      "name": "rain",
+      "atFrame": 1319,
+      "volume": 0.08
+    },
+    {
+      "name": "switch-click",
+      "atFrame": 1398,
+      "volume": 0.35
+    },
+    {
+      "name": "power-drop",
+      "atFrame": 1452,
+      "volume": 0.17
+    },
+    {
+      "name": "pulse",
+      "atFrame": 1497,
+      "volume": 0.24
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 1537,
+      "volume": 0.18
+    },
+    {
+      "name": "tick",
+      "atFrame": 1566,
+      "volume": 0.16
+    },
+    {
+      "name": "traffic-loop",
+      "atFrame": 1624,
+      "volume": 0.07
+    },
+    {
+      "name": "cloth",
+      "atFrame": 1713,
+      "volume": 0.24
+    },
+    {
+      "name": "night-crickets",
+      "atFrame": 1823,
+      "volume": 0.06
+    },
+    {
+      "name": "crack",
+      "atFrame": 1889,
+      "volume": 0.24
+    },
+    {
+      "name": "sparkle",
+      "atFrame": 1939,
+      "volume": 0.17
+    },
+    {
+      "name": "knock",
+      "atFrame": 1998,
+      "volume": 0.33
+    },
+    {
+      "name": "slide",
+      "atFrame": 2051,
+      "volume": 0.16
+    },
+    {
+      "name": "morning-birds",
+      "atFrame": 2077,
+      "volume": 0.06
+    },
+    {
+      "name": "clunk",
+      "atFrame": 2130,
+      "volume": 0.29
+    },
+    {
+      "name": "page",
+      "atFrame": 2266,
+      "volume": 0.26
+    },
+    {
+      "name": "switch-click",
+      "atFrame": 2382,
+      "volume": 0.35
+    },
+    {
+      "name": "sparkle",
+      "atFrame": 2479,
+      "volume": 0.3
+    },
+    {
+      "name": "chatter-warm",
+      "atFrame": 2523,
+      "volume": 0.06
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 2566,
+      "volume": 0.14
+    },
+    {
+      "name": "warm-chord",
+      "atFrame": 2587,
+      "volume": 0.28
+    }
+  ]
+}

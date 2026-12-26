@@ -4,6 +4,7 @@ Centang platform setelah video diunggah. File MP4 hanya ada di komputer ini, tid
 
 | Video | MP4 | Teks unggah | IG | TikTok | YouTube |
 |---|---|---|---|---|---|
+| [Lampu Bengkel Malam](lampu-bengkel-malam/) | `lampu-bengkel-malam/out/lampu-bengkel-malam.mp4` | [UPLOAD.md](lampu-bengkel-malam/UPLOAD.md) | [ ] | [ ] | [ ] |
 
 ## Video lama (`_legacy/`, 83 komposisi)
 
