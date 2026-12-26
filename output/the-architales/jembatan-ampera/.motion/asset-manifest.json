@@ -1,0 +1,116 @@
+{
+  "project": "Jembatan Ampera Palembang — Jembatan Raksasa yang Dulunya Bisa Terangkat",
+  "version": "1.0.0",
+  "styleTokensPath": ".motion/style-tokens.json",
+  "assets": [
+    {
+      "id": "flow-arrow-connector",
+      "source": "catalog",
+      "category": "technical",
+      "sourceFormat": "svg",
+      "supportedRenderers": ["svg", "html-css"],
+      "tokenDependencies": [
+        "color.accent.primary",
+        "color.text.secondary",
+        "stroke.width.panel"
+      ],
+      "purpose": "Panah arah vertikal bentang naik (S01) dan panah arah gaya kabel/bandul (S03)."
+    },
+    {
+      "id": "new:ampera-bridge-lift",
+      "source": "project-component",
+      "path": "src/art/AmperaBridge.tsx",
+      "category": "environment",
+      "sourceFormat": "svg",
+      "supportedRenderers": ["svg"],
+      "tokenDependencies": [
+        "color.prop.amperaRed",
+        "color.prop.amperaRedDark",
+        "color.prop.steelCable",
+        "color.character.outline",
+        "stroke.width.environment"
+      ],
+      "purpose": "Dua menara baja 63 m dan bentang tengah yang beranimasi naik-turun vertikal di atas Sungai Musi (S01, S02, S04)."
+    },
+    {
+      "id": "new:musi-river-landscape",
+      "source": "project-component",
+      "path": "src/art/MusiStage.tsx",
+      "category": "environment",
+      "sourceFormat": "svg",
+      "supportedRenderers": ["svg"],
+      "tokenDependencies": [
+        "color.background.primary",
+        "color.background.secondary",
+        "color.prop.musiWater",
+        "color.prop.musiWaterDeep",
+        "color.environment.ground",
+        "color.prop.riverFoliage"
+      ],
+      "purpose": "Lapisan kedalaman Set A (langit, cakrawala Palembang, Sungai Musi, dermaga kayu, kain peneduh, rumput depan)."
+    },
+    {
+      "id": "new:map-sumsel-palembang",
+      "source": "project-component",
+      "path": "src/art/MapSumsel.tsx",
+      "category": "technical",
+      "sourceFormat": "svg",
+      "supportedRenderers": ["svg", "html-css"],
+      "tokenDependencies": [
+        "color.surface.panel",
+        "color.accent.primary",
+        "color.text.primary",
+        "color.prop.musiWater",
+        "stroke.width.panel"
+      ],
+      "purpose": "Kartu peta Sumatera Selatan + pin berdenyut Kota Palembang dan aliran Sungai Musi (S02)."
+    },
+    {
+      "id": "new:tower-counterweight-cutaway",
+      "source": "project-component",
+      "path": "src/art/TowerCutaway.tsx",
+      "category": "technical",
+      "sourceFormat": "svg",
+      "supportedRenderers": ["svg"],
+      "tokenDependencies": [
+        "color.prop.amperaRed",
+        "color.prop.amperaRedDark",
+        "color.prop.counterweight",
+        "color.prop.steelCable",
+        "color.accent.primary",
+        "color.prop.shipHull"
+      ],
+      "purpose": "Irisan menara baja memperlihatkan dua bandul 500 ton turun menarik kabel katrol dan mengangkat bentang tengah di atas kapal barang (S03)."
+    },
+    {
+      "id": "new:lift-analogy-inset",
+      "source": "project-component",
+      "path": "src/art/LiftInset.tsx",
+      "category": "ui",
+      "sourceFormat": "svg",
+      "supportedRenderers": ["svg", "html-css"],
+      "tokenDependencies": [
+        "color.surface.panel",
+        "color.accent.primary",
+        "color.text.primary",
+        "color.prop.counterweight",
+        "color.prop.steelCable"
+      ],
+      "purpose": "Panel inset analogi cara kerja lift dengan kabin naik dan bandul turun seirama (S03)."
+    },
+    {
+      "id": "kit:Figure(modern-observer)",
+      "source": "motion-kit",
+      "path": "src/art/Kit.tsx",
+      "category": "character",
+      "sourceFormat": "svg",
+      "supportedRenderers": ["svg"],
+      "tokenDependencies": [
+        "color.character.outline",
+        "color.character.skin",
+        "stroke.width.character"
+      ],
+      "purpose": "Figur pengamat masa kini tanpa nama di dermaga tepi Sungai Musi sebagai pembanding skala tinggi menara 63 m (S02, S04)."
+    }
+  ]
+}

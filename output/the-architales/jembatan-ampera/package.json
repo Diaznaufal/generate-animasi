@@ -1,0 +1,11 @@
+{
+  "name": "jembatan-ampera",
+  "version": "1.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "description": "Packages come from src/kit/runtime. Run the setup command instead of npm install.",
+  "scripts": {
+    "dev": "remotion studio",
+    "typecheck": "tsc --noEmit"
+  }
+}

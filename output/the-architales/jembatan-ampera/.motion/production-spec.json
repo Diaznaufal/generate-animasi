@@ -1,0 +1,830 @@
+{
+  "project": "Jembatan Ampera Palembang — Jembatan Raksasa yang Dulunya Bisa Terangkat",
+  "version": "1.0.0",
+  "channel": "the-architales",
+  "format": "kisah-sejarah",
+  "staging": "stage-2d",
+  "composition": {
+    "id": "JembatanAmpera",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "totalDurationFrames": 577
+  },
+  "cover": {
+    "badge": "THE ARCHITALES",
+    "title": "Jembatan Ampera Pernah Terangkat"
+  },
+  "style": {
+    "selectionPath": ".motion/style-selection.yaml",
+    "directionPath": ".motion/style-direction.md",
+    "tokensPath": ".motion/style-tokens.json",
+    "motionPackage": "explorer-2-5d"
+  },
+  "requiredRemotionSkills": [
+    "remotion-best-practices",
+    "remotion-markup",
+    "remotion-captions",
+    "remotion-render"
+  ],
+  "audio": {
+    "narration": {
+      "file": "public/audio/narration.mp3",
+      "wordTimings": "public/audio/narration-words.json",
+      "manifest": ".motion/audio-manifest.json",
+      "durationSeconds": 18.552,
+      "durationFrames": 557,
+      "startFrame": 0,
+      "volume": 1,
+      "engine": "edge-tts id-ID-ArdiNeural (rate +10%)",
+      "wordTimingMethod": "edge-tts-word-boundary"
+    },
+    "music": {
+      "file": "public/sfx/bed.mp3",
+      "volume": 0.2
+    },
+    "sfxDir": "public/sfx",
+    "sfxGenerator": "scripts/make-bed.py"
+  },
+  "captions": {
+    "maxWordsPerGroup": 2,
+    "mergeWordsUpToChars": 3,
+    "centerY": 1344,
+    "switchOn": "spoken word start",
+    "stripPunctuation": true,
+    "replacements": [
+      {
+        "words": [
+          "enam",
+          "puluh",
+          "tiga",
+          "meter"
+        ],
+        "text": "63 meter"
+      },
+      {
+        "words": [
+          "lima",
+          "ratus",
+          "ton"
+        ],
+        "text": "500 ton"
+      },
+      {
+        "words": [
+          "sembilan",
+          "belas",
+          "tujuh",
+          "puluh"
+        ],
+        "text": "1970"
+      }
+    ]
+  },
+  "jokeBeats": [],
+  "texture": {
+    "kit": "motion-kit/cinema/Texture.tsx",
+    "paper": 0.4,
+    "line": 0.32,
+    "rough": false,
+    "surfaces": [
+      {
+        "target": "bridge-piers-and-city-wall",
+        "layers": [
+          "plaster",
+          "stucco",
+          "slab"
+        ]
+      },
+      {
+        "target": "musi-dock-and-roadway-floor",
+        "layers": [
+          "stone",
+          "patches",
+          "sand"
+        ]
+      },
+      {
+        "target": "wooden-dock-and-river-boats",
+        "layers": [
+          "wood",
+          "woodV"
+        ]
+      },
+      {
+        "target": "dock-canopy-and-flag-fabric",
+        "layers": [
+          "fabric"
+        ]
+      },
+      {
+        "target": "riverbank-foliage-and-grass",
+        "layers": [
+          "leaf",
+          "grass",
+          "grass2"
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S01_Hook_Angkat",
+      "startFrame": 0,
+      "durationInFrames": 113,
+      "wordsFrom": 3,
+      "componentPath": "src/scenes/S01HookAngkat.tsx",
+      "beat": "Beat 1 — Inversion Hook",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "new:ampera-bridge-lift",
+        "new:musi-river-landscape",
+        "flow-arrow-connector"
+      ],
+      "light": "warm",
+      "anchor": {
+        "x": 540,
+        "y": 840
+      },
+      "cameraPreset": "parallax-2-5d",
+      "objectMotionPresets": [
+        "spring-pop",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 540,
+          "cy": 860,
+          "zoom": 1.44,
+          "ease": "glide"
+        },
+        {
+          "at": 19,
+          "cx": 540,
+          "cy": 825,
+          "zoom": 1.42,
+          "ease": "snap"
+        },
+        {
+          "at": 37,
+          "cx": 540,
+          "cy": 815,
+          "zoom": 1.38,
+          "ease": "glide"
+        },
+        {
+          "at": 83,
+          "cx": 540,
+          "cy": 840,
+          "zoom": 1.02,
+          "ease": "settle"
+        },
+        {
+          "at": 113,
+          "cx": 540,
+          "cy": 835,
+          "zoom": 1,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 12,
+        "reason": "Perpindahan dari panorama Jembatan Ampera terangkat ke kartu peta lokasi Sumatera Selatan."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          }
+        ],
+        "lights": [
+          {
+            "x": 920,
+            "y": 260,
+            "radius": 340,
+            "color": "#FFF3C8",
+            "kind": "glow",
+            "source": "sun over Sungai Musi"
+          }
+        ],
+        "rays": [
+          {
+            "x": 920,
+            "y": 260,
+            "angle": 128,
+            "length": 1300,
+            "spread": 34,
+            "count": 5,
+            "color": "#FFF3C8",
+            "intensity": 0.36,
+            "source": "sun over Sungai Musi"
+          }
+        ],
+        "beats": [
+          {
+            "at": 56,
+            "kind": "sweep",
+            "color": "#FFF3C8",
+            "length": 18
+          }
+        ]
+      },
+      "drift": 3,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "sky",
+          "k": 40
+        },
+        {
+          "id": "far-city",
+          "k": 5.5
+        },
+        {
+          "id": "musi-river-far",
+          "k": 2.2
+        },
+        {
+          "id": "bridge-back",
+          "k": 1.3
+        },
+        {
+          "id": "actors",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.62
+        }
+      ],
+      "ambient": [
+        "clouds drift",
+        "river ripples",
+        "river birds",
+        "dock grass sways"
+      ],
+      "namedMoves": [
+        {
+          "move": "pull-back",
+          "at": 37,
+          "seconds": 1.53,
+          "beat": "membuka kedua menara Ampera di atas Sungai Musi saat bentang terangkat"
+        }
+      ]
+    },
+    {
+      "id": "S02_Lokasi_Skala",
+      "startFrame": 101,
+      "durationInFrames": 172,
+      "wordsFrom": 108,
+      "componentPath": "src/scenes/S02LokasiSkala.tsx",
+      "beat": "Beat 2 — Lokasi Palembang & Skala Menara 63 m",
+      "archetypeId": "split-screen",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "new:map-sumsel-palembang",
+        "new:ampera-bridge-lift",
+        "kit:Figure(modern-observer)"
+      ],
+      "light": "warm",
+      "anchor": {
+        "x": 540,
+        "y": 900
+      },
+      "cameraPreset": "slow-push-in",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "puppet-sway"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 480,
+          "cy": 860,
+          "zoom": 1.06,
+          "ease": "glide"
+        },
+        {
+          "at": 35,
+          "cx": 460,
+          "cy": 845,
+          "zoom": 1.32,
+          "ease": "settle"
+        },
+        {
+          "at": 74,
+          "cx": 540,
+          "cy": 1110,
+          "zoom": 1.28,
+          "ease": "whip"
+        },
+        {
+          "at": 126,
+          "cx": 540,
+          "cy": 800,
+          "zoom": 1.08,
+          "ease": "settle"
+        },
+        {
+          "at": 172,
+          "cx": 540,
+          "cy": 785,
+          "zoom": 1.05,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "iris",
+        "origin": [
+          0.5,
+          0.52
+        ],
+        "durationInFrames": 16,
+        "move": "lingkaran terbuka dari tengah rangka menara masuk ke irisan ruang bandul pemberat"
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          }
+        ],
+        "lights": [
+          {
+            "x": 900,
+            "y": 270,
+            "radius": 320,
+            "color": "#FFF3C8",
+            "kind": "glow",
+            "source": "midday sun"
+          },
+          {
+            "x": 460,
+            "y": 840,
+            "radius": 150,
+            "color": "#FFD76A",
+            "kind": "glow",
+            "source": "Palembang map pin",
+            "on": [
+              15,
+              72
+            ]
+          }
+        ],
+        "rays": [
+          {
+            "x": 900,
+            "y": 270,
+            "angle": 125,
+            "length": 1250,
+            "spread": 30,
+            "count": 4,
+            "color": "#FFF3C8",
+            "intensity": 0.3,
+            "source": "midday sun"
+          }
+        ],
+        "beats": [
+          {
+            "at": 27,
+            "kind": "pulse",
+            "color": "#FFD76A",
+            "length": 14
+          }
+        ]
+      },
+      "drift": 3,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "sky",
+          "k": 40
+        },
+        {
+          "id": "far-city",
+          "k": 5.5
+        },
+        {
+          "id": "musi-river-far",
+          "k": 2.2
+        },
+        {
+          "id": "bridge-back",
+          "k": 1.3
+        },
+        {
+          "id": "actors",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.62
+        }
+      ],
+      "ambient": [
+        "map pin pulse",
+        "river ripples",
+        "observer breathes",
+        "dock grass sways"
+      ],
+      "namedMoves": [
+        {
+          "move": "crane",
+          "at": 74,
+          "seconds": 1.73,
+          "beat": "kamera naik dari figur pengamat di dermaga menuju puncak menara 63 meter"
+        }
+      ]
+    },
+    {
+      "id": "S03_Bandul_Lift",
+      "startFrame": 257,
+      "durationInFrames": 123,
+      "wordsFrom": 264,
+      "componentPath": "src/scenes/S03BandulLift.tsx",
+      "beat": "Beat 3 — Irisan Mekanisme Bandul 500 Ton & Analogi Lift",
+      "archetypeId": "cutaway",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "new:tower-counterweight-cutaway",
+        "new:lift-analogy-inset",
+        "flow-arrow-connector"
+      ],
+      "light": "night",
+      "anchor": {
+        "x": 540,
+        "y": 820
+      },
+      "cameraPreset": "focus-dive",
+      "objectMotionPresets": [
+        "spring-pop",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 440,
+          "cy": 820,
+          "zoom": 1.12,
+          "ease": "glide",
+          "lens": 1
+        },
+        {
+          "at": 23,
+          "cx": 440,
+          "cy": 795,
+          "zoom": 1.28,
+          "ease": "settle",
+          "lens": 1
+        },
+        {
+          "at": 64,
+          "cx": 440,
+          "cy": 795,
+          "zoom": 1.28,
+          "ease": "glide",
+          "lens": 1.42
+        },
+        {
+          "at": 89,
+          "cx": 680,
+          "cy": 770,
+          "zoom": 1.2,
+          "ease": "snap",
+          "lens": 1.05
+        },
+        {
+          "at": 123,
+          "cx": 560,
+          "cy": 815,
+          "zoom": 1.08,
+          "ease": "glide",
+          "lens": 1
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "light-leak",
+        "move": "sapuan cahaya emas membawa potongan teknis menara menuju suasana sore 1970"
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "aha"
+          }
+        ],
+        "lights": [
+          {
+            "x": 420,
+            "y": 520,
+            "radius": 260,
+            "color": "#9CD8FF",
+            "kind": "glow",
+            "source": "tower shaft opening"
+          },
+          {
+            "x": 440,
+            "y": 780,
+            "radius": 190,
+            "color": "#FFD76A",
+            "kind": "glow",
+            "source": "pulley gear spotlight"
+          }
+        ],
+        "rays": [
+          {
+            "x": 260,
+            "y": 420,
+            "angle": 42,
+            "length": 980,
+            "spread": 26,
+            "count": 4,
+            "color": "#B8E2FF",
+            "intensity": 0.34,
+            "source": "tower steel lattice opening"
+          }
+        ],
+        "beats": [
+          {
+            "at": 34,
+            "kind": "pulse",
+            "color": "#FFD76A",
+            "length": 14
+          }
+        ]
+      },
+      "drift": 3,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "sky",
+          "k": 40
+        },
+        {
+          "id": "far-river",
+          "k": 3.8
+        },
+        {
+          "id": "tower-shaft-back",
+          "k": 1.3
+        },
+        {
+          "id": "actors",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.62
+        }
+      ],
+      "ambient": [
+        "shaft dust motes",
+        "pulley rotates",
+        "cargo ship passes below"
+      ],
+      "namedMoves": [
+        {
+          "move": "dolly-zoom",
+          "at": 23,
+          "seconds": 1.37,
+          "beat": "irisan bandul 500 ton tetap ukuran sementara Sungai Musi di celah menara membesar"
+        }
+      ]
+    },
+    {
+      "id": "S04_Kunci_1970",
+      "startFrame": 380,
+      "durationInFrames": 197,
+      "wordsFrom": 387,
+      "componentPath": "src/scenes/S04Kunci1970.tsx",
+      "beat": "Beat 4 — Dikunci Sejak 1970 & Payoff Sore Palembang",
+      "archetypeId": "close-up-detail",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "new:ampera-bridge-lift",
+        "new:musi-river-landscape",
+        "kit:Figure(modern-observer)"
+      ],
+      "light": "gold",
+      "anchor": {
+        "x": 540,
+        "y": 860
+      },
+      "cameraPreset": "parallax-2-5d",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "puppet-sway"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 540,
+          "cy": 840,
+          "zoom": 1.4,
+          "ease": "glide"
+        },
+        {
+          "at": 31,
+          "cx": 540,
+          "cy": 830,
+          "zoom": 1.34,
+          "ease": "snap"
+        },
+        {
+          "at": 70,
+          "cx": 540,
+          "cy": 840,
+          "zoom": 1.28,
+          "ease": "glide"
+        },
+        {
+          "at": 149,
+          "cx": 540,
+          "cy": 860,
+          "zoom": 1,
+          "ease": "settle"
+        },
+        {
+          "at": 197,
+          "cx": 540,
+          "cy": 855,
+          "zoom": 0.99,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "gold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 180,
+            "y": 520,
+            "radius": 380,
+            "color": "#FFDD8A",
+            "kind": "glow",
+            "source": "sunset sun over Musi horizon"
+          }
+        ],
+        "rays": [
+          {
+            "x": 180,
+            "y": 520,
+            "angle": 28,
+            "length": 1350,
+            "spread": 38,
+            "count": 6,
+            "color": "#FFDD8A",
+            "intensity": 0.42,
+            "source": "sunset sun over Musi horizon"
+          }
+        ],
+        "beats": [
+          {
+            "at": 70,
+            "kind": "flash",
+            "color": "#FFE8A8",
+            "length": 12
+          },
+          {
+            "at": 137,
+            "kind": "sweep",
+            "color": "#FFDD8A",
+            "length": 22
+          }
+        ]
+      },
+      "drift": 3,
+      "impacts": [
+        70
+      ],
+      "planes": [
+        {
+          "id": "sky",
+          "k": 40
+        },
+        {
+          "id": "far-city",
+          "k": 5.5
+        },
+        {
+          "id": "musi-river-far",
+          "k": 2.2
+        },
+        {
+          "id": "bridge-back",
+          "k": 1.3
+        },
+        {
+          "id": "actors",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.62
+        }
+      ],
+      "ambient": [
+        "golden river shimmer",
+        "vehicles cross bridge",
+        "evening birds",
+        "dock grass sways"
+      ],
+      "namedMoves": [
+        {
+          "move": "land",
+          "at": 70,
+          "seconds": 2.63,
+          "beat": "mendarat lebar ke Jembatan Ampera bermandikan cahaya sore emas Sungai Musi"
+        }
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "name": "river-loop",
+      "atFrame": 0,
+      "volume": 0.06
+    },
+    {
+      "name": "steel-lift",
+      "atFrame": 27,
+      "volume": 0.17
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 54,
+      "volume": 0.16
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 103,
+      "volume": 0.16
+    },
+    {
+      "name": "ping",
+      "atFrame": 128,
+      "volume": 0.3
+    },
+    {
+      "name": "tick",
+      "atFrame": 198,
+      "volume": 0.26
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 259,
+      "volume": 0.16
+    },
+    {
+      "name": "steel-lift",
+      "atFrame": 271,
+      "volume": 0.18
+    },
+    {
+      "name": "ding",
+      "atFrame": 321,
+      "volume": 0.32
+    },
+    {
+      "name": "sparkle",
+      "atFrame": 382,
+      "volume": 0.26
+    },
+    {
+      "name": "clunk",
+      "atFrame": 450,
+      "volume": 0.34
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 495,
+      "volume": 0.26
+    }
+  ]
+}

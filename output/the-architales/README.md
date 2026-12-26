@@ -4,6 +4,7 @@ Centang platform setelah video diunggah. File MP4 hanya ada di komputer ini, tid
 
 | Video | MP4 | Teks unggah | IG | TikTok | YouTube |
 |---|---|---|---|---|---|
+| Jembatan Ampera, Palembang — Jembatan Raksasa yang Dulunya Bisa Terangkat (uji singkat 20 dtk) | [MP4](jembatan-ampera/out/jembatan-ampera.mp4) | [UPLOAD.md](jembatan-ampera/UPLOAD.md) | [ ] | [ ] | [ ] |
 | Omo Sebua, Nias Selatan — Rumah Kayu Tanpa Paku Penahan Gempa | [MP4](omo-sebua-nias/out/omo-sebua-nias.mp4) | [UPLOAD.md](omo-sebua-nias/UPLOAD.md) | [ ] | [ ] | [ ] |
 | Tes Edge-TTS 15 dtk, 2D | [MP4](tes-edge-15s/out/tes-edge-15s.mp4) | tes, tidak diunggah | - | - | - |
 | Tes Edge-TTS 15 dtk, 3D POV | [MP4](tes-edge-15s-3d/out/tes-edge-15s-3d.mp4) | tes, tidak diunggah | - | - | - |
