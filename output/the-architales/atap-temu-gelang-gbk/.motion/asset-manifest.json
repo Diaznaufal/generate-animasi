@@ -1,0 +1,121 @@
+{
+  "project": "Atap Temu Gelang Stadion Utama Gelora Bung Karno — Cincin Baja Tanpa Tiang Tengah",
+  "version": "1.0.0",
+  "styleTokensPath": ".motion/style-tokens.json",
+  "assets": [
+    {
+      "id": "flow-arrow-connector",
+      "source": "catalog",
+      "category": "technical",
+      "sourceFormat": "svg",
+      "supportedRenderers": ["svg", "html-css"],
+      "tokenDependencies": [
+        "color.accent.primary",
+        "color.text.secondary",
+        "stroke.width.panel"
+      ],
+      "purpose": "Panah gaya gravitasi & angin pada S03 dan panah gaya cincin tekan-tarik 360 derajat pada S04."
+    },
+    {
+      "id": "new:gbk-tribune-wide",
+      "source": "project-component",
+      "path": "src/art/GbkStage.tsx",
+      "category": "environment",
+      "sourceFormat": "svg",
+      "supportedRenderers": ["svg"],
+      "tokenDependencies": [
+        "color.background.primary",
+        "color.background.secondary",
+        "color.environment.ground",
+        "color.prop.concreteLight",
+        "color.prop.pitchGreen",
+        "color.prop.pitchStripe",
+        "color.prop.seatRed",
+        "color.prop.senayanFoliage"
+      ],
+      "purpose": "Lapisan kedalaman Set A: langit, cakrawala Senayan, mangkuk tribun jauh, lapangan rumput hijau, kolom luar, bangku kayu, kain bendera penonton, dan rumput depan (S01, S02, S05)."
+    },
+    {
+      "id": "new:gbk-steel-overhang",
+      "source": "project-component",
+      "path": "src/art/GbkRoof.tsx",
+      "category": "environment",
+      "sourceFormat": "svg",
+      "supportedRenderers": ["svg"],
+      "tokenDependencies": [
+        "color.prop.steelRoof",
+        "color.prop.steelTruss",
+        "color.prop.steelDark",
+        "color.prop.concreteLight",
+        "color.character.outline",
+        "stroke.width.environment"
+      ],
+      "purpose": "Struktur atap baja temu gelang menjorok 48 m tanpa tiang depan serta profil potongan samping dengan skala 48 m dan panorama oval GBK (S01, S02, S05)."
+    },
+    {
+      "id": "new:map-jakarta-senayan",
+      "source": "project-component",
+      "path": "src/art/MapJakarta.tsx",
+      "category": "technical",
+      "sourceFormat": "svg",
+      "supportedRenderers": ["svg", "html-css"],
+      "tokenDependencies": [
+        "color.surface.panel",
+        "color.accent.primary",
+        "color.text.primary",
+        "color.background.primary",
+        "stroke.width.panel"
+      ],
+      "purpose": "Kartu peta Jakarta dengan pin berdenyut Senayan, Jakarta bersama papan 1962 dan penghitung 100.000 penonton (S02)."
+    },
+    {
+      "id": "new:single-cantilever-stress",
+      "source": "project-component",
+      "path": "src/art/CantileverStress.tsx",
+      "category": "technical",
+      "sourceFormat": "svg",
+      "supportedRenderers": ["svg"],
+      "tokenDependencies": [
+        "color.prop.steelRoof",
+        "color.prop.steelTruss",
+        "color.prop.steelDark",
+        "color.prop.forceStress",
+        "color.prop.concreteLight",
+        "color.accent.secondary"
+      ],
+      "purpose": "Simulasi bentang baja tunggal melengkung dan retak oleh gravitasi serta angin, plus simulasi tiang depan memotong garis pandang penonton (S03)."
+    },
+    {
+      "id": "new:cantilever-seesaw-cutaway",
+      "source": "project-component",
+      "path": "src/art/TemuGelangCutaway.tsx",
+      "category": "technical",
+      "sourceFormat": "svg",
+      "supportedRenderers": ["svg"],
+      "tokenDependencies": [
+        "color.prop.steelRoof",
+        "color.prop.steelTruss",
+        "color.prop.steelDark",
+        "color.prop.forceTension",
+        "color.accent.primary",
+        "color.surface.panel",
+        "color.text.primary"
+      ],
+      "purpose": "Irisan kantilever berimbang (ekor 18 m luar vs bentang 48 m dalam), inset analogi Jungkat-Jungkit, dan diagram oval 360 derajat 96 rangka saling mengunci beban (S04)."
+    },
+    {
+      "id": "kit:Figure(modern-spectator)",
+      "source": "motion-kit",
+      "path": "src/art/Kit.tsx",
+      "category": "character",
+      "sourceFormat": "svg",
+      "supportedRenderers": ["svg"],
+      "tokenDependencies": [
+        "color.character.outline",
+        "color.character.skin",
+        "stroke.width.character"
+      ],
+      "purpose": "Figur penonton masa kini tanpa nama di tribun dan pelataran GBK sebagai pembanding skala bentang 48 m dan sudut pandang lapangan (S01, S02, S03, S05)."
+    }
+  ]
+}
