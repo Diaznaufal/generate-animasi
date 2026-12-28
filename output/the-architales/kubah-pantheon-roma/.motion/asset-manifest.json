@@ -1,0 +1,132 @@
+{
+  "project": "Kubah Pantheon Roma — Kubah Beton Tanpa Besi Berlubang di Puncaknya",
+  "version": "1.0.0",
+  "styleTokensPath": ".motion/style-tokens.json",
+  "assets": [
+    {
+      "id": "building-shell-basic",
+      "source": "catalog",
+      "category": "environment",
+      "sourceFormat": "svg",
+      "supportedRenderers": ["svg"],
+      "tokenDependencies": [
+        "color.architecture.wall",
+        "color.architecture.roof",
+        "color.environment.structure",
+        "stroke.width.environment"
+      ],
+      "purpose": "Kontrak struktur cangkang bangunan dasar untuk rotunda Pantheon (S01, S03, S04, S05)."
+    },
+    {
+      "id": "room-module-basic",
+      "source": "catalog",
+      "category": "environment",
+      "sourceFormat": "svg",
+      "supportedRenderers": ["svg"],
+      "tokenDependencies": [
+        "color.architecture.floor",
+        "color.architecture.wall",
+        "color.surface.panel"
+      ],
+      "purpose": "Kontrak ruang dalam dan bukaan serambi untuk ruang meja peta dan skala rotunda (S02)."
+    },
+    {
+      "id": "flow-arrow-connector",
+      "source": "catalog",
+      "category": "technical",
+      "sourceFormat": "svg",
+      "supportedRenderers": ["svg", "html-css"],
+      "tokenDependencies": [
+        "color.accent.primary",
+        "color.text.secondary",
+        "stroke.width.panel"
+      ],
+      "purpose": "Panah gaya tekanan samping pada pangkal kubah (S03) dan panah gaya cincin tekan bata di puncak oculus (S04)."
+    },
+    {
+      "id": "new:pantheon-rotunda-3d",
+      "source": "project-component",
+      "path": "src/pov/PantheonRotunda.tsx",
+      "category": "environment",
+      "sourceFormat": "svg",
+      "supportedRenderers": ["svg"],
+      "tokenDependencies": [
+        "color.prop.travertine",
+        "color.prop.tuffStone",
+        "color.prop.romanBrick",
+        "color.prop.pumiceLight",
+        "color.prop.cofferShadow",
+        "color.prop.marbleLight",
+        "color.prop.marbleOchre",
+        "color.prop.marbleDark",
+        "color.prop.skyTop",
+        "color.prop.skyDeep",
+        "color.prop.skyLow",
+        "color.prop.sunLight",
+        "color.prop.romanFoliage",
+        "color.prop.clothAccent",
+        "color.character.outline",
+        "stroke.width.environment"
+      ],
+      "purpose": "Set dunia 3D Set A (pantheon-rotunda): lantai marmer cembung, dinding silinder, serambi pilar, kubah bercekungan 5 tingkat, oculus + daySky, bangku kayu, tirai pembatas, dan sorot cahaya oculus (S01, S02, S05)."
+    },
+    {
+      "id": "new:italy-rome-map-table-3d",
+      "source": "project-component",
+      "path": "src/pov/PantheonProps.tsx",
+      "category": "technical",
+      "sourceFormat": "svg",
+      "supportedRenderers": ["svg", "html-css"],
+      "tokenDependencies": [
+        "color.surface.panel",
+        "color.accent.primary",
+        "color.text.primary",
+        "color.background.primary",
+        "color.prop.marbleLight",
+        "stroke.width.panel"
+      ],
+      "purpose": "Meja peta marmer Italia-Roma dengan pin berdenyut Kota Roma, Italia dan plakat tahun 126 M (affineTo), mistar lantai 43,3 m, dan papan warisan UNESCO 1980 (S01, S02, S05)."
+    },
+    {
+      "id": "new:pantheon-cutaway-3d",
+      "source": "project-component",
+      "path": "src/pov/PantheonCutaway.tsx",
+      "category": "environment",
+      "sourceFormat": "svg",
+      "supportedRenderers": ["svg"],
+      "tokenDependencies": [
+        "color.prop.travertine",
+        "color.prop.tuffStone",
+        "color.prop.romanBrick",
+        "color.prop.pumiceLight",
+        "color.prop.cofferShadow",
+        "color.prop.marbleLight",
+        "color.prop.marbleOchre",
+        "color.prop.rainDrop",
+        "color.prop.forceStress",
+        "color.prop.forceLock",
+        "color.prop.clothAccent",
+        "color.accent.primary",
+        "color.surface.panel",
+        "color.text.primary",
+        "color.character.outline",
+        "stroke.width.environment"
+      ],
+      "purpose": "Set dunia 3D Set B (pantheon-cutaway): irisan dinding kubah 6 m ke 1,5 m (travertin hingga batu apung), uji tekanan samping & retak + hujan oculus (S03), meja peraga kayu beralas kain dengan model mangkuk terbalik tipis, sorotan 140 cekungan, cincin tekan bata, dan lantai cembung pengalir hujan (S04)."
+    },
+    {
+      "id": "kit:Person(modern-visitor)",
+      "source": "motion-kit",
+      "path": "src/pov/person.tsx",
+      "category": "character",
+      "sourceFormat": "svg",
+      "supportedRenderers": ["svg"],
+      "tokenDependencies": [
+        "color.character.outline",
+        "color.character.skin",
+        "stroke.width.character"
+      ],
+      "purpose": "Dua figur pengunjung modern tanpa nama di lantai rotunda (tampak depan, samping, dan belakang lewat actor() & faceTurn) sebagai pembanding skala 43,3 m (S01, S02, S05)."
+    }
+  ]
+}

@@ -1,0 +1,637 @@
+[
+  {
+    "text": "Kubah",
+    "start": 0.1125,
+    "end": 0.35
+  },
+  {
+    "text": "beton",
+    "start": 0.35,
+    "end": 0.575
+  },
+  {
+    "text": "raksasa",
+    "start": 0.575,
+    "end": 1.0375
+  },
+  {
+    "text": "di",
+    "start": 1.0375,
+    "end": 1.125
+  },
+  {
+    "text": "Roma",
+    "start": 1.125,
+    "end": 1.3125
+  },
+  {
+    "text": "ini",
+    "start": 1.3125,
+    "end": 1.5625
+  },
+  {
+    "text": "berdiri",
+    "start": 1.5625,
+    "end": 1.95
+  },
+  {
+    "text": "tanpa",
+    "start": 1.95,
+    "end": 2.2375
+  },
+  {
+    "text": "besi",
+    "start": 2.2375,
+    "end": 2.4375
+  },
+  {
+    "text": "tulangan",
+    "start": 2.4375,
+    "end": 3.0375
+  },
+  {
+    "text": "dengan",
+    "start": 3.3125,
+    "end": 3.5875
+  },
+  {
+    "text": "puncak",
+    "start": 3.5875,
+    "end": 3.9125
+  },
+  {
+    "text": "bolong",
+    "start": 3.9125,
+    "end": 4.2125
+  },
+  {
+    "text": "ke",
+    "start": 4.2125,
+    "end": 4.2875
+  },
+  {
+    "text": "langit",
+    "start": 4.2875,
+    "end": 4.7875
+  },
+  {
+    "text": "Inilah",
+    "start": 5.6375,
+    "end": 5.925
+  },
+  {
+    "text": "Pantheon",
+    "start": 5.925,
+    "end": 6.2875
+  },
+  {
+    "text": "di",
+    "start": 6.2875,
+    "end": 6.3625
+  },
+  {
+    "text": "Kota",
+    "start": 6.3625,
+    "end": 6.5625
+  },
+  {
+    "text": "Roma",
+    "start": 6.5625,
+    "end": 7.0375
+  },
+  {
+    "text": "Italia",
+    "start": 7.2875,
+    "end": 7.9875
+  },
+  {
+    "text": "rampung",
+    "start": 8.2875,
+    "end": 8.6375
+  },
+  {
+    "text": "sekitar",
+    "start": 8.6375,
+    "end": 8.975
+  },
+  {
+    "text": "tahun",
+    "start": 8.975,
+    "end": 9.2625
+  },
+  {
+    "text": "seratus",
+    "start": 9.2625,
+    "end": 9.6625
+  },
+  {
+    "text": "dua",
+    "start": 9.6625,
+    "end": 9.8125
+  },
+  {
+    "text": "puluh",
+    "start": 9.8125,
+    "end": 10.0
+  },
+  {
+    "text": "enam",
+    "start": 10.0,
+    "end": 10.1875
+  },
+  {
+    "text": "Masehi",
+    "start": 10.1875,
+    "end": 10.7875
+  },
+  {
+    "text": "Lebar",
+    "start": 11.6375,
+    "end": 11.9125
+  },
+  {
+    "text": "kubahnya",
+    "start": 11.9125,
+    "end": 12.3625
+  },
+  {
+    "text": "empat",
+    "start": 12.3625,
+    "end": 12.6125
+  },
+  {
+    "text": "puluh",
+    "start": 12.6125,
+    "end": 12.775
+  },
+  {
+    "text": "tiga",
+    "start": 12.775,
+    "end": 12.975
+  },
+  {
+    "text": "meter",
+    "start": 12.975,
+    "end": 13.4625
+  },
+  {
+    "text": "dengan",
+    "start": 13.7125,
+    "end": 13.975
+  },
+  {
+    "text": "lubang",
+    "start": 13.975,
+    "end": 14.2375
+  },
+  {
+    "text": "hampir",
+    "start": 14.2375,
+    "end": 14.55
+  },
+  {
+    "text": "sembilan",
+    "start": 14.55,
+    "end": 14.9125
+  },
+  {
+    "text": "meter",
+    "start": 14.9125,
+    "end": 15.4
+  },
+  {
+    "text": "Tanpa",
+    "start": 16.25,
+    "end": 16.5
+  },
+  {
+    "text": "besi",
+    "start": 16.5,
+    "end": 17.0
+  },
+  {
+    "text": "bobot",
+    "start": 17.2875,
+    "end": 17.625
+  },
+  {
+    "text": "beton",
+    "start": 17.625,
+    "end": 17.875
+  },
+  {
+    "text": "mendorong",
+    "start": 17.875,
+    "end": 18.1875
+  },
+  {
+    "text": "sisi",
+    "start": 18.1875,
+    "end": 18.45
+  },
+  {
+    "text": "kubah",
+    "start": 18.45,
+    "end": 18.6875
+  },
+  {
+    "text": "melebar",
+    "start": 18.6875,
+    "end": 19.0875
+  },
+  {
+    "text": "hingga",
+    "start": 19.0875,
+    "end": 19.4
+  },
+  {
+    "text": "rawan",
+    "start": 19.4,
+    "end": 19.6375
+  },
+  {
+    "text": "retak",
+    "start": 19.6375,
+    "end": 19.9
+  },
+  {
+    "text": "lalu",
+    "start": 19.9,
+    "end": 20.1
+  },
+  {
+    "text": "runtuh",
+    "start": 20.1,
+    "end": 20.625
+  },
+  {
+    "text": "Hujan",
+    "start": 21.4625,
+    "end": 21.875
+  },
+  {
+    "text": "pun",
+    "start": 21.875,
+    "end": 22.0875
+  },
+  {
+    "text": "jatuh",
+    "start": 22.0875,
+    "end": 22.4
+  },
+  {
+    "text": "langsung",
+    "start": 22.4,
+    "end": 22.725
+  },
+  {
+    "text": "ke",
+    "start": 22.725,
+    "end": 22.7875
+  },
+  {
+    "text": "lantai",
+    "start": 22.7875,
+    "end": 23.3875
+  },
+  {
+    "text": "Rahasianya",
+    "start": 24.225,
+    "end": 24.9625
+  },
+  {
+    "text": "pada",
+    "start": 24.9625,
+    "end": 25.175
+  },
+  {
+    "text": "susunan",
+    "start": 25.175,
+    "end": 25.5625
+  },
+  {
+    "text": "betonnya",
+    "start": 25.5625,
+    "end": 26.1875
+  },
+  {
+    "text": "Dinding",
+    "start": 27.0375,
+    "end": 27.35
+  },
+  {
+    "text": "menipis",
+    "start": 27.35,
+    "end": 27.7375
+  },
+  {
+    "text": "dari",
+    "start": 27.7375,
+    "end": 27.9
+  },
+  {
+    "text": "enam",
+    "start": 27.9,
+    "end": 28.1125
+  },
+  {
+    "text": "meter",
+    "start": 28.1125,
+    "end": 28.3625
+  },
+  {
+    "text": "ke",
+    "start": 28.3625,
+    "end": 28.4375
+  },
+  {
+    "text": "satu",
+    "start": 28.4375,
+    "end": 28.675
+  },
+  {
+    "text": "setengah",
+    "start": 28.675,
+    "end": 28.975
+  },
+  {
+    "text": "meter",
+    "start": 28.975,
+    "end": 29.475
+  },
+  {
+    "text": "berganti",
+    "start": 29.75,
+    "end": 30.2125
+  },
+  {
+    "text": "dari",
+    "start": 30.2125,
+    "end": 30.3625
+  },
+  {
+    "text": "batu",
+    "start": 30.3625,
+    "end": 30.575
+  },
+  {
+    "text": "berat",
+    "start": 30.575,
+    "end": 30.8375
+  },
+  {
+    "text": "ke",
+    "start": 30.8375,
+    "end": 30.9125
+  },
+  {
+    "text": "batu",
+    "start": 30.9125,
+    "end": 31.1625
+  },
+  {
+    "text": "apung",
+    "start": 31.1625,
+    "end": 31.4125
+  },
+  {
+    "text": "ringan",
+    "start": 31.4125,
+    "end": 31.9
+  },
+  {
+    "text": "Seperti",
+    "start": 32.75,
+    "end": 33.125
+  },
+  {
+    "text": "mangkuk",
+    "start": 33.125,
+    "end": 33.4
+  },
+  {
+    "text": "terbalik",
+    "start": 33.4,
+    "end": 33.725
+  },
+  {
+    "text": "tipis",
+    "start": 33.725,
+    "end": 34.2625
+  },
+  {
+    "text": "seratus",
+    "start": 34.525,
+    "end": 34.925
+  },
+  {
+    "text": "empat",
+    "start": 34.925,
+    "end": 35.1375
+  },
+  {
+    "text": "puluh",
+    "start": 35.1375,
+    "end": 35.3125
+  },
+  {
+    "text": "cekungan",
+    "start": 35.3125,
+    "end": 35.6875
+  },
+  {
+    "text": "memangkas",
+    "start": 35.6875,
+    "end": 36.1125
+  },
+  {
+    "text": "bobotnya",
+    "start": 36.1125,
+    "end": 36.7875
+  },
+  {
+    "text": "Cincin",
+    "start": 37.6375,
+    "end": 38.0
+  },
+  {
+    "text": "bata",
+    "start": 38.0,
+    "end": 38.225
+  },
+  {
+    "text": "mengunci",
+    "start": 38.225,
+    "end": 38.575
+  },
+  {
+    "text": "lubang",
+    "start": 38.575,
+    "end": 39.1125
+  },
+  {
+    "text": "lalu",
+    "start": 39.4125,
+    "end": 39.65
+  },
+  {
+    "text": "lantai",
+    "start": 39.65,
+    "end": 39.975
+  },
+  {
+    "text": "cembung",
+    "start": 39.975,
+    "end": 40.3
+  },
+  {
+    "text": "mengalirkan",
+    "start": 40.3,
+    "end": 40.775
+  },
+  {
+    "text": "hujan",
+    "start": 40.775,
+    "end": 41.35
+  },
+  {
+    "text": "Hampir",
+    "start": 42.2,
+    "end": 42.5375
+  },
+  {
+    "text": "seribu",
+    "start": 42.5375,
+    "end": 42.8375
+  },
+  {
+    "text": "sembilan",
+    "start": 42.8375,
+    "end": 43.1375
+  },
+  {
+    "text": "ratus",
+    "start": 43.1375,
+    "end": 43.3625
+  },
+  {
+    "text": "tahun",
+    "start": 43.3625,
+    "end": 43.5875
+  },
+  {
+    "text": "berlalu",
+    "start": 43.5875,
+    "end": 44.175
+  },
+  {
+    "text": "Pantheon",
+    "start": 44.4875,
+    "end": 44.875
+  },
+  {
+    "text": "tetap",
+    "start": 44.875,
+    "end": 45.1
+  },
+  {
+    "text": "kubah",
+    "start": 45.1,
+    "end": 45.3375
+  },
+  {
+    "text": "beton",
+    "start": 45.3375,
+    "end": 45.6625
+  },
+  {
+    "text": "tanpa",
+    "start": 45.6625,
+    "end": 45.9125
+  },
+  {
+    "text": "besi",
+    "start": 45.9125,
+    "end": 46.1125
+  },
+  {
+    "text": "terbesar",
+    "start": 46.1125,
+    "end": 46.5375
+  },
+  {
+    "text": "di",
+    "start": 46.5375,
+    "end": 46.6375
+  },
+  {
+    "text": "dunia",
+    "start": 46.6375,
+    "end": 47.05
+  },
+  {
+    "text": "dan",
+    "start": 47.05,
+    "end": 47.2375
+  },
+  {
+    "text": "Warisan",
+    "start": 47.2375,
+    "end": 47.6
+  },
+  {
+    "text": "Dunia",
+    "start": 47.6,
+    "end": 47.8625
+  },
+  {
+    "text": "UNESCO",
+    "start": 47.8625,
+    "end": 48.525
+  },
+  {
+    "text": "Menurut",
+    "start": 49.3625,
+    "end": 49.7
+  },
+  {
+    "text": "kalian",
+    "start": 49.7,
+    "end": 50.2625
+  },
+  {
+    "text": "bangunan",
+    "start": 50.5375,
+    "end": 50.975
+  },
+  {
+    "text": "kuno",
+    "start": 50.975,
+    "end": 51.1875
+  },
+  {
+    "text": "mana",
+    "start": 51.1875,
+    "end": 51.3625
+  },
+  {
+    "text": "lagi",
+    "start": 51.3625,
+    "end": 51.625
+  },
+  {
+    "text": "yang",
+    "start": 51.625,
+    "end": 51.725
+  },
+  {
+    "text": "secerdas",
+    "start": 51.725,
+    "end": 52.175
+  },
+  {
+    "text": "ini",
+    "start": 52.175,
+    "end": 52.5875
+  }
+]
