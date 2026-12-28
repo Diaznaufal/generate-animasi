@@ -1,0 +1,1164 @@
+{
+  "project": "Kubah Pantheon Roma — Kubah Beton Tanpa Besi Berlubang di Puncaknya",
+  "version": "1.0.0",
+  "channel": "the-architales",
+  "format": "kisah-sejarah",
+  "staging": "pov-3d",
+  "fps": 30,
+  "composition": {
+    "id": "KubahPantheonRoma",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "totalDurationFrames": 1627
+  },
+  "cover": {
+    "badge": "THE ARCHITALES",
+    "title": "Kubah Beton Roma Tanpa Besi"
+  },
+  "style": {
+    "selectionPath": ".motion/style-selection.yaml",
+    "directionPath": ".motion/style-direction.md",
+    "tokensPath": ".motion/style-tokens.json",
+    "motionPackage": "explorer-2-5d"
+  },
+  "requiredRemotionSkills": [
+    "remotion-best-practices",
+    "remotion-markup",
+    "remotion-captions",
+    "remotion-render"
+  ],
+  "audio": {
+    "narration": {
+      "file": "public/audio/narration.mp3",
+      "wordTimings": "public/audio/narration-words.json",
+      "manifest": ".motion/audio-manifest.json",
+      "durationSeconds": 53.424,
+      "durationFrames": 1603,
+      "startFrame": 0,
+      "volume": 1,
+      "engine": "edge-tts id-ID-ArdiNeural (rate +0%)",
+      "wordTimingMethod": "edge-tts-word-boundary"
+    },
+    "music": {
+      "file": "public/sfx/bed.mp3",
+      "volume": 0.2
+    },
+    "sfxDir": "public/sfx",
+    "sfxGenerator": "scripts/make-bed.py"
+  },
+  "captions": {
+    "maxWordsPerGroup": 2,
+    "mergeWordsUpToChars": 3,
+    "centerY": 1344,
+    "switchOn": "spoken word start",
+    "stripPunctuation": true,
+    "replacements": [
+      {
+        "words": [
+          "seratus",
+          "dua",
+          "puluh",
+          "enam",
+          "Masehi"
+        ],
+        "text": "126 M"
+      },
+      {
+        "words": [
+          "empat",
+          "puluh",
+          "tiga",
+          "meter"
+        ],
+        "text": "43,3 meter"
+      },
+      {
+        "words": [
+          "sembilan",
+          "meter"
+        ],
+        "text": "9 meter"
+      },
+      {
+        "words": [
+          "enam",
+          "meter"
+        ],
+        "text": "6 meter"
+      },
+      {
+        "words": [
+          "satu",
+          "setengah",
+          "meter"
+        ],
+        "text": "1,5 meter"
+      },
+      {
+        "words": [
+          "seratus",
+          "empat",
+          "puluh"
+        ],
+        "text": "140"
+      },
+      {
+        "words": [
+          "seribu",
+          "sembilan",
+          "ratus",
+          "tahun"
+        ],
+        "text": "1.900 tahun"
+      }
+    ]
+  },
+  "jokeBeats": [],
+  "texture": {
+    "kit": "motion-kit/cinema/Texture.tsx",
+    "paper": 0.4,
+    "line": 0.32,
+    "rough": false,
+    "surfaces": [
+      {
+        "target": "rotunda-walls-dome-brick",
+        "layers": [
+          "plaster",
+          "stucco",
+          "stone"
+        ]
+      },
+      {
+        "target": "convex-marble-floor-plaza",
+        "layers": [
+          "stone",
+          "patches"
+        ]
+      },
+      {
+        "target": "museum-benches-and-workbench",
+        "layers": [
+          "wood",
+          "woodV"
+        ]
+      },
+      {
+        "target": "museum-drapes-and-cloth-runner",
+        "layers": [
+          "fabric"
+        ]
+      },
+      {
+        "target": "mediterranean-cypress-foliage",
+        "layers": [
+          "leaf",
+          "grass"
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S01_Hook_KubahTerbuka",
+      "startFrame": 0,
+      "durationInFrames": 163,
+      "wordsFrom": 3,
+      "componentPath": "src/scenes/S01HookKubahTerbuka.tsx",
+      "beat": "Beat 1 — Inversion Hook",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:pantheon-rotunda-3d",
+        "new:italy-rome-map-table-3d",
+        "kit:Person(modern-visitor)"
+      ],
+      "light": "warm",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "puppet-sway",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S01a",
+          "start": 0,
+          "end": 3.17,
+          "drift": 2,
+          "focus": 16,
+          "dof": 0.2,
+          "keys": [
+            {
+              "at": 0,
+              "pos": [
+                -2.6,
+                1.35,
+                -7.2
+              ],
+              "target": [
+                0.6,
+                14.5,
+                8.5
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 95,
+              "pos": [
+                -1.4,
+                1.55,
+                -5.8
+              ],
+              "target": [
+                0.2,
+                22,
+                6
+              ],
+              "ease": "glide"
+            }
+          ]
+        },
+        {
+          "id": "S01b",
+          "start": 3.17,
+          "end": 5.43,
+          "drift": 2,
+          "focus": 18,
+          "dof": 0.15,
+          "keys": [
+            {
+              "at": 95,
+              "pos": [
+                12.5,
+                4.8,
+                9.5
+              ],
+              "target": [
+                -0.8,
+                12,
+                -3.5
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 163,
+              "pos": [
+                10.2,
+                5.4,
+                8.2
+              ],
+              "target": [
+                0,
+                15.5,
+                -2
+              ],
+              "ease": "settle"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "cut",
+        "reason": "Potong langsung pada ketukan dari ruang rotunda ke meja peta lokasi serambi Pantheon."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 260,
+            "radius": 340,
+            "color": "#FFE2A8",
+            "kind": "glow",
+            "source": "sun through oculus"
+          }
+        ],
+        "rays": [
+          {
+            "x": 540,
+            "y": 210,
+            "angle": 102,
+            "length": 1380,
+            "spread": 28,
+            "count": 5,
+            "color": "#FFE2A8",
+            "intensity": 0.38,
+            "source": "oculus sunbeam"
+          }
+        ],
+        "beats": [
+          {
+            "at": 34,
+            "kind": "sweep",
+            "color": "#FFE2A8",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 2,
+      "impacts": [],
+      "ambient": [
+        "clouds drift through oculus",
+        "sunbeam dust motes",
+        "visitor subtle breath"
+      ]
+    },
+    {
+      "id": "S02_Lokasi_Skala43m",
+      "startFrame": 163,
+      "durationInFrames": 330,
+      "wordsFrom": 169,
+      "componentPath": "src/scenes/S02LokasiSkala43m.tsx",
+      "beat": "Beat 2 — Peta Roma, 126 M & Skala 43,3 m",
+      "archetypeId": "close-up-detail",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:pantheon-rotunda-3d",
+        "new:italy-rome-map-table-3d",
+        "kit:Person(modern-visitor)"
+      ],
+      "light": "warm",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "puppet-sway"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S02a",
+          "start": 5.43,
+          "end": 11.5,
+          "drift": 1.5,
+          "focus": 3.1,
+          "dof": 0.35,
+          "keys": [
+            {
+              "at": 163,
+              "pos": [
+                -4.2,
+                2.15,
+                -16.8
+              ],
+              "target": [
+                -2.2,
+                0.78,
+                -14.5
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 345,
+              "pos": [
+                -3.5,
+                1.85,
+                -15.9
+              ],
+              "target": [
+                -2.2,
+                0.78,
+                -14.5
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S02b",
+          "start": 11.5,
+          "end": 16.43,
+          "drift": 2,
+          "focus": 21,
+          "dof": 0.15,
+          "keys": [
+            {
+              "at": 345,
+              "pos": [
+                -13.5,
+                3.2,
+                -13
+              ],
+              "target": [
+                2.5,
+                9.5,
+                6
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 493,
+              "pos": [
+                -9.5,
+                4.2,
+                -11.5
+              ],
+              "target": [
+                1,
+                14,
+                4.5
+              ],
+              "ease": "glide"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 12,
+        "reason": "Peralihan suasana dari ruang rotunda siang cerah ke irisan dinding gelap untuk uji ancaman."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          }
+        ],
+        "lights": [
+          {
+            "x": 460,
+            "y": 340,
+            "radius": 300,
+            "color": "#FFF3C8",
+            "kind": "glow",
+            "source": "portico daylight"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 34,
+            "kind": "pulse",
+            "color": "#F4B62F",
+            "length": 18
+          }
+        ]
+      },
+      "drift": 2,
+      "impacts": [],
+      "ambient": [
+        "map pin pulse",
+        "portico dust motes",
+        "clouds drift through oculus"
+      ]
+    },
+    {
+      "id": "S03_Ancaman_RetakHujan",
+      "startFrame": 481,
+      "durationInFrames": 257,
+      "wordsFrom": 488,
+      "componentPath": "src/scenes/S03AncamanRetakHujan.tsx",
+      "beat": "Beat 3 — Ancaman Dorongan Melebar, Retak & Hujan",
+      "archetypeId": "comparison",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "flow-arrow-connector",
+        "new:pantheon-cutaway-3d"
+      ],
+      "light": "night",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "pulse-ripple",
+        "kinetic-whip",
+        "spring-pop"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S03a",
+          "start": 16.03,
+          "end": 21.33,
+          "drift": 5,
+          "focus": 18,
+          "dof": 0.2,
+          "keys": [
+            {
+              "at": 481,
+              "pos": [
+                16.5,
+                13.5,
+                -18.5
+              ],
+              "target": [
+                18.5,
+                19.5,
+                0.5
+              ],
+              "roll": -4,
+              "ease": "glide"
+            },
+            {
+              "at": 640,
+              "pos": [
+                13,
+                15,
+                -14.8
+              ],
+              "target": [
+                17.5,
+                20.5,
+                1
+              ],
+              "roll": 3,
+              "ease": "snap"
+            }
+          ]
+        },
+        {
+          "id": "S03b",
+          "start": 21.33,
+          "end": 24.6,
+          "drift": 4,
+          "focus": 11,
+          "dof": 0.25,
+          "keys": [
+            {
+              "at": 640,
+              "pos": [
+                -6.5,
+                0.95,
+                -9.5
+              ],
+              "target": [
+                0.5,
+                2.8,
+                1.5
+              ],
+              "roll": 0,
+              "ease": "glide"
+            },
+            {
+              "at": 738,
+              "pos": [
+                -4.8,
+                1.15,
+                -7.8
+              ],
+              "target": [
+                0,
+                1.6,
+                0.5
+              ],
+              "roll": 0,
+              "ease": "settle"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "iris",
+        "origin": [
+          0.5,
+          0.45
+        ],
+        "durationInFrames": 18,
+        "reason": "Bukaan lingkaran dari pusat ruang irisan untuk menyingkap susunan gradasi beton di S04."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "tension"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 240,
+            "radius": 320,
+            "color": "#93C5FD",
+            "kind": "glow",
+            "source": "storm overcast oculus"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 108,
+            "kind": "flash",
+            "color": "#EF4444",
+            "length": 14
+          }
+        ]
+      },
+      "drift": 5,
+      "impacts": [
+        108
+      ],
+      "ambient": [
+        "rain streaks through oculus",
+        "floor water splashes",
+        "handheld stress tremor"
+      ]
+    },
+    {
+      "id": "S04_Rahasia_SusunanBeton",
+      "startFrame": 720,
+      "durationInFrames": 540,
+      "wordsFrom": 727,
+      "componentPath": "src/scenes/S04RahasiaSusunanBeton.tsx",
+      "beat": "Beat 4 — Beton 6 m ke 1,5 m, 140 Cekungan, Cincin Bata & Lantai Cembung",
+      "archetypeId": "cutaway",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "flow-arrow-connector",
+        "new:pantheon-cutaway-3d"
+      ],
+      "light": "night",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S04a",
+          "start": 24,
+          "end": 32.63,
+          "drift": 1.5,
+          "focus": 23,
+          "dof": 0.15,
+          "keys": [
+            {
+              "at": 720,
+              "pos": [
+                -12,
+                12,
+                -24
+              ],
+              "target": [
+                -20.5,
+                16.5,
+                0.5
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 979,
+              "pos": [
+                -9.5,
+                29.5,
+                -19.5
+              ],
+              "target": [
+                -16,
+                34.5,
+                0.5
+              ],
+              "ease": "glide"
+            }
+          ]
+        },
+        {
+          "id": "S04b",
+          "start": 32.63,
+          "end": 37.5,
+          "drift": 1.5,
+          "focus": 3.5,
+          "dof": 0.3,
+          "keys": [
+            {
+              "at": 979,
+              "pos": [
+                4.2,
+                2.05,
+                -11.4
+              ],
+              "target": [
+                6.5,
+                1.05,
+                -8.5
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1125,
+              "pos": [
+                4.9,
+                1.95,
+                -10.6
+              ],
+              "target": [
+                6.5,
+                1.35,
+                -8.2
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S04c",
+          "start": 37.5,
+          "end": 39.27,
+          "drift": 1.5,
+          "focus": 20,
+          "dof": 0.15,
+          "keys": [
+            {
+              "at": 1125,
+              "pos": [
+                10.5,
+                31,
+                -16.5
+              ],
+              "target": [
+                0,
+                41.5,
+                0
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1178,
+              "pos": [
+                9.2,
+                27.5,
+                -14.5
+              ],
+              "target": [
+                0,
+                38,
+                0
+              ],
+              "ease": "snap"
+            }
+          ]
+        },
+        {
+          "id": "S04d",
+          "start": 39.27,
+          "end": 42,
+          "drift": 1.5,
+          "focus": 12,
+          "dof": 0.25,
+          "keys": [
+            {
+              "at": 1178,
+              "pos": [
+                -7.5,
+                1.05,
+                -8
+              ],
+              "target": [
+                2.5,
+                0.15,
+                2
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1260,
+              "pos": [
+                -5.2,
+                1.25,
+                -6.5
+              ],
+              "target": [
+                4,
+                0.1,
+                3
+              ],
+              "ease": "glide"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "light-leak",
+        "reason": "Sapuan cahaya senja emas membawa penonton kembali ke ruang rotunda Pantheon hari ini di S05."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "aha"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 240,
+            "radius": 340,
+            "color": "#38BDF8",
+            "kind": "glow",
+            "source": "analytical compression ring glow"
+          }
+        ],
+        "rays": [
+          {
+            "x": 540,
+            "y": 220,
+            "angle": 96,
+            "length": 1320,
+            "spread": 26,
+            "count": 4,
+            "color": "#BAE6FD",
+            "intensity": 0.3,
+            "source": "analytical section key"
+          }
+        ],
+        "beats": [
+          {
+            "at": 215,
+            "kind": "pulse",
+            "color": "#FFD76A",
+            "length": 18
+          },
+          {
+            "at": 409,
+            "kind": "sweep",
+            "color": "#38BDF8",
+            "length": 18
+          }
+        ]
+      },
+      "drift": 1.5,
+      "impacts": [],
+      "ambient": [
+        "analytical dust motes",
+        "compression ring force pulse",
+        "convex floor rainwater runoff"
+      ]
+    },
+    {
+      "id": "S05_Warisan_Unesco",
+      "startFrame": 1260,
+      "durationInFrames": 367,
+      "wordsFrom": 1266,
+      "componentPath": "src/scenes/S05WarisanUnesco.tsx",
+      "beat": "Beat 5 — Warisan ~1.900 Tahun, UNESCO & Payoff Senja",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:pantheon-rotunda-3d",
+        "new:italy-rome-map-table-3d",
+        "kit:Person(modern-visitor)"
+      ],
+      "light": "gold",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "staggered-cascade",
+        "spring-pop",
+        "puppet-sway"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S05a",
+          "start": 42,
+          "end": 49.23,
+          "drift": 1.5,
+          "focus": 9.2,
+          "dof": 0.2,
+          "keys": [
+            {
+              "at": 1260,
+              "pos": [
+                -1.2,
+                2.3,
+                6.2
+              ],
+              "target": [
+                -5.5,
+                4.2,
+                14
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1477,
+              "pos": [
+                -2.4,
+                2.6,
+                5.2
+              ],
+              "target": [
+                -5.5,
+                4.5,
+                14
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S05b",
+          "start": 49.23,
+          "end": 54.23,
+          "drift": 1.5,
+          "focus": 20,
+          "dof": 0.12,
+          "keys": [
+            {
+              "at": 1477,
+              "pos": [
+                -9.2,
+                3.6,
+                -11.4
+              ],
+              "target": [
+                1.2,
+                14.5,
+                6
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1603,
+              "pos": [
+                -11.8,
+                4.4,
+                -14
+              ],
+              "target": [
+                0,
+                16.5,
+                6.5
+              ],
+              "ease": "settle"
+            },
+            {
+              "at": 1627,
+              "pos": [
+                -12,
+                4.45,
+                -14.2
+              ],
+              "target": [
+                0,
+                16.6,
+                6.5
+              ],
+              "ease": "glide"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": null,
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "gold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 240,
+            "radius": 360,
+            "color": "#FFDD8A",
+            "kind": "glow",
+            "source": "low golden sunset through oculus"
+          }
+        ],
+        "rays": [
+          {
+            "x": 520,
+            "y": 210,
+            "angle": 112,
+            "length": 1420,
+            "spread": 32,
+            "count": 5,
+            "color": "#FFDD8A",
+            "intensity": 0.42,
+            "source": "golden dusk oculus shaft"
+          }
+        ],
+        "beats": [
+          {
+            "at": 269,
+            "kind": "pulse",
+            "color": "#FFDD8A",
+            "length": 24
+          }
+        ]
+      },
+      "drift": 1.5,
+      "impacts": [],
+      "ambient": [
+        "golden dust motes in dusk beam",
+        "warm sunset clouds through oculus",
+        "distant birds outside portico"
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "name": "rotunda-air-loop",
+      "atFrame": 0,
+      "volume": 0.05
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 40,
+      "volume": 0.15
+    },
+    {
+      "name": "clunk",
+      "atFrame": 67,
+      "volume": 0.3
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 95,
+      "volume": 0.16
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 165,
+      "volume": 0.16
+    },
+    {
+      "name": "ping",
+      "atFrame": 197,
+      "volume": 0.3
+    },
+    {
+      "name": "tap",
+      "atFrame": 278,
+      "volume": 0.26
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 345,
+      "volume": 0.17
+    },
+    {
+      "name": "tick",
+      "atFrame": 371,
+      "volume": 0.28
+    },
+    {
+      "name": "sparkle",
+      "atFrame": 437,
+      "volume": 0.27
+    },
+    {
+      "name": "rain-storm-loop",
+      "atFrame": 483,
+      "volume": 0.08
+    },
+    {
+      "name": "pulse",
+      "atFrame": 536,
+      "volume": 0.29
+    },
+    {
+      "name": "crack",
+      "atFrame": 587,
+      "volume": 0.34
+    },
+    {
+      "name": "wind-gust",
+      "atFrame": 607,
+      "volume": 0.18
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 640,
+      "volume": 0.16
+    },
+    {
+      "name": "splash",
+      "atFrame": 665,
+      "volume": 0.27
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 724,
+      "volume": 0.16
+    },
+    {
+      "name": "tap",
+      "atFrame": 837,
+      "volume": 0.28
+    },
+    {
+      "name": "sparkle",
+      "atFrame": 935,
+      "volume": 0.28
+    },
+    {
+      "name": "clunk",
+      "atFrame": 994,
+      "volume": 0.27
+    },
+    {
+      "name": "tick",
+      "atFrame": 1059,
+      "volume": 0.26
+    },
+    {
+      "name": "ring-chime",
+      "atFrame": 1133,
+      "volume": 0.34
+    },
+    {
+      "name": "water",
+      "atFrame": 1205,
+      "volume": 0.16
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1263,
+      "volume": 0.17
+    },
+    {
+      "name": "rome-dusk-loop",
+      "atFrame": 1296,
+      "volume": 0.04
+    },
+    {
+      "name": "ring-chime",
+      "atFrame": 1432,
+      "volume": 0.31
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 1477,
+      "volume": 0.15
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1529,
+      "volume": 0.17
+    }
+  ]
+}
