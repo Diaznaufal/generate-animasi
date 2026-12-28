@@ -1,0 +1,57 @@
+{
+  "project": "Payung Gerbang Sekolah — Dua Puluh Payung Tambalan di Gudang Pak Yanto",
+  "preset": "faceless-2d-cutout",
+  "staging": "stage-2d",
+  "tokens": ".motion/style-tokens.json",
+  "assets": [
+    {
+      "id": "kit:Figure",
+      "file": "src/art/Kit.tsx",
+      "source": "motion-video-plugin/motion-kit/art/Kit.tsx",
+      "renderer": "svg",
+      "notes": "Faceless cutout puppet rig for Pak Yanto (janitor & retired), elementary students, passersby, and adult former students."
+    },
+    {
+      "id": "new:StorySky",
+      "file": "src/art/StoryProps.tsx",
+      "renderer": "svg",
+      "notes": "Time-of-day sky gradients (rain, dusk, night, golden morning), drifting clouds, and Birds ambient life."
+    },
+    {
+      "id": "new:TapedUmbrella",
+      "file": "src/art/StoryProps.tsx",
+      "renderer": "svg",
+      "notes": "Signature patched umbrella with black duct-tape wraps on canopy and shaft (open, closed, and torn variants)."
+    },
+    {
+      "id": "new:UmbrellaBucket",
+      "file": "src/art/StoryProps.tsx",
+      "renderer": "svg",
+      "notes": "Bucket overflowing with 20 colorful taped umbrellas and untextured 20 badge."
+    },
+    {
+      "id": "new:SchoolGateWallPlane",
+      "file": "src/art/StoryProps.tsx",
+      "renderer": "svg",
+      "notes": "Indonesian elementary school plaster wall, open iron gate, sheltering awning, janitor shed wooden door, doormat, and 14.00 corridor clock."
+    },
+    {
+      "id": "new:ShedBackWallPlane",
+      "file": "src/art/StoryProps.tsx",
+      "renderer": "svg",
+      "notes": "Janitor shed interior plaster wall with real window cutout, wooden umbrella rack, swaying bulb, and wooden workbench."
+    },
+    {
+      "id": "new:TimeLeapCard15Y",
+      "file": "src/art/StoryProps.tsx",
+      "renderer": "svg",
+      "notes": "Untextured 15 TAHUN time-leap editorial card with spinning clock and sun-moon orbit."
+    },
+    {
+      "id": "new:RainCurtain",
+      "file": "src/art/StoryProps.tsx",
+      "renderer": "svg",
+      "notes": "Deterministic slanted rain streaks, golden morning drizzle, and expanding puddle ripples."
+    }
+  ]
+}

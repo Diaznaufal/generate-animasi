@@ -1,0 +1,21 @@
+{
+  "provider": "Edge-TTS",
+  "voiceId": "id-ID-ArdiNeural",
+  "modelId": "edge-tts-neural",
+  "voiceSettings": {
+    "rate": "+0%",
+    "boundary": "WordBoundary",
+    "postProcess": "none (raw Edge-TTS mono MP3; loudness mastered at render/QA)"
+  },
+  "narration": {
+    "file": "public/audio/narration.mp3",
+    "wordTimings": "public/audio/narration-words.json",
+    "wordTimingMethod": "edge-tts-word-boundary",
+    "audioDurationSeconds": 56.928,
+    "audioDurationFrames": 1708,
+    "lastWordEndSeconds": 56.075,
+    "recommendedFrames": 1732,
+    "words": 120,
+    "wordsPerSecond": 2.11
+  }
+}

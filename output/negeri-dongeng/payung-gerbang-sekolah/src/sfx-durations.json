@@ -1,0 +1,22 @@
+{
+  "cloth": 11,
+  "clunk": 18,
+  "ding": 36,
+  "door-creak": 20,
+  "drizzle-morning-loop": 180,
+  "knock": 14,
+  "pop": 8,
+  "pulse": 21,
+  "rain-loop": 180,
+  "rain-roof-loop": 165,
+  "rain-shed-loop": 180,
+  "ring": 48,
+  "sparkle": 21,
+  "splash": 18,
+  "tap": 4,
+  "tick": 36,
+  "warm-swell": 54,
+  "water": 24,
+  "whoosh": 21,
+  "bed": 1800
+}
