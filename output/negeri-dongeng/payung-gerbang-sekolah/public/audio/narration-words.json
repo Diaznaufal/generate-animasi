@@ -1,0 +1,602 @@
+[
+  {
+    "text": "Tiap",
+    "start": 0.1,
+    "end": 0.35
+  },
+  {
+    "text": "hujan",
+    "start": 0.35,
+    "end": 0.6625
+  },
+  {
+    "text": "pulang",
+    "start": 0.6625,
+    "end": 0.8625
+  },
+  {
+    "text": "sekolah",
+    "start": 0.8625,
+    "end": 1.4625
+  },
+  {
+    "text": "semua",
+    "start": 1.6625,
+    "end": 2.0125
+  },
+  {
+    "text": "berteduh",
+    "start": 2.0125,
+    "end": 2.65
+  },
+  {
+    "text": "Pak",
+    "start": 3.4875,
+    "end": 3.7125
+  },
+  {
+    "text": "Yanto",
+    "start": 3.7125,
+    "end": 4.025
+  },
+  {
+    "text": "justru",
+    "start": 4.025,
+    "end": 4.3625
+  },
+  {
+    "text": "keluar",
+    "start": 4.3625,
+    "end": 4.6875
+  },
+  {
+    "text": "membawa",
+    "start": 4.6875,
+    "end": 5.0375
+  },
+  {
+    "text": "dua",
+    "start": 5.0375,
+    "end": 5.2
+  },
+  {
+    "text": "puluh",
+    "start": 5.2,
+    "end": 5.3875
+  },
+  {
+    "text": "payung",
+    "start": 5.3875,
+    "end": 5.7
+  },
+  {
+    "text": "tambalan",
+    "start": 5.7,
+    "end": 6.0625
+  },
+  {
+    "text": "lakban",
+    "start": 6.0625,
+    "end": 6.6375
+  },
+  {
+    "text": "Lima",
+    "start": 7.475,
+    "end": 7.7375
+  },
+  {
+    "text": "belas",
+    "start": 7.7375,
+    "end": 7.95
+  },
+  {
+    "text": "tahun",
+    "start": 7.95,
+    "end": 8.2
+  },
+  {
+    "text": "kemudian",
+    "start": 8.2,
+    "end": 8.825
+  },
+  {
+    "text": "deretan",
+    "start": 9.125,
+    "end": 9.55
+  },
+  {
+    "text": "payung",
+    "start": 9.55,
+    "end": 9.8375
+  },
+  {
+    "text": "memadati",
+    "start": 9.8375,
+    "end": 10.3375
+  },
+  {
+    "text": "gang",
+    "start": 10.3375,
+    "end": 10.5375
+  },
+  {
+    "text": "rumahnya",
+    "start": 10.5375,
+    "end": 11.1625
+  },
+  {
+    "text": "Di",
+    "start": 12.0,
+    "end": 12.1625
+  },
+  {
+    "text": "gudang",
+    "start": 12.1625,
+    "end": 12.4
+  },
+  {
+    "text": "sekolah",
+    "start": 12.4,
+    "end": 13.025
+  },
+  {
+    "text": "ia",
+    "start": 13.275,
+    "end": 13.45
+  },
+  {
+    "text": "melilit",
+    "start": 13.45,
+    "end": 13.7625
+  },
+  {
+    "text": "rangka",
+    "start": 13.7625,
+    "end": 14.0125
+  },
+  {
+    "text": "patah",
+    "start": 14.0125,
+    "end": 14.35
+  },
+  {
+    "text": "dengan",
+    "start": 14.35,
+    "end": 14.6
+  },
+  {
+    "text": "lakban",
+    "start": 14.6,
+    "end": 14.925
+  },
+  {
+    "text": "hitam",
+    "start": 14.925,
+    "end": 15.4625
+  },
+  {
+    "text": "Tiap",
+    "start": 16.3125,
+    "end": 16.525
+  },
+  {
+    "text": "hujan",
+    "start": 16.525,
+    "end": 16.85
+  },
+  {
+    "text": "jam",
+    "start": 16.85,
+    "end": 17.05
+  },
+  {
+    "text": "dua",
+    "start": 17.05,
+    "end": 17.5125
+  },
+  {
+    "text": "ia",
+    "start": 17.8,
+    "end": 17.975
+  },
+  {
+    "text": "membagikannya",
+    "start": 17.975,
+    "end": 18.5875
+  },
+  {
+    "text": "ke",
+    "start": 18.5875,
+    "end": 18.6875
+  },
+  {
+    "text": "murid",
+    "start": 18.6875,
+    "end": 18.9625
+  },
+  {
+    "text": "di",
+    "start": 18.9625,
+    "end": 19.075
+  },
+  {
+    "text": "gerbang",
+    "start": 19.075,
+    "end": 19.65
+  },
+  {
+    "text": "Pakai",
+    "start": 20.4875,
+    "end": 20.85
+  },
+  {
+    "text": "dulu",
+    "start": 20.85,
+    "end": 21.35
+  },
+  {
+    "text": "Nak",
+    "start": 21.6,
+    "end": 22.0125
+  },
+  {
+    "text": "Bajunya",
+    "start": 22.975,
+    "end": 23.4
+  },
+  {
+    "text": "basah",
+    "start": 23.4,
+    "end": 23.9875
+  },
+  {
+    "text": "sementara",
+    "start": 24.2375,
+    "end": 24.6625
+  },
+  {
+    "text": "orang",
+    "start": 24.6625,
+    "end": 24.9
+  },
+  {
+    "text": "mengira",
+    "start": 24.9,
+    "end": 25.1625
+  },
+  {
+    "text": "gudangnya",
+    "start": 25.1625,
+    "end": 25.625
+  },
+  {
+    "text": "penuh",
+    "start": 25.625,
+    "end": 25.85
+  },
+  {
+    "text": "rongsokan",
+    "start": 25.85,
+    "end": 26.575
+  },
+  {
+    "text": "Suatu",
+    "start": 27.4125,
+    "end": 27.7875
+  },
+  {
+    "text": "sore",
+    "start": 27.7875,
+    "end": 28.0875
+  },
+  {
+    "text": "gerbang",
+    "start": 28.0875,
+    "end": 28.4375
+  },
+  {
+    "text": "sepi",
+    "start": 28.4375,
+    "end": 28.9375
+  },
+  {
+    "text": "Ia",
+    "start": 29.7875,
+    "end": 29.95
+  },
+  {
+    "text": "memandangi",
+    "start": 29.95,
+    "end": 30.4125
+  },
+  {
+    "text": "payung",
+    "start": 30.4125,
+    "end": 30.6875
+  },
+  {
+    "text": "terakhir",
+    "start": 30.6875,
+    "end": 31.0
+  },
+  {
+    "text": "yang",
+    "start": 31.0,
+    "end": 31.1375
+  },
+  {
+    "text": "robek",
+    "start": 31.1375,
+    "end": 31.5875
+  },
+  {
+    "text": "meletakkan",
+    "start": 31.85,
+    "end": 32.2875
+  },
+  {
+    "text": "lakban",
+    "start": 32.2875,
+    "end": 32.8
+  },
+  {
+    "text": "dan",
+    "start": 33.0875,
+    "end": 33.3
+  },
+  {
+    "text": "ragu",
+    "start": 33.3,
+    "end": 33.575
+  },
+  {
+    "text": "apakah",
+    "start": 33.575,
+    "end": 33.8875
+  },
+  {
+    "text": "semua",
+    "start": 33.8875,
+    "end": 34.1375
+  },
+  {
+    "text": "itu",
+    "start": 34.1375,
+    "end": 34.35
+  },
+  {
+    "text": "pernah",
+    "start": 34.35,
+    "end": 34.6375
+  },
+  {
+    "text": "diingat",
+    "start": 34.6375,
+    "end": 35.1625
+  },
+  {
+    "text": "Lima",
+    "start": 36.0,
+    "end": 36.3
+  },
+  {
+    "text": "belas",
+    "start": 36.3,
+    "end": 36.55
+  },
+  {
+    "text": "tahun",
+    "start": 36.55,
+    "end": 36.85
+  },
+  {
+    "text": "berlalu",
+    "start": 36.85,
+    "end": 37.4875
+  },
+  {
+    "text": "Saat",
+    "start": 38.325,
+    "end": 38.6375
+  },
+  {
+    "text": "pensiun",
+    "start": 38.6375,
+    "end": 39.2375
+  },
+  {
+    "text": "hujan",
+    "start": 39.5125,
+    "end": 39.8375
+  },
+  {
+    "text": "deras",
+    "start": 39.8375,
+    "end": 40.0625
+  },
+  {
+    "text": "membocorkan",
+    "start": 40.0625,
+    "end": 40.5875
+  },
+  {
+    "text": "atap",
+    "start": 40.5875,
+    "end": 40.825
+  },
+  {
+    "text": "kontrakannya",
+    "start": 40.825,
+    "end": 41.425
+  },
+  {
+    "text": "hingga",
+    "start": 41.425,
+    "end": 41.7375
+  },
+  {
+    "text": "tiga",
+    "start": 41.7375,
+    "end": 41.9875
+  },
+  {
+    "text": "ember",
+    "start": 41.9875,
+    "end": 42.2875
+  },
+  {
+    "text": "di",
+    "start": 42.2875,
+    "end": 42.4125
+  },
+  {
+    "text": "lantai",
+    "start": 42.4125,
+    "end": 42.6875
+  },
+  {
+    "text": "penuh",
+    "start": 42.6875,
+    "end": 43.15
+  },
+  {
+    "text": "Pagi",
+    "start": 43.9875,
+    "end": 44.2625
+  },
+  {
+    "text": "harinya",
+    "start": 44.2625,
+    "end": 44.875
+  },
+  {
+    "text": "pintu",
+    "start": 45.1375,
+    "end": 45.45
+  },
+  {
+    "text": "diketuk",
+    "start": 45.45,
+    "end": 45.9625
+  },
+  {
+    "text": "Anak-anak",
+    "start": 46.8125,
+    "end": 47.2625
+  },
+  {
+    "text": "yang",
+    "start": 47.2625,
+    "end": 47.4
+  },
+  {
+    "text": "dulu",
+    "start": 47.4,
+    "end": 47.6375
+  },
+  {
+    "text": "ia",
+    "start": 47.6375,
+    "end": 47.7875
+  },
+  {
+    "text": "lindungi",
+    "start": 47.7875,
+    "end": 48.125
+  },
+  {
+    "text": "kini",
+    "start": 48.125,
+    "end": 48.3
+  },
+  {
+    "text": "dewasa",
+    "start": 48.3,
+    "end": 48.9625
+  },
+  {
+    "text": "datang",
+    "start": 49.25,
+    "end": 49.5875
+  },
+  {
+    "text": "membawa",
+    "start": 49.5875,
+    "end": 49.8875
+  },
+  {
+    "text": "tangga",
+    "start": 49.8875,
+    "end": 50.2625
+  },
+  {
+    "text": "dan",
+    "start": 50.2625,
+    "end": 50.475
+  },
+  {
+    "text": "genteng",
+    "start": 50.475,
+    "end": 50.8
+  },
+  {
+    "text": "baru",
+    "start": 50.8,
+    "end": 51.2375
+  },
+  {
+    "text": "Di",
+    "start": 52.075,
+    "end": 52.25
+  },
+  {
+    "text": "bawah",
+    "start": 52.25,
+    "end": 52.5125
+  },
+  {
+    "text": "gerimis",
+    "start": 52.5125,
+    "end": 52.825
+  },
+  {
+    "text": "pagi",
+    "start": 52.825,
+    "end": 53.35
+  },
+  {
+    "text": "deretan",
+    "start": 53.65,
+    "end": 54.05
+  },
+  {
+    "text": "payung",
+    "start": 54.05,
+    "end": 54.3375
+  },
+  {
+    "text": "memadati",
+    "start": 54.3375,
+    "end": 54.825
+  },
+  {
+    "text": "gang",
+    "start": 54.825,
+    "end": 55.0375
+  },
+  {
+    "text": "rumah",
+    "start": 55.0375,
+    "end": 55.3125
+  },
+  {
+    "text": "Pak",
+    "start": 55.3125,
+    "end": 55.4875
+  },
+  {
+    "text": "Yanto",
+    "start": 55.4875,
+    "end": 56.075
+  }
+]
