@@ -1,0 +1,20 @@
+{
+  "ballast-chime": 45,
+  "cavern-hum-loop": 165,
+  "clunk": 18,
+  "crack": 12,
+  "ding": 36,
+  "field-breeze-loop": 135,
+  "ping": 15,
+  "rain": 72,
+  "splash": 18,
+  "tap": 4,
+  "tick": 36,
+  "turbine-blast": 66,
+  "uplift-rumble": 54,
+  "warm-hall-loop": 180,
+  "warm-swell": 54,
+  "water": 24,
+  "whoosh": 21,
+  "bed": 1800
+}
