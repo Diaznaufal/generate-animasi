@@ -1,0 +1,50 @@
+{
+  "project": "fondasi-cakar-ayam",
+  "preset": "faceless-2d-cutout",
+  "staging": "pov-3d",
+  "tokensSource": ".motion/style-tokens.json",
+  "assets": [
+    {
+      "id": "building-shell-basic",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "Architectural shell primitives across S01, S03, S04, S05"
+    },
+    {
+      "id": "room-module-basic",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "Drafting room walls and window opening in S02a and S04c"
+    },
+    {
+      "id": "flow-arrow-connector",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "3D-projected vertical load, sinking arrows, passive earth pressure arrows, and slab load-spread vectors in S03-S04"
+    },
+    {
+      "id": "soetta-runway-and-cutaway-3d",
+      "source": "src/pov/CakarAyamWorlds.tsx",
+      "renderer": "svg",
+      "usage": "Soekarno-Hatta runway, widebody aircraft, 2m Cakar Ayam underground cutaway, and Tol Prof. Sedyatmo gantry in S01 and S05"
+    },
+    {
+      "id": "ancol-map-swamp-and-geotech-3d",
+      "source": "src/pov/CakarAyamWorlds.tsx",
+      "renderer": "svg",
+      "usage": "Drafting table map/geotech bench, Ancol 1961 swamp with 7 towers, sinking footing cutaway, coconut palm roots, and full pipe grid in S02-S04"
+    },
+    {
+      "id": "cakar-ayam-props-3d",
+      "source": "src/pov/CakarAyamProps.tsx",
+      "renderer": "svg",
+      "usage": "affineTo Jakarta-Ancol map, Sedyatmo name card, plaques, rulers (2m, 10-20cm, 1.2m), passive pressure tank model, toll sign, and citation card"
+    },
+    {
+      "id": "kit:Person",
+      "source": "src/art/Kit.tsx + src/pov/person.tsx",
+      "renderer": "svg",
+      "usage": "Modern faceless runway technician (hard hat and safety vest) in S01a and S05a"
+    }
+  ]
+}

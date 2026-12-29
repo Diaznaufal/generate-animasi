@@ -4,6 +4,7 @@ Centang platform setelah video diunggah. File MP4 hanya ada di komputer ini, tid
 
 | Video | MP4 | Teks unggah | IG | TikTok | YouTube |
 |---|---|---|---|---|---|
+| Fondasi Cakar Ayam Prof. Sedyatmo, Ancol & Cengkareng — Pipa Pendek 2 Meter Penopang Landasan Pesawat (`pov-3d`) | [MP4](fondasi-cakar-ayam/out/fondasi-cakar-ayam.mp4) | [UPLOAD.md](fondasi-cakar-ayam/UPLOAD.md) | [ ] | [ ] | [ ] |
 | Kuil Bawah Tanah Tokyo (G-Cans), Kasukabe — Aula 59 Pilar Penelan Banjir di Bawah Lapangan Bola (`pov-3d`) | [MP4](kuil-bawah-tanah-tokyo/out/kuil-bawah-tanah-tokyo.mp4) | [UPLOAD.md](kuil-bawah-tanah-tokyo/UPLOAD.md) | [ ] | [ ] | [ ] |
 | Jembatan Cirahong, Tasikmalaya–Ciamis — Rel Kereta di Atas, Jalan Warga di Kolongnya (`pov-3d`) | [MP4](jembatan-cirahong/out/jembatan-cirahong.mp4) | [UPLOAD.md](jembatan-cirahong/UPLOAD.md) | [ ] | [ ] | [ ] |
 | Kubah Pantheon Roma — Kubah Beton Tanpa Besi Berlubang di Puncak (`pov-3d`) | [MP4](kubah-pantheon-roma/out/kubah-pantheon-roma.mp4) | [UPLOAD.md](kubah-pantheon-roma/UPLOAD.md) | [ ] | [ ] | [ ] |
