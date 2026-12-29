@@ -1,0 +1,1169 @@
+{
+  "project": "Jembatan Cirahong — Rel Kereta di Atas, Jalan Warga Tepat di Kolongnya",
+  "version": "1.0.0",
+  "channel": "the-architales",
+  "format": "kisah-sejarah",
+  "staging": "pov-3d",
+  "fps": 30,
+  "composition": {
+    "id": "JembatanCirahong",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "totalDurationFrames": 1588
+  },
+  "cover": {
+    "badge": "THE ARCHITALES",
+    "title": "Jembatan Dua Tingkat Cirahong"
+  },
+  "style": {
+    "selectionPath": ".motion/style-selection.yaml",
+    "directionPath": ".motion/style-direction.md",
+    "tokensPath": ".motion/style-tokens.json",
+    "motionPackage": "explorer-2-5d"
+  },
+  "requiredRemotionSkills": [
+    "remotion-best-practices",
+    "remotion-markup",
+    "remotion-captions",
+    "remotion-render"
+  ],
+  "audio": {
+    "narration": {
+      "file": "public/audio/narration.mp3",
+      "wordTimings": "public/audio/narration-words.json",
+      "manifest": ".motion/audio-manifest.json",
+      "durationSeconds": 52.104,
+      "durationFrames": 1564,
+      "startFrame": 0,
+      "volume": 1,
+      "engine": "edge-tts id-ID-ArdiNeural (rate +0%)",
+      "wordTimingMethod": "edge-tts-word-boundary"
+    },
+    "music": {
+      "file": "public/sfx/bed.mp3",
+      "volume": 0.2
+    },
+    "sfxDir": "public/sfx",
+    "sfxGenerator": "scripts/make-bed.py"
+  },
+  "captions": {
+    "maxWordsPerGroup": 2,
+    "mergeWordsUpToChars": 3,
+    "centerY": 1344,
+    "switchOn": "spoken word start",
+    "stripPunctuation": true,
+    "replacements": [
+      {
+        "words": [
+          "enam",
+          "puluh",
+          "enam",
+          "meter"
+        ],
+        "text": "66 meter"
+      },
+      {
+        "words": [
+          "delapan",
+          "belas",
+          "sembilan",
+          "puluh",
+          "tiga"
+        ],
+        "text": "1893"
+      },
+      {
+        "words": [
+          "dua",
+          "ratus",
+          "dua",
+          "meter"
+        ],
+        "text": "202 meter"
+      },
+      {
+        "words": [
+          "empat",
+          "pilar"
+        ],
+        "text": "4 pilar"
+      },
+      {
+        "words": [
+          "sembilan",
+          "belas",
+          "lima",
+          "puluh",
+          "empat"
+        ],
+        "text": "1954"
+      },
+      {
+        "words": [
+          "seratus",
+          "tiga",
+          "puluh",
+          "tahun"
+        ],
+        "text": "130 tahun"
+      },
+      {
+        "words": [
+          "dua",
+          "ribu",
+          "dua",
+          "puluh",
+          "satu"
+        ],
+        "text": "2021"
+      }
+    ]
+  },
+  "jokeBeats": [],
+  "texture": {
+    "kit": "motion-kit/cinema/Texture.tsx",
+    "paper": 0.4,
+    "line": 0.32,
+    "rough": false,
+    "surfaces": [
+      {
+        "target": "stone-piers-and-guardpost-walls",
+        "layers": [
+          "stone",
+          "plaster"
+        ]
+      },
+      {
+        "target": "approach-road-and-valley-bed",
+        "layers": [
+          "patches",
+          "sand",
+          "stone"
+        ]
+      },
+      {
+        "target": "lower-wood-deck-and-tables",
+        "layers": [
+          "wood",
+          "woodV"
+        ]
+      },
+      {
+        "target": "guardpost-canopy-and-table-cloth",
+        "layers": [
+          "fabric"
+        ]
+      },
+      {
+        "target": "priangan-valley-foliage",
+        "layers": [
+          "leaf",
+          "grass"
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S01_Hook_KolongRel",
+      "startFrame": 0,
+      "durationInFrames": 166,
+      "wordsFrom": 3,
+      "componentPath": "src/scenes/S01HookKolongRel.tsx",
+      "beat": "Beat 1 — Inversion Hook",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:cirahong-bridge-valley-3d",
+        "new:cirahong-props-3d",
+        "kit:Person(modern-rider-pedestrian)"
+      ],
+      "light": "warm",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "puppet-sway",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S01a",
+          "start": 0,
+          "end": 2.8,
+          "drift": 2.5,
+          "focus": 16,
+          "dof": 0.2,
+          "keys": [
+            {
+              "at": 0,
+              "pos": [
+                -0.85,
+                1.35,
+                -39.5
+              ],
+              "target": [
+                0.35,
+                5.8,
+                -24
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 84,
+              "pos": [
+                -0.55,
+                1.55,
+                -35
+              ],
+              "target": [
+                0.2,
+                6.6,
+                -18
+              ],
+              "ease": "glide"
+            }
+          ]
+        },
+        {
+          "id": "S01b",
+          "start": 2.8,
+          "end": 5.53,
+          "drift": 2,
+          "focus": 36,
+          "dof": 0.14,
+          "keys": [
+            {
+              "at": 84,
+              "pos": [
+                -24,
+                8.5,
+                -46
+              ],
+              "target": [
+                0,
+                -4.5,
+                -18
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 166,
+              "pos": [
+                -20.5,
+                9.2,
+                -40
+              ],
+              "target": [
+                0,
+                -2.5,
+                -14
+              ],
+              "ease": "settle"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "cut",
+        "reason": "Potong langsung pada ketukan dari bentang jembatan ke meja peta gardu ujung selatan."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 260,
+            "radius": 340,
+            "color": "#FFE2A8",
+            "kind": "glow",
+            "source": "sun through truss bays"
+          }
+        ],
+        "rays": [
+          {
+            "x": 520,
+            "y": 220,
+            "angle": 106,
+            "length": 1360,
+            "spread": 26,
+            "count": 5,
+            "color": "#FFE2A8",
+            "intensity": 0.36,
+            "source": "truss deck sunbeams"
+          }
+        ],
+        "beats": [
+          {
+            "at": 39,
+            "kind": "sweep",
+            "color": "#FFE2A8",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 2.5,
+      "impacts": [],
+      "ambient": [
+        "clouds drift over Priangan valley",
+        "sunbeam dust inside truss corridor",
+        "Citanduy river shimmer"
+      ]
+    },
+    {
+      "id": "S02_Lokasi_Skala202m",
+      "startFrame": 166,
+      "durationInFrames": 367,
+      "wordsFrom": 173,
+      "componentPath": "src/scenes/S02LokasiSkala202m.tsx",
+      "beat": "Beat 2 — Peta Tasikmalaya-Ciamis, 1893 & Bentang 202 m",
+      "archetypeId": "close-up-detail",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:cirahong-bridge-valley-3d",
+        "new:cirahong-props-3d"
+      ],
+      "light": "warm",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "puppet-sway"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S02a",
+          "start": 5.53,
+          "end": 13.8,
+          "drift": 1.5,
+          "focus": 3.1,
+          "dof": 0.32,
+          "keys": [
+            {
+              "at": 166,
+              "pos": [
+                1.3,
+                2.05,
+                -105.8
+              ],
+              "target": [
+                3.2,
+                0.78,
+                -103.5
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 414,
+              "pos": [
+                1.9,
+                1.8,
+                -105
+              ],
+              "target": [
+                3.2,
+                0.78,
+                -103.5
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S02b",
+          "start": 13.8,
+          "end": 17.77,
+          "drift": 2,
+          "focus": 78,
+          "dof": 0.12,
+          "keys": [
+            {
+              "at": 414,
+              "pos": [
+                -42,
+                14,
+                -82
+              ],
+              "target": [
+                0,
+                -4,
+                8
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 533,
+              "pos": [
+                -34,
+                16.5,
+                -62
+              ],
+              "target": [
+                0,
+                -2,
+                14
+              ],
+              "ease": "glide"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 12,
+        "reason": "Peralihan suasana dari perkenalan siang hangat ke uji ancaman jurang curam dan getaran di Beat 3."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          }
+        ],
+        "lights": [
+          {
+            "x": 480,
+            "y": 320,
+            "radius": 300,
+            "color": "#FFF3C8",
+            "kind": "glow",
+            "source": "guardpost canopy daylight"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 74,
+            "kind": "pulse",
+            "color": "#F4B62F",
+            "length": 18
+          }
+        ]
+      },
+      "drift": 2,
+      "impacts": [],
+      "ambient": [
+        "map pin pulse",
+        "guardpost canopy fabric sway",
+        "Citanduy river current"
+      ]
+    },
+    {
+      "id": "S03_Ancaman_JurangGetaran",
+      "startFrame": 521,
+      "durationInFrames": 246,
+      "wordsFrom": 527,
+      "componentPath": "src/scenes/S03AncamanJurangGetaran.tsx",
+      "beat": "Beat 3 — Ancaman Lembah Curam & Beban Getaran Kereta",
+      "archetypeId": "comparison",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "flow-arrow-connector",
+        "new:cirahong-structure-cutaway-3d"
+      ],
+      "light": "night",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "pulse-ripple",
+        "kinetic-whip",
+        "spring-pop"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S03a",
+          "start": 17.37,
+          "end": 21,
+          "drift": 4,
+          "focus": 65,
+          "dof": 0.15,
+          "keys": [
+            {
+              "at": 521,
+              "pos": [
+                22,
+                22,
+                -64
+              ],
+              "target": [
+                -2,
+                -24,
+                -12
+              ],
+              "roll": -3,
+              "ease": "glide"
+            },
+            {
+              "at": 630,
+              "pos": [
+                18.5,
+                19.5,
+                -54
+              ],
+              "target": [
+                -1,
+                -18,
+                -8
+              ],
+              "roll": 2,
+              "ease": "snap"
+            }
+          ]
+        },
+        {
+          "id": "S03b",
+          "start": 21,
+          "end": 25.57,
+          "drift": 5.5,
+          "focus": 20,
+          "dof": 0.22,
+          "keys": [
+            {
+              "at": 630,
+              "pos": [
+                -11.5,
+                5.8,
+                -14
+              ],
+              "target": [
+                0,
+                4.2,
+                4
+              ],
+              "roll": -4,
+              "ease": "glide"
+            },
+            {
+              "at": 767,
+              "pos": [
+                -9.2,
+                6.4,
+                -8.5
+              ],
+              "target": [
+                0,
+                3.8,
+                7
+              ],
+              "roll": 4,
+              "ease": "snap"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "iris",
+        "origin": [
+          0.5,
+          0.46
+        ],
+        "durationInFrames": 18,
+        "reason": "Bukaan iris dari pusat rangka baja untuk menyingkap mekanisme rangka segitiga di S04."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "tension"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 260,
+            "radius": 320,
+            "color": "#93C5FD",
+            "kind": "glow",
+            "source": "overcast valley storm sky"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 172,
+            "kind": "flash",
+            "color": "#EF4444",
+            "length": 14
+          }
+        ]
+      },
+      "drift": 5.5,
+      "impacts": [
+        172
+      ],
+      "ambient": [
+        "valley mist drift",
+        "steel truss vibration tremor",
+        "locomotive headlamp haze"
+      ]
+    },
+    {
+      "id": "S04_Rahasia_RangkaBusur",
+      "startFrame": 749,
+      "durationInFrames": 499,
+      "wordsFrom": 756,
+      "componentPath": "src/scenes/S04RahasiaRangkaBusur.tsx",
+      "beat": "Beat 4 — Rangka Segitiga, 4 Pilar, Rak Bersilang, Dek Kayu & Busur 1954",
+      "archetypeId": "cutaway",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "flow-arrow-connector",
+        "new:cirahong-structure-cutaway-3d"
+      ],
+      "light": "night",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S04a",
+          "start": 24.97,
+          "end": 28.27,
+          "drift": 1.5,
+          "focus": 34,
+          "dof": 0.16,
+          "keys": [
+            {
+              "at": 749,
+              "pos": [
+                -18.5,
+                2.5,
+                -36
+              ],
+              "target": [
+                0,
+                2,
+                -8
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 848,
+              "pos": [
+                -22,
+                -8.5,
+                -18
+              ],
+              "target": [
+                0,
+                -16,
+                12
+              ],
+              "ease": "glide"
+            }
+          ]
+        },
+        {
+          "id": "S04b",
+          "start": 28.27,
+          "end": 33.23,
+          "drift": 1.5,
+          "focus": 3.4,
+          "dof": 0.3,
+          "keys": [
+            {
+              "at": 848,
+              "pos": [
+                -14.2,
+                1.95,
+                -20.6
+              ],
+              "target": [
+                -12,
+                0.95,
+                -18
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 997,
+              "pos": [
+                -13.4,
+                1.8,
+                -19.8
+              ],
+              "target": [
+                -12,
+                1.05,
+                -18
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S04c",
+          "start": 33.23,
+          "end": 36.27,
+          "drift": 1.5,
+          "focus": 18,
+          "dof": 0.22,
+          "keys": [
+            {
+              "at": 997,
+              "pos": [
+                0.95,
+                1.15,
+                -16
+              ],
+              "target": [
+                -0.2,
+                2.2,
+                4
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1088,
+              "pos": [
+                0.65,
+                1.45,
+                -10.5
+              ],
+              "target": [
+                0,
+                2.6,
+                8
+              ],
+              "ease": "glide"
+            }
+          ]
+        },
+        {
+          "id": "S04d",
+          "start": 36.27,
+          "end": 41.6,
+          "drift": 1.5,
+          "focus": 38,
+          "dof": 0.14,
+          "keys": [
+            {
+              "at": 1088,
+              "pos": [
+                -24,
+                -12.5,
+                -24
+              ],
+              "target": [
+                0,
+                1.5,
+                4
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1248,
+              "pos": [
+                -28,
+                -9.5,
+                -14
+              ],
+              "target": [
+                0,
+                3,
+                10
+              ],
+              "ease": "snap"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "light-leak",
+        "reason": "Sapuan cahaya senja emas membawa penonton kembali ke Jembatan Cirahong masa kini di S05."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "aha"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 240,
+            "radius": 340,
+            "color": "#38BDF8",
+            "kind": "glow",
+            "source": "analytical truss load glow"
+          }
+        ],
+        "rays": [
+          {
+            "x": 540,
+            "y": 220,
+            "angle": 96,
+            "length": 1320,
+            "spread": 26,
+            "count": 4,
+            "color": "#BAE6FD",
+            "intensity": 0.3,
+            "source": "analytical engineering key"
+          }
+        ],
+        "beats": [
+          {
+            "at": 184,
+            "kind": "pulse",
+            "color": "#38BDF8",
+            "length": 18
+          },
+          {
+            "at": 399,
+            "kind": "sweep",
+            "color": "#FFD76A",
+            "length": 18
+          }
+        ]
+      },
+      "drift": 1.5,
+      "impacts": [],
+      "ambient": [
+        "truss force pulse flow",
+        "analytical dust motes",
+        "Citanduy river current below"
+      ]
+    },
+    {
+      "id": "S05_Warisan_Aktif2021",
+      "startFrame": 1248,
+      "durationInFrames": 340,
+      "wordsFrom": 1255,
+      "componentPath": "src/scenes/S05WarisanAktif2021.tsx",
+      "beat": "Beat 5 — Warisan >130 Tahun, Aturan 2021 & Payoff Senja",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:cirahong-bridge-valley-3d",
+        "new:cirahong-props-3d",
+        "kit:Person(modern-rider-pedestrian)"
+      ],
+      "light": "gold",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "staggered-cascade",
+        "spring-pop",
+        "puppet-sway"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S05a",
+          "start": 41.6,
+          "end": 47.27,
+          "drift": 1.5,
+          "focus": 11,
+          "dof": 0.22,
+          "keys": [
+            {
+              "at": 1248,
+              "pos": [
+                -2.4,
+                2.1,
+                -106.5
+              ],
+              "target": [
+                0.6,
+                2,
+                -96
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1418,
+              "pos": [
+                -1.8,
+                2.25,
+                -104
+              ],
+              "target": [
+                0.4,
+                2.4,
+                -93
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S05b",
+          "start": 47.27,
+          "end": 52.93,
+          "drift": 1.5,
+          "focus": 68,
+          "dof": 0.12,
+          "keys": [
+            {
+              "at": 1418,
+              "pos": [
+                24,
+                9.5,
+                -72
+              ],
+              "target": [
+                0,
+                -1.5,
+                -10
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1564,
+              "pos": [
+                32,
+                13.5,
+                -84
+              ],
+              "target": [
+                0,
+                -0.5,
+                -6
+              ],
+              "ease": "settle"
+            },
+            {
+              "at": 1588,
+              "pos": [
+                32.5,
+                13.7,
+                -84.6
+              ],
+              "target": [
+                0,
+                -0.4,
+                -5.8
+              ],
+              "ease": "glide"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": null,
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "gold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 240,
+            "radius": 360,
+            "color": "#FFDD8A",
+            "kind": "glow",
+            "source": "golden sunset over Priangan valley"
+          }
+        ],
+        "rays": [
+          {
+            "x": 520,
+            "y": 210,
+            "angle": 112,
+            "length": 1420,
+            "spread": 32,
+            "count": 5,
+            "color": "#FFDD8A",
+            "intensity": 0.42,
+            "source": "golden truss dusk rays"
+          }
+        ],
+        "beats": [
+          {
+            "at": 244,
+            "kind": "pulse",
+            "color": "#FFDD8A",
+            "length": 24
+          }
+        ]
+      },
+      "drift": 1.5,
+      "impacts": [],
+      "ambient": [
+        "golden dust motes at bridge mouth",
+        "sunset clouds over valley",
+        "distant birds over Citanduy"
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "name": "valley-wind-loop",
+      "atFrame": 0,
+      "volume": 0.05
+    },
+    {
+      "name": "train-rumble",
+      "atFrame": 18,
+      "volume": 0.17
+    },
+    {
+      "name": "clunk",
+      "atFrame": 39,
+      "volume": 0.28
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 84,
+      "volume": 0.16
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 168,
+      "volume": 0.16
+    },
+    {
+      "name": "ping",
+      "atFrame": 240,
+      "volume": 0.3
+    },
+    {
+      "name": "tap",
+      "atFrame": 365,
+      "volume": 0.26
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 414,
+      "volume": 0.17
+    },
+    {
+      "name": "tick",
+      "atFrame": 437,
+      "volume": 0.28
+    },
+    {
+      "name": "water",
+      "atFrame": 472,
+      "volume": 0.15
+    },
+    {
+      "name": "storm-valley-loop",
+      "atFrame": 523,
+      "volume": 0.08
+    },
+    {
+      "name": "wind-gust",
+      "atFrame": 553,
+      "volume": 0.18
+    },
+    {
+      "name": "clunk",
+      "atFrame": 587,
+      "volume": 0.31
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 630,
+      "volume": 0.16
+    },
+    {
+      "name": "pulse",
+      "atFrame": 650,
+      "volume": 0.3
+    },
+    {
+      "name": "crack",
+      "atFrame": 691,
+      "volume": 0.33
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 753,
+      "volume": 0.16
+    },
+    {
+      "name": "sparkle",
+      "atFrame": 792,
+      "volume": 0.28
+    },
+    {
+      "name": "tap",
+      "atFrame": 864,
+      "volume": 0.27
+    },
+    {
+      "name": "ping",
+      "atFrame": 933,
+      "volume": 0.3
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 997,
+      "volume": 0.15
+    },
+    {
+      "name": "arch-chime",
+      "atFrame": 1148,
+      "volume": 0.34
+    },
+    {
+      "name": "train-rumble",
+      "atFrame": 1193,
+      "volume": 0.16
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1251,
+      "volume": 0.17
+    },
+    {
+      "name": "priangan-dusk-loop",
+      "atFrame": 1282,
+      "volume": 0.04
+    },
+    {
+      "name": "ding",
+      "atFrame": 1335,
+      "volume": 0.3
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 1418,
+      "volume": 0.15
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1492,
+      "volume": 0.17
+    }
+  ]
+}
