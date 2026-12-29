@@ -1,0 +1,119 @@
+{
+  "project": "rak-buku-tukang-loak",
+  "preset": "faceless-2d-cutout",
+  "tokensPath": ".motion/style-tokens.json",
+  "assets": [
+    {
+      "id": "kit:Figure",
+      "source": "src/art/Kit.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.character.outline",
+        "color.character.skin",
+        "stroke.width.character",
+        "color.prop.darmanShirt",
+        "color.prop.darmanTrousers",
+        "color.prop.darmanHairGray",
+        "color.prop.neighborCollectorShirt",
+        "color.prop.kidShirtA",
+        "color.prop.kidShirtB",
+        "color.prop.visitorShirtA",
+        "color.prop.visitorShirtB"
+      ]
+    },
+    {
+      "id": "new:alley-two-scrap-stalls",
+      "source": "src/scenes/S01HookDuaLapak.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.zincRoof",
+        "color.prop.woodWarm",
+        "color.prop.alleyWall",
+        "color.prop.alleyPaving",
+        "color.prop.foliageGreen"
+      ]
+    },
+    {
+      "id": "new:hanging-scale-sack",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.metalSteel",
+        "color.prop.sackCloth",
+        "color.prop.cardboard",
+        "color.character.outline"
+      ]
+    },
+    {
+      "id": "new:porch-book-shelf",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.woodWarm",
+        "color.prop.woodDark",
+        "color.prop.bookRed",
+        "color.prop.bookTeal",
+        "color.prop.bookYellow",
+        "color.prop.bookBlue"
+      ]
+    },
+    {
+      "id": "new:wooden-handcart-cardboard",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.woodWarm",
+        "color.prop.woodDark",
+        "color.prop.cardboard",
+        "color.prop.cardboardDark",
+        "color.prop.clothRag"
+      ]
+    },
+    {
+      "id": "new:wall-clock-1700",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.text.primary",
+        "color.surface.panel",
+        "color.accent.primary",
+        "color.prop.bookRed"
+      ]
+    },
+    {
+      "id": "new:torn-books-money-bench",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.moneyNote",
+        "color.prop.bookPaper",
+        "color.prop.bookRed",
+        "color.prop.bookBlue",
+        "color.prop.woodDark"
+      ]
+    },
+    {
+      "id": "new:time-leap-card-18y",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.surface.panel",
+        "color.accent.primary",
+        "color.text.primary",
+        "type.family.display"
+      ]
+    },
+    {
+      "id": "new:taman-baca-signboard",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.signBoard",
+        "color.prop.woodNew",
+        "color.prop.woodDark",
+        "color.character.outline",
+        "type.family.display"
+      ]
+    }
+  ]
+}
