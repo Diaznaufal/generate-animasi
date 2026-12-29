@@ -1,0 +1,143 @@
+{
+  "project": "Jembatan Cirahong — Rel Kereta di Atas, Jalan Warga Tepat di Kolongnya",
+  "version": "1.0.0",
+  "styleTokensPath": ".motion/style-tokens.json",
+  "assets": [
+    {
+      "id": "building-shell-basic",
+      "source": "catalog",
+      "category": "environment",
+      "sourceFormat": "svg",
+      "supportedRenderers": ["svg"],
+      "tokenDependencies": [
+        "color.architecture.wall",
+        "color.architecture.roof",
+        "color.environment.structure",
+        "stroke.width.environment"
+      ],
+      "purpose": "Kontrak struktur rangka bangunan dasar untuk bentang Jembatan Cirahong dan gardu jaga (S01, S03, S04, S05)."
+    },
+    {
+      "id": "room-module-basic",
+      "source": "catalog",
+      "category": "environment",
+      "sourceFormat": "svg",
+      "supportedRenderers": ["svg"],
+      "tokenDependencies": [
+        "color.architecture.floor",
+        "color.architecture.wall",
+        "color.surface.panel"
+      ],
+      "purpose": "Kontrak ruang gardu dan anjungan tepi untuk meja peta Jawa Barat dan skala bentang 202 m (S02)."
+    },
+    {
+      "id": "flow-arrow-connector",
+      "source": "catalog",
+      "category": "technical",
+      "sourceFormat": "svg",
+      "supportedRenderers": ["svg", "html-css"],
+      "tokenDependencies": [
+        "color.accent.primary",
+        "color.text.secondary",
+        "stroke.width.panel"
+      ],
+      "purpose": "Panah gaya beban dan getaran kereta pada gelagar (S03) serta panah aliran gaya rangka segitiga ke empat pilar dan busur 1954 (S04)."
+    },
+    {
+      "id": "new:cirahong-bridge-valley-3d",
+      "source": "project-component",
+      "path": "src/pov/CirahongValley.tsx",
+      "category": "environment",
+      "sourceFormat": "svg",
+      "supportedRenderers": ["svg"],
+      "tokenDependencies": [
+        "color.prop.trussSteel",
+        "color.prop.trussSteelLight",
+        "color.prop.trussArch",
+        "color.prop.stonePier",
+        "color.prop.stonePierDark",
+        "color.prop.woodDeck",
+        "color.prop.woodDark",
+        "color.prop.railSteel",
+        "color.prop.trainBody",
+        "color.prop.trainCream",
+        "color.prop.motoBody",
+        "color.prop.valleyGrass",
+        "color.prop.valleyDark",
+        "color.prop.riverWater",
+        "color.prop.riverFoam",
+        "color.prop.cliffEarth",
+        "color.prop.skyTop",
+        "color.prop.skyDeep",
+        "color.prop.skyLow",
+        "color.prop.sunLight",
+        "color.prop.clothAccent",
+        "color.character.outline",
+        "stroke.width.environment"
+      ],
+      "purpose": "Set dunia 3D Set A (cirahong-bridge-valley): bentang rangka segitiga baja 202 m, 4 pilar batu-besi, lengkung 1954, rel kereta dan dek kayu kolong, gardu bertenda kain, lembah hijau Priangan, aliran Sungai Citanduy 66 m di bawah, dan langit daySky (S01, S02, S05)."
+    },
+    {
+      "id": "new:cirahong-props-3d",
+      "source": "project-component",
+      "path": "src/pov/CirahongProps.tsx",
+      "category": "technical",
+      "sourceFormat": "svg",
+      "supportedRenderers": ["svg", "html-css"],
+      "tokenDependencies": [
+        "color.surface.panel",
+        "color.accent.primary",
+        "color.text.primary",
+        "color.background.primary",
+        "color.prop.woodDeck",
+        "color.prop.woodDark",
+        "color.prop.clothAccent",
+        "stroke.width.panel"
+      ],
+      "purpose": "Meja peta kayu Jawa Barat dengan pin Tasikmalaya-Ciamis, papan 1893 dan pelat BH 1290 (affineTo), mistar 66 m dan 202 m, serta rambu Khusus Motor & Pejalan Kaki 2021 dan plakat >130 Tahun Aktif (S01, S02, S05)."
+    },
+    {
+      "id": "new:cirahong-structure-cutaway-3d",
+      "source": "project-component",
+      "path": "src/pov/CirahongCutaway.tsx",
+      "category": "environment",
+      "sourceFormat": "svg",
+      "supportedRenderers": ["svg"],
+      "tokenDependencies": [
+        "color.prop.trussSteel",
+        "color.prop.trussSteelLight",
+        "color.prop.trussArch",
+        "color.prop.stonePier",
+        "color.prop.woodDeck",
+        "color.prop.woodDark",
+        "color.prop.trainBody",
+        "color.prop.trainCream",
+        "color.prop.valleyDark",
+        "color.prop.riverWater",
+        "color.prop.forceStress",
+        "color.prop.forceFlow",
+        "color.prop.clothAccent",
+        "color.accent.primary",
+        "color.surface.panel",
+        "color.text.primary",
+        "color.character.outline",
+        "stroke.width.environment"
+      ],
+      "purpose": "Set dunia 3D Set B (cirahong-structure-cutaway): siluet 2 jembatan terpisah dicoret dan uji getaran-lendutan rangka baja (S03), aliran gaya segitiga ke 4 pilar, meja peraga kayu beralas kain dengan model 3D Rak Besi Bersilang dan kartu sumber kecil, lorong dek kayu tergantung, serta penguncian busur baja setengah lingkaran 1954 untuk lokomotif diesel (S04)."
+    },
+    {
+      "id": "kit:Person(modern-rider-pedestrian)",
+      "source": "motion-kit",
+      "path": "src/pov/person.tsx",
+      "category": "character",
+      "sourceFormat": "svg",
+      "supportedRenderers": ["svg"],
+      "tokenDependencies": [
+        "color.character.outline",
+        "color.character.skin",
+        "stroke.width.character"
+      ],
+      "purpose": "Figur pengendara motor dan pejalan kaki modern tanpa nama di dek kayu kolong jembatan (tampak depan, samping, dan belakang lewat actor(), sitFor(), dan faceTurn) sebagai pembanding skala lorong dan ketinggian 66 m (S01, S05)."
+    }
+  ]
+}
