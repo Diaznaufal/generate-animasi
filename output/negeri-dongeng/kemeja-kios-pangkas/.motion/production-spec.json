@@ -1,0 +1,1222 @@
+{
+  "project": "Kemeja Kios Pangkas — Tiga Kemeja Putih di Balik Tirai Pak Karno",
+  "version": "1.0.0",
+  "channel": "negeri-dongeng",
+  "format": "kisah-hidup",
+  "staging": "stage-2d",
+  "composition": {
+    "id": "KemejaKiosPangkas",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "totalDurationFrames": 1742
+  },
+  "cover": {
+    "badge": "NEGERI DONGENG",
+    "title": "3 Kemeja di Kios Pangkas"
+  },
+  "style": {
+    "selectionPath": ".motion/style-selection.yaml",
+    "directionPath": ".motion/style-direction.md",
+    "tokensPath": ".motion/style-tokens.json",
+    "motionPackage": "explorer-2-5d"
+  },
+  "requiredRemotionSkills": [
+    "remotion-best-practices",
+    "remotion-markup",
+    "remotion-captions",
+    "remotion-render"
+  ],
+  "audio": {
+    "narration": {
+      "file": "public/audio/narration.mp3",
+      "wordTimings": "public/audio/narration-words.json",
+      "manifest": ".motion/audio-manifest.json",
+      "durationSeconds": 57.236,
+      "durationFrames": 1718,
+      "startFrame": 0,
+      "volume": 1,
+      "engine": "edge-tts id-ID-ArdiNeural (rate +0%)",
+      "wordTimingMethod": "edge-tts-word-boundary"
+    },
+    "music": {
+      "file": "public/sfx/bed.mp3",
+      "volume": 0.2
+    },
+    "sfxDir": "public/sfx",
+    "sfxGenerator": "scripts/make-bed.py"
+  },
+  "captions": {
+    "maxWordsPerGroup": 2,
+    "mergeWordsUpToChars": 3,
+    "centerY": 1344,
+    "switchOn": "spoken word start",
+    "stripPunctuation": true,
+    "replacements": [
+      {
+        "words": [
+          "tiga",
+          "kemeja"
+        ],
+        "text": "3 kemeja"
+      },
+      {
+        "words": [
+          "tiga",
+          "gantungan"
+        ],
+        "text": "3 gantungan"
+      },
+      {
+        "words": [
+          "sepuluh",
+          "tahun"
+        ],
+        "text": "10 tahun"
+      },
+      {
+        "words": [
+          "jam",
+          "enam"
+        ],
+        "text": "06.00"
+      },
+      {
+        "words": [
+          "dua",
+          "kali",
+          "lipat"
+        ],
+        "text": "2x lipat"
+      }
+    ]
+  },
+  "jokeBeats": [],
+  "texture": {
+    "kit": "motion-kit/cinema/Texture.tsx",
+    "paper": 0.4,
+    "line": 0.32,
+    "rough": false,
+    "surfaces": [
+      {
+        "target": "alley-and-kiosk-walls",
+        "layers": [
+          "plaster",
+          "stucco"
+        ]
+      },
+      {
+        "target": "alley-and-kiosk-floor",
+        "layers": [
+          "stone",
+          "patches",
+          "sand"
+        ]
+      },
+      {
+        "target": "kiosk-wood-furniture-door",
+        "layers": [
+          "wood",
+          "woodV"
+        ]
+      },
+      {
+        "target": "curtain-apron-ironing-cloth",
+        "layers": [
+          "fabric"
+        ]
+      },
+      {
+        "target": "alley-pots-and-grass",
+        "layers": [
+          "leaf",
+          "grass",
+          "grass2"
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S01_Hook_DuaKios",
+      "startFrame": 0,
+      "durationInFrames": 373,
+      "wordsFrom": 3,
+      "componentPath": "src/scenes/S01HookDuaKios.tsx",
+      "beat": "Babak 1 — Kontras Dua Kios & Lompatan Waktu",
+      "archetypeId": "comparison",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:alley-two-barbershops",
+        "new:curtain-three-shirts",
+        "kit:Figure(pak-karno)"
+      ],
+      "light": "warm",
+      "anchor": {
+        "x": 540,
+        "y": 850
+      },
+      "cameraPreset": "parallax-2-5d",
+      "objectMotionPresets": [
+        "puppet-sway",
+        "spring-pop",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 365,
+          "cy": 860,
+          "zoom": 1.2,
+          "ease": "glide"
+        },
+        {
+          "at": 72,
+          "cx": 405,
+          "cy": 845,
+          "zoom": 1.38,
+          "ease": "settle"
+        },
+        {
+          "at": 156,
+          "cx": 690,
+          "cy": 835,
+          "zoom": 1.32,
+          "ease": "settle"
+        },
+        {
+          "at": 195,
+          "cx": 650,
+          "cy": 810,
+          "zoom": 1.48,
+          "ease": "snap"
+        },
+        {
+          "at": 252,
+          "cx": 605,
+          "cy": 835,
+          "zoom": 1.36,
+          "ease": "glide"
+        },
+        {
+          "at": 318,
+          "cx": 540,
+          "cy": 855,
+          "zoom": 1,
+          "ease": "settle"
+        },
+        {
+          "at": 373,
+          "cx": 540,
+          "cy": 850,
+          "zoom": 1.02,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 14,
+        "reason": "Masuk dari gang dua tempat pangkas ke meja setrika pagi jam 06.00 di dalam kios Pak Karno."
+      },
+      "lighting": {
+        "mood": "day",
+        "lights": [
+          {
+            "x": 750,
+            "y": 540,
+            "radius": 260,
+            "color": "#FFD98A",
+            "kind": "glow",
+            "source": "warm yellow bulb inside wooden barbershop"
+          },
+          {
+            "x": 320,
+            "y": 580,
+            "radius": 240,
+            "color": "#BEE6F0",
+            "kind": "glow",
+            "source": "bright storefront glass of modern barbershop"
+          }
+        ],
+        "rays": [
+          {
+            "x": 750,
+            "y": 540,
+            "angle": 128,
+            "length": 940,
+            "spread": 32,
+            "count": 4,
+            "color": "#FFE8B0",
+            "intensity": 0.34,
+            "source": "kiosk lamp glowing past curtain"
+          }
+        ],
+        "beats": [
+          {
+            "at": 156,
+            "kind": "sweep",
+            "color": "#FFE3A0",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 3,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "sky",
+          "k": 40
+        },
+        {
+          "id": "far-city-roofs",
+          "k": 5.5
+        },
+        {
+          "id": "mid-alley-walls",
+          "k": 2.2
+        },
+        {
+          "id": "two-shops-facade",
+          "k": 1.25
+        },
+        {
+          "id": "actors",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.65
+        }
+      ],
+      "ambient": [
+        "clouds drift slowly",
+        "alley pot leaves sway",
+        "curtain corner sways gently",
+        "morning dust motes float"
+      ],
+      "namedMoves": [
+        {
+          "move": "pull-back",
+          "at": 252,
+          "seconds": 2.2,
+          "beat": "membuka keseluruhan gang dua kios saat narasi melompat sepuluh tahun"
+        }
+      ]
+    },
+    {
+      "id": "S02_Rutinitas_SetrikaKursi",
+      "startFrame": 359,
+      "durationInFrames": 481,
+      "wordsFrom": 365,
+      "componentPath": "src/scenes/S02RutinitasSetrikaKursi.tsx",
+      "beat": "Babak 2 — Setrika Jam 06.00, Meminjamkan Kemeja & Ketimpangan",
+      "archetypeId": "split-screen",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:kiosk-ironing-table",
+        "new:wall-clock-0600",
+        "new:barber-chair-station",
+        "kit:Figure(pak-karno)"
+      ],
+      "light": "warm",
+      "anchor": {
+        "x": 540,
+        "y": 840
+      },
+      "cameraPreset": "slow-push-in",
+      "objectMotionPresets": [
+        "puppet-sway",
+        "spring-pop",
+        "staggered-cascade"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 520,
+          "cy": 850,
+          "zoom": 1.12,
+          "ease": "glide"
+        },
+        {
+          "at": 75,
+          "cx": 495,
+          "cy": 805,
+          "zoom": 1.38,
+          "ease": "settle"
+        },
+        {
+          "at": 104,
+          "cx": 560,
+          "cy": 815,
+          "zoom": 1.24,
+          "ease": "glide"
+        },
+        {
+          "at": 139,
+          "cx": 405,
+          "cy": 815,
+          "zoom": 1.28,
+          "ease": "whip"
+        },
+        {
+          "at": 199,
+          "cx": 415,
+          "cy": 830,
+          "zoom": 1.38,
+          "ease": "settle"
+        },
+        {
+          "at": 289,
+          "cx": 680,
+          "cy": 835,
+          "zoom": 1.26,
+          "ease": "settle"
+        },
+        {
+          "at": 355,
+          "cx": 610,
+          "cy": 830,
+          "zoom": 1.38,
+          "ease": "settle"
+        },
+        {
+          "at": 396,
+          "cx": 565,
+          "cy": 845,
+          "zoom": 1.18,
+          "ease": "glide"
+        },
+        {
+          "at": 428,
+          "cx": 520,
+          "cy": 855,
+          "zoom": 1.06,
+          "ease": "settle"
+        },
+        {
+          "at": 481,
+          "cx": 540,
+          "cy": 855,
+          "zoom": 1.04,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 14,
+        "reason": "Peralihan waktu dari sore redup di kios menuju malam sunyi saat tiga gantungan kosong."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          },
+          {
+            "at": 247,
+            "mood": "aha"
+          },
+          {
+            "at": 396,
+            "mood": "cold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 520,
+            "y": 430,
+            "radius": 280,
+            "color": "#FFE099",
+            "kind": "glow",
+            "source": "morning sunbeam and mirror bulb over ironing table"
+          },
+          {
+            "x": 650,
+            "y": 610,
+            "radius": 240,
+            "color": "#FFD76A",
+            "kind": "glow",
+            "source": "warm lamp above barber chair handover",
+            "on": [
+              150,
+              440
+            ]
+          }
+        ],
+        "rays": [
+          {
+            "x": 260,
+            "y": 520,
+            "angle": 34,
+            "length": 940,
+            "spread": 34,
+            "count": 4,
+            "color": "#FFE8B0",
+            "intensity": 0.34,
+            "source": "morning window rays"
+          }
+        ],
+        "beats": [
+          {
+            "at": 247,
+            "kind": "pulse",
+            "color": "#FFE296",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 3,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "outside-sky",
+          "k": 40
+        },
+        {
+          "id": "outside-alley",
+          "k": 3.5
+        },
+        {
+          "id": "kiosk-back-wall",
+          "k": 1.25
+        },
+        {
+          "id": "actors-station",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.62
+        }
+      ],
+      "ambient": [
+        "iron steam wisps rise",
+        "wall clock ticks",
+        "dust motes under mirror lamp",
+        "curtain gently sways"
+      ],
+      "namedMoves": [
+        {
+          "move": "truck",
+          "at": 199,
+          "seconds": 3,
+          "beat": "kamera menyusuri kios dari kursi pangkas ke tangan Pak Karno menyerahkan kemeja putih"
+        }
+      ]
+    },
+    {
+      "id": "S03_Keraguan_GantunganKosong",
+      "startFrame": 826,
+      "durationInFrames": 261,
+      "wordsFrom": 833,
+      "componentPath": "src/scenes/S03KeraguanGantunganKosong.tsx",
+      "beat": "Babak 3 — Keraguan Sunyi di Depan Tiga Gantungan Kosong",
+      "archetypeId": "close-up-detail",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:empty-hangers-3",
+        "new:cold-iron-table",
+        "kit:Figure(pak-karno)"
+      ],
+      "light": "night",
+      "anchor": {
+        "x": 540,
+        "y": 830
+      },
+      "cameraPreset": "focus-dive",
+      "objectMotionPresets": [
+        "puppet-sway",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 540,
+          "cy": 790,
+          "zoom": 1.08,
+          "ease": "glide",
+          "lens": 1,
+          "roll": 0
+        },
+        {
+          "at": 68,
+          "cx": 540,
+          "cy": 825,
+          "zoom": 1.26,
+          "ease": "glide",
+          "lens": 1,
+          "roll": -1
+        },
+        {
+          "at": 134,
+          "cx": 510,
+          "cy": 840,
+          "zoom": 1.36,
+          "ease": "settle",
+          "lens": 1,
+          "roll": -2
+        },
+        {
+          "at": 175,
+          "cx": 510,
+          "cy": 840,
+          "zoom": 1.36,
+          "ease": "glide",
+          "lens": 1.44,
+          "roll": -3
+        },
+        {
+          "at": 204,
+          "cx": 550,
+          "cy": 845,
+          "zoom": 1.22,
+          "ease": "settle",
+          "lens": 1.2,
+          "roll": 0
+        },
+        {
+          "at": 261,
+          "cx": 540,
+          "cy": 845,
+          "zoom": 1.26,
+          "ease": "glide",
+          "lens": 1.18,
+          "roll": 0
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "iris",
+        "origin": [
+          0.5,
+          0.54
+        ],
+        "durationInFrames": 18,
+        "move": "lingkaran menutup tepat di setrika dingin di meja lalu membuka ke lompatan 10 tahun"
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "night"
+          },
+          {
+            "at": 151,
+            "mood": "tension"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 420,
+            "radius": 220,
+            "color": "#E6B87A",
+            "kind": "glow",
+            "flicker": 0.08,
+            "source": "dim mirror lamp in quiet night kiosk"
+          },
+          {
+            "x": 290,
+            "y": 610,
+            "radius": 250,
+            "color": "#7AA4D6",
+            "kind": "glow",
+            "source": "cold night light through kiosk window"
+          }
+        ],
+        "rays": [
+          {
+            "x": 290,
+            "y": 580,
+            "angle": 34,
+            "length": 920,
+            "spread": 26,
+            "count": 3,
+            "color": "#8FB6E0",
+            "intensity": 0.28,
+            "source": "cold night alley window"
+          }
+        ],
+        "beats": [
+          {
+            "at": 151,
+            "kind": "pulse",
+            "color": "#8FB6E0",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 5,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "outside-sky",
+          "k": 40
+        },
+        {
+          "id": "outside-alley",
+          "k": 3.5
+        },
+        {
+          "id": "kiosk-back-wall",
+          "k": 1.25
+        },
+        {
+          "id": "actors-station",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.62
+        }
+      ],
+      "ambient": [
+        "empty wooden hangers sway",
+        "dust drifts slowly under dim lamp",
+        "distant alley light blinks"
+      ],
+      "namedMoves": [
+        {
+          "move": "dolly-zoom",
+          "at": 134,
+          "seconds": 1.37,
+          "beat": "Pak Karno dan setrika dingin tetap ukuran sementara jendela gang malam membesar menekan"
+        }
+      ]
+    },
+    {
+      "id": "S04_Lompatan_SewaKardus",
+      "startFrame": 1069,
+      "durationInFrames": 233,
+      "wordsFrom": 1076,
+      "componentPath": "src/scenes/S04LompatanSewaKardus.tsx",
+      "beat": "Babak 4 — Lompatan Waktu 10 Tahun, Sewa 2x & Mengemasi Gunting",
+      "archetypeId": "cutaway",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:time-leap-card-10y",
+        "new:rent-notice-2x-box",
+        "kit:Figure(pak-karno-old)"
+      ],
+      "light": "night",
+      "anchor": {
+        "x": 540,
+        "y": 820
+      },
+      "cameraPreset": "parallax-2-5d",
+      "objectMotionPresets": [
+        "spring-pop",
+        "pulse-ripple",
+        "puppet-sway"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 540,
+          "cy": 675,
+          "zoom": 1.08,
+          "ease": "snap"
+        },
+        {
+          "at": 31,
+          "cx": 540,
+          "cy": 685,
+          "zoom": 1.26,
+          "ease": "settle"
+        },
+        {
+          "at": 103,
+          "cx": 500,
+          "cy": 695,
+          "zoom": 1.18,
+          "ease": "glide"
+        },
+        {
+          "at": 188,
+          "cx": 540,
+          "cy": 900,
+          "zoom": 1.34,
+          "ease": "settle"
+        },
+        {
+          "at": 233,
+          "cx": 540,
+          "cy": 895,
+          "zoom": 1.28,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "light-leak",
+        "move": "sapuan cahaya pagi keemasan membawa malam pengemasan kardus menuju pintu kios yang didorong terbuka"
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "cold"
+          },
+          {
+            "at": 73,
+            "mood": "night"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 520,
+            "radius": 240,
+            "color": "#D6C49A",
+            "kind": "glow",
+            "source": "dim bulb over mirror counter while packing"
+          },
+          {
+            "x": 240,
+            "y": 740,
+            "radius": 220,
+            "color": "#7CA9DB",
+            "kind": "glow",
+            "source": "cold night window beside rent notice"
+          }
+        ],
+        "rays": [
+          {
+            "x": 240,
+            "y": 720,
+            "angle": 30,
+            "length": 880,
+            "spread": 24,
+            "count": 3,
+            "color": "#9CC4EB",
+            "intensity": 0.26,
+            "source": "night alley window"
+          }
+        ],
+        "beats": [
+          {
+            "at": 97,
+            "kind": "flash",
+            "color": "#B8DBFF",
+            "length": 12
+          }
+        ]
+      },
+      "drift": 4,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "outside-sky",
+          "k": 40
+        },
+        {
+          "id": "outside-alley",
+          "k": 3.5
+        },
+        {
+          "id": "kiosk-cutaway-wall",
+          "k": 1.25
+        },
+        {
+          "id": "actors-packing",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.62
+        }
+      ],
+      "ambient": [
+        "window curtain sways in night breeze",
+        "dust floats above open cardboard box",
+        "scissors steel glints"
+      ],
+      "namedMoves": [
+        {
+          "move": "crane",
+          "at": 103,
+          "seconds": 2.83,
+          "beat": "kamera turun dari kartu 10 tahun dan atap kios ke surat kenaikan sewa 2x dan kardus gunting"
+        }
+      ]
+    },
+    {
+      "id": "S05_Payoff_PintuKemeja",
+      "startFrame": 1302,
+      "durationInFrames": 440,
+      "wordsFrom": 1309,
+      "componentPath": "src/scenes/S05PayoffPintuKemeja.tsx",
+      "beat": "Babak 5 — Pintu Terbuka, Amplop Sewa & Tiga Kemeja Putih Baru",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:kiosk-door-morning-crowd",
+        "new:rent-envelope-counter",
+        "new:curtain-three-shirts",
+        "kit:Figure(pak-karno-old)",
+        "kit:Figure(alumni-worker)"
+      ],
+      "light": "gold",
+      "anchor": {
+        "x": 540,
+        "y": 850
+      },
+      "cameraPreset": "parallax-2-5d",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "puppet-sway",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 470,
+          "cy": 845,
+          "zoom": 1.2,
+          "ease": "glide"
+        },
+        {
+          "at": 53,
+          "cx": 520,
+          "cy": 820,
+          "zoom": 1.42,
+          "ease": "settle"
+        },
+        {
+          "at": 153,
+          "cx": 625,
+          "cy": 830,
+          "zoom": 1.24,
+          "ease": "settle"
+        },
+        {
+          "at": 198,
+          "cx": 555,
+          "cy": 825,
+          "zoom": 1.38,
+          "ease": "settle"
+        },
+        {
+          "at": 250,
+          "cx": 550,
+          "cy": 845,
+          "zoom": 1.24,
+          "ease": "glide"
+        },
+        {
+          "at": 319,
+          "cx": 540,
+          "cy": 855,
+          "zoom": 1,
+          "ease": "settle"
+        },
+        {
+          "at": 440,
+          "cx": 540,
+          "cy": 855,
+          "zoom": 0.99,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          },
+          {
+            "at": 252,
+            "mood": "gold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 240,
+            "y": 470,
+            "radius": 380,
+            "color": "#FFDD8A",
+            "kind": "glow",
+            "source": "golden morning sun pouring down the alley"
+          },
+          {
+            "x": 520,
+            "y": 760,
+            "radius": 260,
+            "color": "#FFF2C8",
+            "kind": "glow",
+            "source": "sunbeam streaming through opened wooden kiosk door",
+            "on": [
+              32,
+              320
+            ]
+          }
+        ],
+        "rays": [
+          {
+            "x": 240,
+            "y": 470,
+            "angle": 28,
+            "length": 1360,
+            "spread": 38,
+            "count": 6,
+            "color": "#FFDD8A",
+            "intensity": 0.42,
+            "source": "golden morning sun through kiosk doorway"
+          }
+        ],
+        "beats": [
+          {
+            "at": 51,
+            "kind": "sweep",
+            "color": "#FFEAB0",
+            "length": 18
+          },
+          {
+            "at": 252,
+            "kind": "pulse",
+            "color": "#FFDD8A",
+            "length": 20
+          }
+        ]
+      },
+      "drift": 3,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "outside-sky",
+          "k": 40
+        },
+        {
+          "id": "far-city-roofs",
+          "k": 5.5
+        },
+        {
+          "id": "outside-alley-crowd",
+          "k": 2.2
+        },
+        {
+          "id": "kiosk-back-wall",
+          "k": 1.25
+        },
+        {
+          "id": "actors-envelope",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.62
+        }
+      ],
+      "ambient": [
+        "golden morning dust sparkles in doorway",
+        "morning birds cross far sky",
+        "curtain gently reveals three fresh white shirts",
+        "alley pot leaves sway"
+      ],
+      "namedMoves": [
+        {
+          "move": "land",
+          "at": 250,
+          "seconds": 2.3,
+          "beat": "mendarat lebar membuka seluruh kios keemasan dengan tiga kemeja putih baru tergantung di balik tirai"
+        }
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "name": "alley-morning-loop",
+      "atFrame": 8,
+      "volume": 0.05
+    },
+    {
+      "name": "ring",
+      "atFrame": 32,
+      "volume": 0.25
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 117,
+      "volume": 0.15
+    },
+    {
+      "name": "slide",
+      "atFrame": 139,
+      "volume": 0.17
+    },
+    {
+      "name": "ping",
+      "atFrame": 154,
+      "volume": 0.28
+    },
+    {
+      "name": "cloth",
+      "atFrame": 191,
+      "volume": 0.25
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 232,
+      "volume": 0.15
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 361,
+      "volume": 0.15
+    },
+    {
+      "name": "kiosk-warm-loop",
+      "atFrame": 369,
+      "volume": 0.04
+    },
+    {
+      "name": "tick",
+      "atFrame": 375,
+      "volume": 0.26
+    },
+    {
+      "name": "steam-hiss",
+      "atFrame": 417,
+      "volume": 0.17
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 498,
+      "volume": 0.17
+    },
+    {
+      "name": "scissors-snip",
+      "atFrame": 529,
+      "volume": 0.27
+    },
+    {
+      "name": "cloth",
+      "atFrame": 602,
+      "volume": 0.26
+    },
+    {
+      "name": "pop",
+      "atFrame": 644,
+      "volume": 0.28
+    },
+    {
+      "name": "clunk",
+      "atFrame": 708,
+      "volume": 0.25
+    },
+    {
+      "name": "night-quiet-loop",
+      "atFrame": 832,
+      "volume": 0.04
+    },
+    {
+      "name": "rattle",
+      "atFrame": 888,
+      "volume": 0.25
+    },
+    {
+      "name": "tap",
+      "atFrame": 953,
+      "volume": 0.27
+    },
+    {
+      "name": "pulse",
+      "atFrame": 977,
+      "volume": 0.25
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 1063,
+      "volume": 0.16
+    },
+    {
+      "name": "tick",
+      "atFrame": 1078,
+      "volume": 0.26
+    },
+    {
+      "name": "ding",
+      "atFrame": 1094,
+      "volume": 0.31
+    },
+    {
+      "name": "page",
+      "atFrame": 1144,
+      "volume": 0.27
+    },
+    {
+      "name": "clunk",
+      "atFrame": 1235,
+      "volume": 0.28
+    },
+    {
+      "name": "cloth",
+      "atFrame": 1251,
+      "volume": 0.25
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1304,
+      "volume": 0.17
+    },
+    {
+      "name": "knock",
+      "atFrame": 1338,
+      "volume": 0.31
+    },
+    {
+      "name": "door-creak",
+      "atFrame": 1351,
+      "volume": 0.17
+    },
+    {
+      "name": "morning-glow-loop",
+      "atFrame": 1394,
+      "volume": 0.05
+    },
+    {
+      "name": "tap",
+      "atFrame": 1476,
+      "volume": 0.29
+    },
+    {
+      "name": "slide",
+      "atFrame": 1550,
+      "volume": 0.17
+    },
+    {
+      "name": "sparkle",
+      "atFrame": 1617,
+      "volume": 0.28
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1666,
+      "volume": 0.17
+    }
+  ]
+}

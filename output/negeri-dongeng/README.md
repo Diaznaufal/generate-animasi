@@ -6,6 +6,7 @@ Centang platform setelah video diunggah. File MP4 hanya ada di komputer ini, tid
 |---|---|---|---|---|---|
 | [Lampu Bengkel Malam](lampu-bengkel-malam/) | `lampu-bengkel-malam/out/lampu-bengkel-malam.mp4` | [UPLOAD.md](lampu-bengkel-malam/UPLOAD.md) | [ ] | [ ] | [ ] |
 | [Payung Gerbang Sekolah](payung-gerbang-sekolah/) | `payung-gerbang-sekolah/out/payung-gerbang-sekolah.mp4` | [UPLOAD.md](payung-gerbang-sekolah/UPLOAD.md) | [ ] | [ ] | [ ] |
+| [Kemeja Kios Pangkas](kemeja-kios-pangkas/) | `kemeja-kios-pangkas/out/kemeja-kios-pangkas.mp4` | [UPLOAD.md](kemeja-kios-pangkas/UPLOAD.md) | [ ] | [ ] | [ ] |
 
 ## Video lama (`_legacy/`, 83 komposisi)
 
