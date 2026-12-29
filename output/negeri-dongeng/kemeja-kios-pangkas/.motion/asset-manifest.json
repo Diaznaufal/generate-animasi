@@ -1,0 +1,109 @@
+{
+  "project": "kemeja-kios-pangkas",
+  "preset": "faceless-2d-cutout",
+  "tokensPath": ".motion/style-tokens.json",
+  "assets": [
+    {
+      "id": "kit:Figure",
+      "source": "src/art/Kit.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.character.outline",
+        "color.character.skin",
+        "stroke.width.character",
+        "color.prop.karnoShirt",
+        "color.prop.applicantShirt",
+        "color.prop.shirtWhite"
+      ]
+    },
+    {
+      "id": "new:alley-two-barbershops",
+      "source": "src/scenes/S01HookDuaKios.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.modernShopGlass",
+        "color.prop.modernShopFrame",
+        "color.prop.kioskWood",
+        "color.prop.alleyWall",
+        "color.prop.alleyAsphalt"
+      ]
+    },
+    {
+      "id": "new:curtain-three-shirts",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.shirtWhite",
+        "color.prop.shirtCreased",
+        "color.prop.curtainTeal",
+        "color.prop.curtainFold",
+        "color.prop.kioskWoodDark"
+      ]
+    },
+    {
+      "id": "new:kiosk-ironing-table",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.ironBody",
+        "color.prop.metalSteel",
+        "color.prop.shirtWhite",
+        "color.prop.kioskWoodDark"
+      ]
+    },
+    {
+      "id": "new:wall-clock-0600",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.text.primary",
+        "color.surface.panel",
+        "color.accent.primary",
+        "color.prop.rentNoticeStamp"
+      ]
+    },
+    {
+      "id": "new:barber-chair-station",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.environment.structure",
+        "color.prop.metalSteel",
+        "color.prop.kioskWood",
+        "color.prop.mirrorGlass"
+      ]
+    },
+    {
+      "id": "new:time-leap-card-10y",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.surface.panel",
+        "color.accent.primary",
+        "color.text.primary",
+        "type.family.display"
+      ]
+    },
+    {
+      "id": "new:rent-notice-2x-box",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.rentNoticePaper",
+        "color.prop.rentNoticeStamp",
+        "color.prop.cardboard",
+        "color.prop.metalSteel"
+      ]
+    },
+    {
+      "id": "new:rent-envelope-counter",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.envelopeCream",
+        "color.accent.primary",
+        "color.character.outline"
+      ]
+    }
+  ]
+}

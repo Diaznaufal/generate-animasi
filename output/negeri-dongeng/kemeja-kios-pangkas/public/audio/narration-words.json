@@ -1,0 +1,597 @@
+[
+  {
+    "text": "Di",
+    "start": 0.1,
+    "end": 0.275
+  },
+  {
+    "text": "gang",
+    "start": 0.275,
+    "end": 0.4375
+  },
+  {
+    "text": "itu",
+    "start": 0.4375,
+    "end": 0.9125
+  },
+  {
+    "text": "kios",
+    "start": 1.2,
+    "end": 1.4875
+  },
+  {
+    "text": "lain",
+    "start": 1.4875,
+    "end": 1.7
+  },
+  {
+    "text": "menjual",
+    "start": 1.7,
+    "end": 2.0875
+  },
+  {
+    "text": "gaya",
+    "start": 2.0875,
+    "end": 2.325
+  },
+  {
+    "text": "rambut",
+    "start": 2.325,
+    "end": 2.825
+  },
+  {
+    "text": "Kios",
+    "start": 3.6625,
+    "end": 3.95
+  },
+  {
+    "text": "Pak",
+    "start": 3.95,
+    "end": 4.1
+  },
+  {
+    "text": "Karno",
+    "start": 4.1,
+    "end": 4.3875
+  },
+  {
+    "text": "justru",
+    "start": 4.3875,
+    "end": 4.7625
+  },
+  {
+    "text": "menggantung",
+    "start": 4.7625,
+    "end": 5.1875
+  },
+  {
+    "text": "tiga",
+    "start": 5.1875,
+    "end": 5.475
+  },
+  {
+    "text": "kemeja",
+    "start": 5.475,
+    "end": 5.8125
+  },
+  {
+    "text": "putih",
+    "start": 5.8125,
+    "end": 6.1875
+  },
+  {
+    "text": "di",
+    "start": 6.1875,
+    "end": 6.275
+  },
+  {
+    "text": "balik",
+    "start": 6.275,
+    "end": 6.5125
+  },
+  {
+    "text": "tirai",
+    "start": 6.5125,
+    "end": 7.025
+  },
+  {
+    "text": "Sepuluh",
+    "start": 7.8625,
+    "end": 8.2375
+  },
+  {
+    "text": "tahun",
+    "start": 8.2375,
+    "end": 8.475
+  },
+  {
+    "text": "kemudian",
+    "start": 8.475,
+    "end": 9.1
+  },
+  {
+    "text": "kiosnya",
+    "start": 9.4,
+    "end": 9.825
+  },
+  {
+    "text": "tak",
+    "start": 9.825,
+    "end": 9.9875
+  },
+  {
+    "text": "dibiarkan",
+    "start": 9.9875,
+    "end": 10.4625
+  },
+  {
+    "text": "tutup",
+    "start": 10.4625,
+    "end": 10.925
+  },
+  {
+    "text": "Tiap",
+    "start": 12.1765,
+    "end": 12.3765
+  },
+  {
+    "text": "jam",
+    "start": 12.3765,
+    "end": 12.564
+  },
+  {
+    "text": "enam",
+    "start": 12.564,
+    "end": 12.7515
+  },
+  {
+    "text": "pagi",
+    "start": 12.7515,
+    "end": 13.289
+  },
+  {
+    "text": "ia",
+    "start": 13.6015,
+    "end": 13.7765
+  },
+  {
+    "text": "menyetrika",
+    "start": 13.7765,
+    "end": 14.2015
+  },
+  {
+    "text": "tiga",
+    "start": 14.2015,
+    "end": 14.4765
+  },
+  {
+    "text": "kemeja",
+    "start": 14.4765,
+    "end": 14.8015
+  },
+  {
+    "text": "itu",
+    "start": 14.8015,
+    "end": 15.039
+  },
+  {
+    "text": "sampai",
+    "start": 15.039,
+    "end": 15.364
+  },
+  {
+    "text": "licin",
+    "start": 15.364,
+    "end": 15.9015
+  },
+  {
+    "text": "Perantau",
+    "start": 16.739,
+    "end": 17.189
+  },
+  {
+    "text": "muda",
+    "start": 17.189,
+    "end": 17.439
+  },
+  {
+    "text": "datang",
+    "start": 17.439,
+    "end": 17.714
+  },
+  {
+    "text": "potong",
+    "start": 17.714,
+    "end": 17.9765
+  },
+  {
+    "text": "rambut",
+    "start": 17.9765,
+    "end": 18.314
+  },
+  {
+    "text": "sebelum",
+    "start": 18.314,
+    "end": 18.664
+  },
+  {
+    "text": "wawancara",
+    "start": 18.664,
+    "end": 19.3765
+  },
+  {
+    "text": "Pakai",
+    "start": 20.214,
+    "end": 20.5265
+  },
+  {
+    "text": "saja",
+    "start": 20.5265,
+    "end": 21.139
+  },
+  {
+    "text": "Nak",
+    "start": 21.389,
+    "end": 21.889
+  },
+  {
+    "text": "Kadang",
+    "start": 22.7265,
+    "end": 23.0265
+  },
+  {
+    "text": "kemeja",
+    "start": 23.0265,
+    "end": 23.389
+  },
+  {
+    "text": "kembali",
+    "start": 23.389,
+    "end": 23.6765
+  },
+  {
+    "text": "kusut",
+    "start": 23.6765,
+    "end": 23.964
+  },
+  {
+    "text": "atau",
+    "start": 23.964,
+    "end": 24.1765
+  },
+  {
+    "text": "hilang",
+    "start": 24.1765,
+    "end": 24.6765
+  },
+  {
+    "text": "dan",
+    "start": 24.9765,
+    "end": 25.1765
+  },
+  {
+    "text": "warga",
+    "start": 25.1765,
+    "end": 25.4765
+  },
+  {
+    "text": "mengira",
+    "start": 25.4765,
+    "end": 25.8015
+  },
+  {
+    "text": "ia",
+    "start": 25.8015,
+    "end": 25.964
+  },
+  {
+    "text": "merugi",
+    "start": 25.964,
+    "end": 26.539
+  },
+  {
+    "text": "Suatu",
+    "start": 27.756,
+    "end": 28.081
+  },
+  {
+    "text": "malam",
+    "start": 28.081,
+    "end": 28.556
+  },
+  {
+    "text": "tiga",
+    "start": 28.831,
+    "end": 29.1185
+  },
+  {
+    "text": "gantungan",
+    "start": 29.1185,
+    "end": 29.5185
+  },
+  {
+    "text": "itu",
+    "start": 29.5185,
+    "end": 29.7185
+  },
+  {
+    "text": "kosong",
+    "start": 29.7185,
+    "end": 30.2685
+  },
+  {
+    "text": "Ia",
+    "start": 31.106,
+    "end": 31.306
+  },
+  {
+    "text": "memandangi",
+    "start": 31.306,
+    "end": 31.706
+  },
+  {
+    "text": "setrika",
+    "start": 31.706,
+    "end": 32.056
+  },
+  {
+    "text": "dingin",
+    "start": 32.056,
+    "end": 32.4185
+  },
+  {
+    "text": "dan",
+    "start": 32.4185,
+    "end": 32.581
+  },
+  {
+    "text": "ragu",
+    "start": 32.581,
+    "end": 32.9185
+  },
+  {
+    "text": "apakah",
+    "start": 32.9185,
+    "end": 33.2435
+  },
+  {
+    "text": "kebaikannya",
+    "start": 33.2435,
+    "end": 33.781
+  },
+  {
+    "text": "pernah",
+    "start": 33.781,
+    "end": 34.0685
+  },
+  {
+    "text": "diingat",
+    "start": 34.0685,
+    "end": 34.6185
+  },
+  {
+    "text": "Sepuluh",
+    "start": 35.856,
+    "end": 36.306
+  },
+  {
+    "text": "tahun",
+    "start": 36.306,
+    "end": 36.606
+  },
+  {
+    "text": "berlalu",
+    "start": 36.606,
+    "end": 37.231
+  },
+  {
+    "text": "Sewa",
+    "start": 38.0685,
+    "end": 38.381
+  },
+  {
+    "text": "kios",
+    "start": 38.381,
+    "end": 38.6685
+  },
+  {
+    "text": "naik",
+    "start": 38.6685,
+    "end": 38.881
+  },
+  {
+    "text": "dua",
+    "start": 38.881,
+    "end": 39.0435
+  },
+  {
+    "text": "kali",
+    "start": 39.0435,
+    "end": 39.1935
+  },
+  {
+    "text": "lipat",
+    "start": 39.1935,
+    "end": 39.6685
+  },
+  {
+    "text": "dan",
+    "start": 39.9435,
+    "end": 40.1685
+  },
+  {
+    "text": "Pak",
+    "start": 40.1685,
+    "end": 40.306
+  },
+  {
+    "text": "Karno",
+    "start": 40.306,
+    "end": 40.5935
+  },
+  {
+    "text": "mulai",
+    "start": 40.5935,
+    "end": 40.8185
+  },
+  {
+    "text": "mengemasi",
+    "start": 40.8185,
+    "end": 41.2185
+  },
+  {
+    "text": "guntingnya",
+    "start": 41.2185,
+    "end": 41.6685
+  },
+  {
+    "text": "ke",
+    "start": 41.6685,
+    "end": 41.756
+  },
+  {
+    "text": "kardus",
+    "start": 41.756,
+    "end": 42.3685
+  },
+  {
+    "text": "Esok",
+    "start": 43.62,
+    "end": 43.9075
+  },
+  {
+    "text": "paginya",
+    "start": 43.9075,
+    "end": 44.545
+  },
+  {
+    "text": "pintu",
+    "start": 44.795,
+    "end": 45.1075
+  },
+  {
+    "text": "terbuka",
+    "start": 45.1075,
+    "end": 45.77
+  },
+  {
+    "text": "Belasan",
+    "start": 46.6075,
+    "end": 46.995
+  },
+  {
+    "text": "bekas",
+    "start": 46.995,
+    "end": 47.22
+  },
+  {
+    "text": "pelanggannya",
+    "start": 47.22,
+    "end": 47.72
+  },
+  {
+    "text": "datang",
+    "start": 47.72,
+    "end": 48.0075
+  },
+  {
+    "text": "berkemeja",
+    "start": 48.0075,
+    "end": 48.445
+  },
+  {
+    "text": "rapi",
+    "start": 48.445,
+    "end": 48.7575
+  },
+  {
+    "text": "membawa",
+    "start": 48.7575,
+    "end": 49.1325
+  },
+  {
+    "text": "amplop",
+    "start": 49.1325,
+    "end": 49.495
+  },
+  {
+    "text": "pelunasan",
+    "start": 49.495,
+    "end": 49.9325
+  },
+  {
+    "text": "sewa",
+    "start": 49.9325,
+    "end": 50.42
+  },
+  {
+    "text": "Tiga",
+    "start": 51.8046,
+    "end": 52.0546
+  },
+  {
+    "text": "kemeja",
+    "start": 52.0546,
+    "end": 52.3796
+  },
+  {
+    "text": "putih",
+    "start": 52.3796,
+    "end": 52.6171
+  },
+  {
+    "text": "baru",
+    "start": 52.6171,
+    "end": 52.8671
+  },
+  {
+    "text": "tergantung",
+    "start": 52.8671,
+    "end": 53.2921
+  },
+  {
+    "text": "lagi",
+    "start": 53.2921,
+    "end": 53.5796
+  },
+  {
+    "text": "di",
+    "start": 53.5796,
+    "end": 53.6671
+  },
+  {
+    "text": "balik",
+    "start": 53.6671,
+    "end": 53.8921
+  },
+  {
+    "text": "tirai",
+    "start": 53.8921,
+    "end": 54.3921
+  },
+  {
+    "text": "dan",
+    "start": 54.6796,
+    "end": 54.9046
+  },
+  {
+    "text": "kiosnya",
+    "start": 54.9046,
+    "end": 55.3046
+  },
+  {
+    "text": "tak",
+    "start": 55.3046,
+    "end": 55.4671
+  },
+  {
+    "text": "dibiarkan",
+    "start": 55.4671,
+    "end": 55.9296
+  },
+  {
+    "text": "tutup",
+    "start": 55.9296,
+    "end": 56.3921
+  }
+]
