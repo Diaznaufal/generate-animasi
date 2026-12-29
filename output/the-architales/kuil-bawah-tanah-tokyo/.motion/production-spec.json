@@ -1,0 +1,1184 @@
+{
+  "project": "Kuil Bawah Tanah Tokyo — Aula 59 Pilar Penelan Banjir di Bawah Lapangan Bola",
+  "version": "1.0.0",
+  "channel": "the-architales",
+  "format": "kisah-sejarah",
+  "staging": "pov-3d",
+  "fps": 30,
+  "composition": {
+    "id": "KuilBawahTanahTokyo",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "totalDurationFrames": 1569
+  },
+  "cover": {
+    "badge": "THE ARCHITALES",
+    "title": "Kuil Bawah Tanah Tokyo"
+  },
+  "style": {
+    "selectionPath": ".motion/style-selection.yaml",
+    "directionPath": ".motion/style-direction.md",
+    "tokensPath": ".motion/style-tokens.json",
+    "motionPackage": "explorer-2-5d"
+  },
+  "requiredRemotionSkills": [
+    "remotion-best-practices",
+    "remotion-markup",
+    "remotion-captions",
+    "remotion-render"
+  ],
+  "audio": {
+    "narration": {
+      "file": "public/audio/narration.mp3",
+      "wordTimings": "public/audio/narration-words.json",
+      "manifest": ".motion/audio-manifest.json",
+      "durationSeconds": 51.48,
+      "durationFrames": 1545,
+      "startFrame": 0,
+      "volume": 1,
+      "engine": "edge-tts id-ID-ArdiNeural (rate +0%)",
+      "wordTimingMethod": "edge-tts-word-boundary"
+    },
+    "music": {
+      "file": "public/sfx/bed.mp3",
+      "volume": 0.2
+    },
+    "sfxDir": "public/sfx",
+    "sfxGenerator": "scripts/make-bed.py"
+  },
+  "captions": {
+    "maxWordsPerGroup": 2,
+    "mergeWordsUpToChars": 3,
+    "centerY": 1344,
+    "switchOn": "spoken word start",
+    "stripPunctuation": true,
+    "replacements": [
+      {
+        "words": [
+          "lima",
+          "puluh",
+          "sembilan",
+          "pilar"
+        ],
+        "text": "59 pilar"
+      },
+      {
+        "words": [
+          "lima",
+          "ratus",
+          "ton"
+        ],
+        "text": "500 ton"
+      },
+      {
+        "words": [
+          "dua",
+          "ribu",
+          "enam"
+        ],
+        "text": "2006"
+      },
+      {
+        "words": [
+          "seratus",
+          "tujuh",
+          "puluh",
+          "tujuh",
+          "meter"
+        ],
+        "text": "177 meter"
+      },
+      {
+        "words": [
+          "enam",
+          "koma",
+          "tiga",
+          "kilometer"
+        ],
+        "text": "6,3 kilometer"
+      },
+      {
+        "words": [
+          "lima",
+          "sumur"
+        ],
+        "text": "5 sumur"
+      },
+      {
+        "words": [
+          "empat",
+          "pompa"
+        ],
+        "text": "4 pompa"
+      },
+      {
+        "words": [
+          "dua",
+          "ratus",
+          "ton"
+        ],
+        "text": "200 ton"
+      }
+    ]
+  },
+  "jokeBeats": [],
+  "texture": {
+    "kit": "motion-kit/cinema/Texture.tsx",
+    "paper": 0.4,
+    "line": 0.32,
+    "rough": false,
+    "surfaces": [
+      {
+        "target": "concrete-pillars-and-control-walls",
+        "layers": [
+          "plaster",
+          "stone"
+        ]
+      },
+      {
+        "target": "hall-floor-levee-and-soil-cutaway",
+        "layers": [
+          "patches",
+          "sand",
+          "stone"
+        ]
+      },
+      {
+        "target": "control-desk-and-pitch-bench",
+        "layers": [
+          "wood",
+          "woodV"
+        ]
+      },
+      {
+        "target": "table-cloth-and-pitch-flag",
+        "layers": [
+          "fabric"
+        ]
+      },
+      {
+        "target": "kasukabe-pitch-foliage",
+        "layers": [
+          "leaf",
+          "grass"
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S01_Hook_AulaLapangan",
+      "startFrame": 0,
+      "durationInFrames": 197,
+      "wordsFrom": 3,
+      "componentPath": "src/scenes/S01HookAulaLapangan.tsx",
+      "beat": "Beat 1 — Inversion Hook",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:kasukabe-field-and-temple-3d",
+        "new:tokyo-flood-props-3d",
+        "kit:Person(modern-technician)"
+      ],
+      "light": "warm",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "puppet-sway",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S01a",
+          "start": 0,
+          "end": 2.07,
+          "drift": 2,
+          "focus": 20,
+          "dof": 0.16,
+          "keys": [
+            {
+              "at": 0,
+              "pos": [
+                -8,
+                23.6,
+                -6
+              ],
+              "target": [
+                2,
+                23.2,
+                12
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 62,
+              "pos": [
+                -5.5,
+                23.4,
+                -1.5
+              ],
+              "target": [
+                2.5,
+                22.8,
+                13
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S01b",
+          "start": 2.07,
+          "end": 6.57,
+          "drift": 2.5,
+          "focus": 24,
+          "dof": 0.2,
+          "keys": [
+            {
+              "at": 62,
+              "pos": [
+                -3.2,
+                1.5,
+                -18.5
+              ],
+              "target": [
+                1.2,
+                9.2,
+                6
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 197,
+              "pos": [
+                -2.4,
+                1.8,
+                -14.5
+              ],
+              "target": [
+                1.6,
+                10,
+                10
+              ],
+              "ease": "settle"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "cut",
+        "reason": "Potong langsung pada ketukan dari lantai aula 59 pilar ke meja peta ruang kendali Kasukabe."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          },
+          {
+            "at": 62,
+            "mood": "cold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 240,
+            "radius": 340,
+            "color": "#FFE2A8",
+            "kind": "glow",
+            "source": "sunlight over Kasukabe soccer pitch"
+          },
+          {
+            "x": 560,
+            "y": 220,
+            "radius": 300,
+            "color": "#BAE6FD",
+            "kind": "glow",
+            "source": "overhead concrete access shaft light"
+          }
+        ],
+        "rays": [
+          {
+            "x": 540,
+            "y": 210,
+            "angle": 102,
+            "length": 1380,
+            "spread": 28,
+            "count": 5,
+            "color": "#BAE6FD",
+            "intensity": 0.34,
+            "source": "underground hall shaft rays"
+          }
+        ],
+        "beats": [
+          {
+            "at": 66,
+            "kind": "sweep",
+            "color": "#BAE6FD",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 2.5,
+      "impacts": [],
+      "ambient": [
+        "clouds drift over Kasukabe soccer pitch",
+        "mist dust in shaft light rays",
+        "wet floor channel shimmer"
+      ]
+    },
+    {
+      "id": "S02_Lokasi_SkalaKasukabe",
+      "startFrame": 197,
+      "durationInFrames": 374,
+      "wordsFrom": 204,
+      "componentPath": "src/scenes/S02LokasiSkalaKasukabe.tsx",
+      "beat": "Beat 2 — Peta Kasukabe Saitama, 2006 & Skala 177 m / 6,3 km",
+      "archetypeId": "close-up-detail",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:control-room-and-hydraulic-cutaway-3d",
+        "new:tokyo-flood-props-3d"
+      ],
+      "light": "warm",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "puppet-sway"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S02a",
+          "start": 6.57,
+          "end": 12.83,
+          "drift": 1.5,
+          "focus": 3,
+          "dof": 0.3,
+          "keys": [
+            {
+              "at": 197,
+              "pos": [
+                1.2,
+                2.05,
+                -2.6
+              ],
+              "target": [
+                3,
+                0.78,
+                -0.4
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 385,
+              "pos": [
+                1.65,
+                1.85,
+                -2.1
+              ],
+              "target": [
+                3,
+                0.78,
+                -0.4
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S02b",
+          "start": 12.83,
+          "end": 19.03,
+          "drift": 2,
+          "focus": 72,
+          "dof": 0.14,
+          "keys": [
+            {
+              "at": 385,
+              "pos": [
+                -16,
+                7.5,
+                -56
+              ],
+              "target": [
+                4,
+                6.2,
+                18
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 571,
+              "pos": [
+                -12,
+                8.2,
+                -40
+              ],
+              "target": [
+                4,
+                5.8,
+                28
+              ],
+              "ease": "glide"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 12,
+        "reason": "Peralihan suasana dari ruang kendali dan skala aula ke ancaman hujan topan serta tekanan air tanah di Beat 3."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          }
+        ],
+        "lights": [
+          {
+            "x": 480,
+            "y": 310,
+            "radius": 300,
+            "color": "#FFF3C8",
+            "kind": "glow",
+            "source": "control room map table lamp"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 46,
+            "kind": "pulse",
+            "color": "#F4B62F",
+            "length": 18
+          }
+        ]
+      },
+      "drift": 2,
+      "impacts": [],
+      "ambient": [
+        "map pin pulse on Saitama",
+        "control room window light dust",
+        "distant damp concrete shimmer"
+      ]
+    },
+    {
+      "id": "S03_Ancaman_TopanUplift",
+      "startFrame": 559,
+      "durationInFrames": 291,
+      "wordsFrom": 566,
+      "componentPath": "src/scenes/S03AncamanTopanUplift.tsx",
+      "beat": "Beat 3 — Ancaman Banjir Topan & Tekanan Air Tanah",
+      "archetypeId": "comparison",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "flow-arrow-connector",
+        "new:control-room-and-hydraulic-cutaway-3d"
+      ],
+      "light": "night",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "pulse-ripple",
+        "kinetic-whip",
+        "spring-pop"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S03a",
+          "start": 18.63,
+          "end": 23.07,
+          "drift": 4,
+          "focus": 35,
+          "dof": 0.16,
+          "keys": [
+            {
+              "at": 559,
+              "pos": [
+                14,
+                9.5,
+                -28
+              ],
+              "target": [
+                -2,
+                2,
+                4
+              ],
+              "roll": -3,
+              "ease": "glide"
+            },
+            {
+              "at": 692,
+              "pos": [
+                11,
+                8.4,
+                -22
+              ],
+              "target": [
+                -1.5,
+                1.8,
+                6
+              ],
+              "roll": 2,
+              "ease": "snap"
+            }
+          ]
+        },
+        {
+          "id": "S03b",
+          "start": 23.07,
+          "end": 28.33,
+          "drift": 5.5,
+          "focus": 34,
+          "dof": 0.2,
+          "keys": [
+            {
+              "at": 692,
+              "pos": [
+                -26,
+                -3.5,
+                -22
+              ],
+              "target": [
+                0,
+                4.5,
+                4
+              ],
+              "roll": -4,
+              "ease": "glide"
+            },
+            {
+              "at": 850,
+              "pos": [
+                -22,
+                -2.2,
+                -16
+              ],
+              "target": [
+                0,
+                5.2,
+                6
+              ],
+              "roll": 4,
+              "ease": "snap"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "iris",
+        "origin": [
+          0.5,
+          0.48
+        ],
+        "durationInFrames": 18,
+        "reason": "Bukaan iris dari pusat aula bawah tanah untuk menyingkap sistem 5 sumur, 4 pompa turbin, dan pemberat pilar di S04."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "tension"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 250,
+            "radius": 320,
+            "color": "#93C5FD",
+            "kind": "glow",
+            "source": "typhoon storm sky glow"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 238,
+            "kind": "flash",
+            "color": "#EF4444",
+            "length": 14
+          }
+        ]
+      },
+      "drift": 5.5,
+      "impacts": [
+        238
+      ],
+      "ambient": [
+        "slanted typhoon rainfall",
+        "rising river waves at levee",
+        "groundwater uplift tremor"
+      ]
+    },
+    {
+      "id": "S04_Rahasia_AlurPemberat",
+      "startFrame": 832,
+      "durationInFrames": 455,
+      "wordsFrom": 839,
+      "componentPath": "src/scenes/S04RahasiaAlurPemberat.tsx",
+      "beat": "Beat 4 — 5 Sumur, 4 Pompa 200 ton/dtk, Ember Pemberat & 59 Pilar 500 Ton",
+      "archetypeId": "cutaway",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "flow-arrow-connector",
+        "new:control-room-and-hydraulic-cutaway-3d"
+      ],
+      "light": "night",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S04a",
+          "start": 27.73,
+          "end": 33.67,
+          "drift": 1.5,
+          "focus": 62,
+          "dof": 0.14,
+          "keys": [
+            {
+              "at": 832,
+              "pos": [
+                28,
+                14,
+                -48
+              ],
+              "target": [
+                -2,
+                -8,
+                8
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1010,
+              "pos": [
+                22,
+                10.5,
+                -36
+              ],
+              "target": [
+                -1,
+                -5,
+                14
+              ],
+              "ease": "glide"
+            }
+          ]
+        },
+        {
+          "id": "S04b",
+          "start": 33.67,
+          "end": 37.67,
+          "drift": 2,
+          "focus": 20,
+          "dof": 0.2,
+          "keys": [
+            {
+              "at": 1010,
+              "pos": [
+                -9.5,
+                3.2,
+                -16
+              ],
+              "target": [
+                3.5,
+                2.8,
+                2
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1130,
+              "pos": [
+                -7.2,
+                3.6,
+                -11.5
+              ],
+              "target": [
+                4,
+                2.9,
+                4
+              ],
+              "ease": "snap"
+            }
+          ]
+        },
+        {
+          "id": "S04c",
+          "start": 37.67,
+          "end": 39.53,
+          "drift": 1.5,
+          "focus": 2.9,
+          "dof": 0.3,
+          "keys": [
+            {
+              "at": 1130,
+              "pos": [
+                1.3,
+                1.95,
+                -2.5
+              ],
+              "target": [
+                3,
+                0.92,
+                -0.4
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1186,
+              "pos": [
+                1.65,
+                1.8,
+                -2
+              ],
+              "target": [
+                3,
+                0.92,
+                -0.4
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S04d",
+          "start": 39.53,
+          "end": 42.9,
+          "drift": 1.5,
+          "focus": 32,
+          "dof": 0.16,
+          "keys": [
+            {
+              "at": 1186,
+              "pos": [
+                -8.5,
+                1.4,
+                -26
+              ],
+              "target": [
+                1.5,
+                8.2,
+                6
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1287,
+              "pos": [
+                -6.5,
+                2.2,
+                -20
+              ],
+              "target": [
+                1.5,
+                7.6,
+                10
+              ],
+              "ease": "snap"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "light-leak",
+        "reason": "Sapuan cahaya hangat keemasan membawa penonton menuju kunjungan musim kering di S05."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "aha"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 240,
+            "radius": 340,
+            "color": "#38BDF8",
+            "kind": "glow",
+            "source": "analytical hydraulic flow glow"
+          }
+        ],
+        "rays": [
+          {
+            "x": 540,
+            "y": 220,
+            "angle": 96,
+            "length": 1320,
+            "spread": 26,
+            "count": 4,
+            "color": "#BAE6FD",
+            "intensity": 0.3,
+            "source": "analytical engineering key"
+          }
+        ],
+        "beats": [
+          {
+            "at": 196,
+            "kind": "pulse",
+            "color": "#38BDF8",
+            "length": 18
+          },
+          {
+            "at": 394,
+            "kind": "sweep",
+            "color": "#FFD76A",
+            "length": 18
+          }
+        ]
+      },
+      "drift": 1.5,
+      "impacts": [],
+      "ambient": [
+        "silo water vortex flow",
+        "turbine impeller spin",
+        "bucket basin water ripple",
+        "pillar ballast pulse"
+      ]
+    },
+    {
+      "id": "S05_Warisan_WisataKering",
+      "startFrame": 1287,
+      "durationInFrames": 282,
+      "wordsFrom": 1294,
+      "componentPath": "src/scenes/S05WarisanWisataKering.tsx",
+      "beat": "Beat 5 — Warisan Aktif Sejak 2006, Kunjungan Kering & Payoff",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:kasukabe-field-and-temple-3d",
+        "new:tokyo-flood-props-3d",
+        "kit:Person(modern-visitors)"
+      ],
+      "light": "gold",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "staggered-cascade",
+        "spring-pop",
+        "puppet-sway"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S05a",
+          "start": 42.9,
+          "end": 45.77,
+          "drift": 1.5,
+          "focus": 15,
+          "dof": 0.22,
+          "keys": [
+            {
+              "at": 1287,
+              "pos": [
+                3.4,
+                1.65,
+                -24.5
+              ],
+              "target": [
+                -1.2,
+                2.2,
+                -10
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1373,
+              "pos": [
+                2.6,
+                1.85,
+                -21.5
+              ],
+              "target": [
+                -0.8,
+                2.5,
+                -8.5
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S05b",
+          "start": 45.77,
+          "end": 52.3,
+          "drift": 1.5,
+          "focus": 64,
+          "dof": 0.14,
+          "keys": [
+            {
+              "at": 1373,
+              "pos": [
+                -12,
+                6.8,
+                -44
+              ],
+              "target": [
+                2,
+                7.5,
+                18
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1545,
+              "pos": [
+                -16.2,
+                8.5,
+                -53.5
+              ],
+              "target": [
+                2,
+                7.8,
+                22
+              ],
+              "ease": "settle"
+            },
+            {
+              "at": 1569,
+              "pos": [
+                -16.5,
+                8.6,
+                -54
+              ],
+              "target": [
+                2,
+                7.8,
+                22.2
+              ],
+              "ease": "glide"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": null,
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "gold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 230,
+            "radius": 360,
+            "color": "#FFDD8A",
+            "kind": "glow",
+            "source": "warm golden sunlight through overhead access shaft"
+          }
+        ],
+        "rays": [
+          {
+            "x": 520,
+            "y": 205,
+            "angle": 112,
+            "length": 1420,
+            "spread": 32,
+            "count": 5,
+            "color": "#FFDD8A",
+            "intensity": 0.42,
+            "source": "golden access shaft rays"
+          }
+        ],
+        "beats": [
+          {
+            "at": 167,
+            "kind": "pulse",
+            "color": "#FFDD8A",
+            "length": 24
+          }
+        ]
+      },
+      "drift": 1.5,
+      "impacts": [],
+      "ambient": [
+        "golden dust motes in access shaft beam",
+        "calm dry concrete hall gleam",
+        "subtle visitor silhouettes"
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "name": "field-breeze-loop",
+      "atFrame": 0,
+      "volume": 0.05
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 62,
+      "volume": 0.17
+    },
+    {
+      "name": "cavern-hum-loop",
+      "atFrame": 70,
+      "volume": 0.06
+    },
+    {
+      "name": "ping",
+      "atFrame": 131,
+      "volume": 0.3
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 199,
+      "volume": 0.16
+    },
+    {
+      "name": "ping",
+      "atFrame": 243,
+      "volume": 0.3
+    },
+    {
+      "name": "tap",
+      "atFrame": 339,
+      "volume": 0.26
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 385,
+      "volume": 0.17
+    },
+    {
+      "name": "tick",
+      "atFrame": 415,
+      "volume": 0.28
+    },
+    {
+      "name": "water",
+      "atFrame": 482,
+      "volume": 0.15
+    },
+    {
+      "name": "rain",
+      "atFrame": 561,
+      "volume": 0.08
+    },
+    {
+      "name": "water",
+      "atFrame": 606,
+      "volume": 0.18
+    },
+    {
+      "name": "clunk",
+      "atFrame": 638,
+      "volume": 0.3
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 692,
+      "volume": 0.16
+    },
+    {
+      "name": "uplift-rumble",
+      "atFrame": 737,
+      "volume": 0.32
+    },
+    {
+      "name": "crack",
+      "atFrame": 795,
+      "volume": 0.32
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 836,
+      "volume": 0.16
+    },
+    {
+      "name": "water",
+      "atFrame": 933,
+      "volume": 0.17
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 1010,
+      "volume": 0.16
+    },
+    {
+      "name": "turbine-blast",
+      "atFrame": 1028,
+      "volume": 0.32
+    },
+    {
+      "name": "splash",
+      "atFrame": 1145,
+      "volume": 0.28
+    },
+    {
+      "name": "tap",
+      "atFrame": 1163,
+      "volume": 0.27
+    },
+    {
+      "name": "ballast-chime",
+      "atFrame": 1226,
+      "volume": 0.34
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1290,
+      "volume": 0.17
+    },
+    {
+      "name": "warm-hall-loop",
+      "atFrame": 1315,
+      "volume": 0.05
+    },
+    {
+      "name": "ding",
+      "atFrame": 1338,
+      "volume": 0.3
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 1373,
+      "volume": 0.15
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1454,
+      "volume": 0.17
+    }
+  ]
+}

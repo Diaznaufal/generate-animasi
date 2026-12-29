@@ -1,0 +1,50 @@
+{
+  "project": "kuil-bawah-tanah-tokyo",
+  "preset": "faceless-2d-cutout",
+  "staging": "pov-3d",
+  "tokensSource": ".motion/style-tokens.json",
+  "assets": [
+    {
+      "id": "building-shell-basic",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "Architectural shell primitives across S01, S03, S04, S05"
+    },
+    {
+      "id": "room-module-basic",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "Control room walls and observation window in S02a and S04c"
+    },
+    {
+      "id": "flow-arrow-connector",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "3D-projected uplift, silo flow, turbine discharge, and ballast lock arrows in S03-S04"
+    },
+    {
+      "id": "kasukabe-field-and-temple-3d",
+      "source": "src/pov/KasukabeWorlds.tsx",
+      "renderer": "svg",
+      "usage": "Surface soccer pitch (y=22m) and 59-pillar underground surge tank (177x78x18m) in S01, S02b, S04d, S05"
+    },
+    {
+      "id": "control-room-and-hydraulic-cutaway-3d",
+      "source": "src/pov/KasukabeWorlds.tsx",
+      "renderer": "svg",
+      "usage": "Control desk map/analogy, typhoon levee, uplift cutaway, 5 silos, and 4 turbine pumps in S02-S04"
+    },
+    {
+      "id": "tokyo-flood-props-3d",
+      "source": "src/pov/TokyoProps.tsx",
+      "renderer": "svg",
+      "usage": "affineTo Japan-Kasukabe map, plaques, 3D empty-bucket buoyancy model, world chips, rulers, and citation card"
+    },
+    {
+      "id": "kit:Person",
+      "source": "src/art/Kit.tsx + src/pov/person.tsx",
+      "renderer": "svg",
+      "usage": "Modern faceless technician (hard hat) in S01b and two tour visitors in S05a-S05b"
+    }
+  ]
+}
