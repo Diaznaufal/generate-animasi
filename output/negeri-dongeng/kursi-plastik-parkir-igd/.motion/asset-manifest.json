@@ -1,0 +1,44 @@
+{
+  "project": "kursi-plastik-parkir-igd",
+  "styleTokensPath": ".motion/style-tokens.json",
+  "renderer": ["svg", "html-css"],
+  "assets": [
+    {
+      "id": "kit:Figure",
+      "source": "src/art/Kit.tsx",
+      "kind": "character-rig",
+      "tokenDependencies": ["color.character.outline", "color.character.skin", "stroke.width.character"]
+    },
+    {
+      "id": "custom:HospitalProps",
+      "source": "src/art/HospitalProps.tsx",
+      "kind": "procedural-svg-props",
+      "exports": [
+        "IgdSign",
+        "PosSign",
+        "BarrierGate",
+        "RedPlasticChair",
+        "ThermosFlask",
+        "PaperCup",
+        "ParkingVestPin",
+        "HangingWetVest",
+        "WallClock0200",
+        "MedicineBag",
+        "CoinDrawer",
+        "TimeLeapCard15Y",
+        "HospitalBed",
+        "BedBlanket",
+        "VisitorChair",
+        "FruitBasket",
+        "GrayHairCrown"
+      ],
+      "tokenDependencies": [
+        "color.character.outline",
+        "color.accent.primary",
+        "color.surface.panel",
+        "color.text.primary",
+        "type.family.display"
+      ]
+    }
+  ]
+}

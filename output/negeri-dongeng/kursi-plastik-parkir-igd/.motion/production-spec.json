@@ -1,0 +1,1206 @@
+{
+  "project": "Kursi Plastik Parkir IGD — Enam Kursi Merah di Depan Pos Pak Soleh",
+  "version": "1.0.0",
+  "channel": "negeri-dongeng",
+  "format": "kisah-hidup",
+  "staging": "stage-2d",
+  "composition": {
+    "id": "KursiPlastikParkirIgd",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "totalDurationFrames": 1668
+  },
+  "cover": {
+    "badge": "NEGERI DONGENG",
+    "title": "Kursi Plastik Parkir IGD"
+  },
+  "style": {
+    "selectionPath": ".motion/style-selection.yaml",
+    "directionPath": ".motion/style-direction.md",
+    "tokensPath": ".motion/style-tokens.json",
+    "motionPackage": "explorer-2-5d"
+  },
+  "requiredRemotionSkills": [
+    "remotion-best-practices",
+    "remotion-markup",
+    "remotion-captions",
+    "remotion-render"
+  ],
+  "audio": {
+    "narration": {
+      "file": "public/audio/narration.mp3",
+      "wordTimings": "public/audio/narration-words.json",
+      "manifest": ".motion/audio-manifest.json",
+      "durationSeconds": 54.93,
+      "durationFrames": 1648,
+      "startFrame": 0,
+      "volume": 1,
+      "engine": "edge-tts id-ID-ArdiNeural (rate +0%)",
+      "wordTimingMethod": "edge-tts-word-boundary"
+    },
+    "music": {
+      "file": "public/sfx/bed.mp3",
+      "volume": 0.2
+    },
+    "sfxDir": "public/sfx",
+    "sfxGenerator": "scripts/make-bed.py"
+  },
+  "captions": {
+    "maxWordsPerGroup": 2,
+    "mergeWordsUpToChars": 3,
+    "centerY": 1344,
+    "switchOn": "spoken word start",
+    "stripPunctuation": true,
+    "replacements": [
+      {
+        "words": [
+          "lima",
+          "belas",
+          "tahun"
+        ],
+        "text": "15 tahun"
+      },
+      {
+        "words": [
+          "jam",
+          "dua"
+        ],
+        "text": "02.00"
+      },
+      {
+        "words": [
+          "enam",
+          "kursi"
+        ],
+        "text": "6 kursi"
+      },
+      {
+        "words": [
+          "satu",
+          "kursinya"
+        ],
+        "text": "1 kursinya"
+      }
+    ]
+  },
+  "jokeBeats": [],
+  "texture": {
+    "kit": "motion-kit/cinema/Texture.tsx",
+    "paper": 0.4,
+    "line": 0.32,
+    "rough": false,
+    "surfaces": [
+      {
+        "target": "hospital-facade-yard-and-ward-walls",
+        "layers": [
+          "plaster",
+          "stucco"
+        ]
+      },
+      {
+        "target": "parking-asphalt-curb-and-ward-floor",
+        "layers": [
+          "patches",
+          "stone"
+        ]
+      },
+      {
+        "target": "wooden-parking-booth-counter-and-nightstand",
+        "layers": [
+          "wood",
+          "woodV"
+        ]
+      },
+      {
+        "target": "booth-and-hospital-ward-curtains",
+        "layers": [
+          "fabric"
+        ]
+      },
+      {
+        "target": "hospital-courtyard-trees-and-potted-plants",
+        "layers": [
+          "leaf",
+          "grass"
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S01_Hook_DuaPos",
+      "startFrame": 0,
+      "durationInFrames": 395,
+      "wordsFrom": 3,
+      "componentPath": "src/scenes/S01HookDuaPos.tsx",
+      "beat": "Babak 1 — Kontras Pos Palang Biasa vs Enam Kursi Merah & Termos Pak Soleh",
+      "archetypeId": "comparison",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:pos-one-barrier-booth",
+        "new:pos-soleh-six-red-chairs-thermos",
+        "kit:Figure(pak-soleh)"
+      ],
+      "light": "night",
+      "anchor": {
+        "x": 540,
+        "y": 850
+      },
+      "cameraPreset": "parallax-2-5d",
+      "objectMotionPresets": [
+        "puppet-sway",
+        "spring-pop",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 385,
+          "cy": 855,
+          "zoom": 1.14,
+          "ease": "glide"
+        },
+        {
+          "at": 75,
+          "cx": 400,
+          "cy": 842,
+          "zoom": 1.36,
+          "ease": "settle"
+        },
+        {
+          "at": 171,
+          "cx": 685,
+          "cy": 830,
+          "zoom": 1.32,
+          "ease": "settle"
+        },
+        {
+          "at": 199,
+          "cx": 650,
+          "cy": 818,
+          "zoom": 1.44,
+          "ease": "snap"
+        },
+        {
+          "at": 258,
+          "cx": 600,
+          "cy": 835,
+          "zoom": 1.36,
+          "ease": "glide"
+        },
+        {
+          "at": 339,
+          "cx": 540,
+          "cy": 855,
+          "zoom": 1,
+          "ease": "settle"
+        },
+        {
+          "at": 395,
+          "cx": 540,
+          "cy": 850,
+          "zoom": 1.02,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 14,
+        "reason": "Masuk dari perbandingan dua pos parkir malam ke dalam pos kayu Pak Soleh pukul 02.00 pagi."
+      },
+      "lighting": {
+        "mood": "night",
+        "lights": [
+          {
+            "x": 740,
+            "y": 540,
+            "radius": 280,
+            "color": "#FFE08A",
+            "kind": "glow",
+            "source": "warm yellow bulb hanging above Pak Soleh wooden booth and six red chairs"
+          },
+          {
+            "x": 260,
+            "y": 560,
+            "radius": 260,
+            "color": "#9CC4EB",
+            "kind": "glow",
+            "source": "cool parking lot lamp above Pos 1 barrier gate"
+          }
+        ],
+        "rays": [
+          {
+            "x": 740,
+            "y": 470,
+            "angle": 92,
+            "length": 920,
+            "spread": 38,
+            "count": 4,
+            "color": "#FFE08A",
+            "intensity": 0.34,
+            "source": "warm booth bulb cone illuminating six red plastic chairs and thermos"
+          }
+        ],
+        "beats": [
+          {
+            "at": 171,
+            "kind": "sweep",
+            "color": "#FFE3A0",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 3,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "outside-night-sky",
+          "k": 40
+        },
+        {
+          "id": "hospital-igd-facade",
+          "k": 5
+        },
+        {
+          "id": "parking-yard-wall",
+          "k": 2
+        },
+        {
+          "id": "two-booths-props",
+          "k": 1.25
+        },
+        {
+          "id": "actors-parking",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.62
+        }
+      ],
+      "ambient": [
+        "soft warm glow from distant IGD sign",
+        "tiny night moths circle yellow booth bulb",
+        "courtyard trees sway in night breeze",
+        "gentle steam rises from thermos"
+      ],
+      "namedMoves": [
+        {
+          "move": "pull-back",
+          "at": 258,
+          "seconds": 2.7,
+          "beat": "membuka keseluruhan pelataran parkir malam depan IGD saat narasi melompat lima belas tahun"
+        }
+      ]
+    },
+    {
+      "id": "S02_Rutinitas_JamDua",
+      "startFrame": 381,
+      "durationInFrames": 420,
+      "wordsFrom": 388,
+      "componentPath": "src/scenes/S02RutinitasJamDua.tsx",
+      "beat": "Babak 2 — Jam 02.00 Menata Kursi di Trotoar, Menuang Air Hangat & Mengikhlaskan Ongkos Parkir",
+      "archetypeId": "split-screen",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:wall-clock-0200",
+        "new:red-chairs-thermos-pour",
+        "new:pharmacy-bag-ticket-hand",
+        "kit:Figure(pak-soleh)"
+      ],
+      "light": "warm",
+      "anchor": {
+        "x": 540,
+        "y": 840
+      },
+      "cameraPreset": "slow-push-in",
+      "objectMotionPresets": [
+        "puppet-sway",
+        "spring-pop",
+        "staggered-cascade"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 520,
+          "cy": 848,
+          "zoom": 1.12,
+          "ease": "glide"
+        },
+        {
+          "at": 85,
+          "cx": 495,
+          "cy": 810,
+          "zoom": 1.36,
+          "ease": "settle"
+        },
+        {
+          "at": 128,
+          "cx": 560,
+          "cy": 820,
+          "zoom": 1.24,
+          "ease": "glide"
+        },
+        {
+          "at": 205,
+          "cx": 410,
+          "cy": 824,
+          "zoom": 1.22,
+          "ease": "whip"
+        },
+        {
+          "at": 245,
+          "cx": 420,
+          "cy": 834,
+          "zoom": 1.42,
+          "ease": "settle"
+        },
+        {
+          "at": 287,
+          "cx": 680,
+          "cy": 838,
+          "zoom": 1.26,
+          "ease": "settle"
+        },
+        {
+          "at": 321,
+          "cx": 605,
+          "cy": 840,
+          "zoom": 1.34,
+          "ease": "settle"
+        },
+        {
+          "at": 366,
+          "cx": 535,
+          "cy": 852,
+          "zoom": 1.08,
+          "ease": "settle"
+        },
+        {
+          "at": 420,
+          "cx": 540,
+          "cy": 855,
+          "zoom": 1.04,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 14,
+        "reason": "Peralihan dari kesibukan malam membantu keluarga pasien menuju keheningan gerimis dini hari di dalam pos."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "night"
+          },
+          {
+            "at": 130,
+            "mood": "aha"
+          },
+          {
+            "at": 287,
+            "mood": "cold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 520,
+            "y": 430,
+            "radius": 280,
+            "color": "#FFE099",
+            "kind": "glow",
+            "source": "warm 02.00 wooden booth bulb over sidewalk chairs and thermos"
+          },
+          {
+            "x": 430,
+            "y": 620,
+            "radius": 240,
+            "color": "#FFD76A",
+            "kind": "glow",
+            "source": "warm highlight as Pak Soleh pours hot water for mother and child",
+            "on": [
+              80,
+              320
+            ]
+          }
+        ],
+        "rays": [
+          {
+            "x": 500,
+            "y": 420,
+            "angle": 86,
+            "length": 900,
+            "spread": 38,
+            "count": 4,
+            "color": "#FFE6A8",
+            "intensity": 0.34,
+            "source": "warm booth light spilling onto sidewalk curb and steaming cup"
+          }
+        ],
+        "beats": [
+          {
+            "at": 130,
+            "kind": "pulse",
+            "color": "#FFE296",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 3,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "outside-night-sky",
+          "k": 40
+        },
+        {
+          "id": "distant-igd-glow",
+          "k": 4.2
+        },
+        {
+          "id": "booth-interior-wall",
+          "k": 1.3
+        },
+        {
+          "id": "actors-routine",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.6
+        }
+      ],
+      "ambient": [
+        "wall clock 02.00 ticks",
+        "warm steam drifts from paper cup",
+        "small booth curtain sways softly",
+        "distant IGD canopy glows gently"
+      ],
+      "namedMoves": [
+        {
+          "move": "truck",
+          "at": 245,
+          "seconds": 1.4,
+          "beat": "kamera menyamping dari tuangan air hangat menuju ayah pasien berkantong obat saat Pak Soleh menolak pelan ongkos parkir"
+        }
+      ]
+    },
+    {
+      "id": "S03_Keraguan_Gerimis",
+      "startFrame": 787,
+      "durationInFrames": 268,
+      "wordsFrom": 793,
+      "componentPath": "src/scenes/S03KeraguanGerimis.tsx",
+      "beat": "Babak 3 — Malam Gerimis, Rompi Basah, Satu Kursi Retak & Laci Receh Tipis",
+      "archetypeId": "close-up-detail",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:wet-vest-cracked-chair-rain",
+        "new:thin-coin-drawer-booth",
+        "kit:Figure(pak-soleh)"
+      ],
+      "light": "night",
+      "anchor": {
+        "x": 540,
+        "y": 830
+      },
+      "cameraPreset": "focus-dive",
+      "objectMotionPresets": [
+        "puppet-sway",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 540,
+          "cy": 790,
+          "zoom": 1.06,
+          "ease": "glide",
+          "lens": 1,
+          "roll": 0
+        },
+        {
+          "at": 95,
+          "cx": 540,
+          "cy": 826,
+          "zoom": 1.28,
+          "ease": "glide",
+          "lens": 1,
+          "roll": -1
+        },
+        {
+          "at": 146,
+          "cx": 515,
+          "cy": 840,
+          "zoom": 1.36,
+          "ease": "settle",
+          "lens": 1,
+          "roll": -2
+        },
+        {
+          "at": 195,
+          "cx": 515,
+          "cy": 840,
+          "zoom": 1.36,
+          "ease": "glide",
+          "lens": 1.44,
+          "roll": -3
+        },
+        {
+          "at": 209,
+          "cx": 548,
+          "cy": 846,
+          "zoom": 1.22,
+          "ease": "settle",
+          "lens": 1.2,
+          "roll": 0
+        },
+        {
+          "at": 268,
+          "cx": 540,
+          "cy": 846,
+          "zoom": 1.26,
+          "ease": "glide",
+          "lens": 1.18,
+          "roll": 0
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "iris",
+        "origin": [
+          0.5,
+          0.52
+        ],
+        "durationInFrames": 18,
+        "move": "lingkaran menutup tepat pada Pak Soleh dan laci receh di pos parkir lalu membuka ke lompatan 15 tahun"
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "night"
+          },
+          {
+            "at": 187,
+            "mood": "tension"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 420,
+            "radius": 220,
+            "color": "#E6B87A",
+            "kind": "glow",
+            "flicker": 0.08,
+            "source": "dim yellow hanging bulb inside wooden booth over coin drawer"
+          },
+          {
+            "x": 290,
+            "y": 610,
+            "radius": 250,
+            "color": "#7AA4D6",
+            "kind": "glow",
+            "source": "cold pre-dawn drizzle glow through rain-streaked booth window"
+          }
+        ],
+        "rays": [
+          {
+            "x": 290,
+            "y": 580,
+            "angle": 34,
+            "length": 920,
+            "spread": 26,
+            "count": 3,
+            "color": "#8FB6E0",
+            "intensity": 0.28,
+            "source": "cool drizzle night glare across wet booth glass"
+          }
+        ],
+        "beats": [
+          {
+            "at": 187,
+            "kind": "pulse",
+            "color": "#8FB6E0",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 5,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "outside-night-sky",
+          "k": 40
+        },
+        {
+          "id": "distant-igd-glow",
+          "k": 4.2
+        },
+        {
+          "id": "booth-interior-wall",
+          "k": 1.3
+        },
+        {
+          "id": "actors-booth",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.6
+        }
+      ],
+      "ambient": [
+        "fine rain streaks fall outside window",
+        "water drops drip slowly from wet vest",
+        "booth bulb subtly flickers"
+      ],
+      "namedMoves": [
+        {
+          "move": "dolly-zoom",
+          "at": 146,
+          "seconds": 1.63,
+          "beat": "Pak Soleh tetap ukuran sementara dinding pos sempit dan jendela gerimis di belakang membesar menekan"
+        }
+      ]
+    },
+    {
+      "id": "S04_Lompatan_RuangRawat",
+      "startFrame": 1037,
+      "durationInFrames": 213,
+      "wordsFrom": 1043,
+      "componentPath": "src/scenes/S04LompatanRuangRawat.tsx",
+      "beat": "Babak 4 — Kartu 15 Tahun & Pak Soleh Berambut Putih Dirawat Sendirian",
+      "archetypeId": "cutaway",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:time-leap-card-15y",
+        "new:hospital-ward-bed-empty-chair",
+        "kit:Figure(pak-soleh-old)"
+      ],
+      "light": "night",
+      "anchor": {
+        "x": 540,
+        "y": 820
+      },
+      "cameraPreset": "parallax-2-5d",
+      "objectMotionPresets": [
+        "spring-pop",
+        "pulse-ripple",
+        "puppet-sway"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 540,
+          "cy": 675,
+          "zoom": 1.1,
+          "ease": "snap"
+        },
+        {
+          "at": 34,
+          "cx": 540,
+          "cy": 685,
+          "zoom": 1.24,
+          "ease": "settle"
+        },
+        {
+          "at": 94,
+          "cx": 505,
+          "cy": 695,
+          "zoom": 1.18,
+          "ease": "glide"
+        },
+        {
+          "at": 170,
+          "cx": 540,
+          "cy": 895,
+          "zoom": 1.32,
+          "ease": "settle"
+        },
+        {
+          "at": 213,
+          "cx": 540,
+          "cy": 890,
+          "zoom": 1.28,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "light-leak",
+        "move": "sapuan cahaya pagi keemasan membawa ruang rawat yang sepi menuju kedatangan perawat muda membawa termos hangat"
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "cold"
+          },
+          {
+            "at": 136,
+            "mood": "day"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 500,
+            "radius": 260,
+            "color": "#E6EFEF",
+            "kind": "glow",
+            "source": "clean calm morning daylight inside hospital ward"
+          },
+          {
+            "x": 240,
+            "y": 720,
+            "radius": 220,
+            "color": "#9CC4EB",
+            "kind": "glow",
+            "source": "cool early morning window light beside empty visitor chair"
+          }
+        ],
+        "rays": [
+          {
+            "x": 240,
+            "y": 700,
+            "angle": 30,
+            "length": 900,
+            "spread": 26,
+            "count": 3,
+            "color": "#D6E8F8",
+            "intensity": 0.28,
+            "source": "clean morning light entering wide hospital ward window"
+          }
+        ],
+        "beats": [
+          {
+            "at": 166,
+            "kind": "flash",
+            "color": "#D8EEFF",
+            "length": 12
+          }
+        ]
+      },
+      "drift": 4,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "outside-morning-sky",
+          "k": 40
+        },
+        {
+          "id": "outside-trees-yard",
+          "k": 5.2
+        },
+        {
+          "id": "ward-back-wall",
+          "k": 2
+        },
+        {
+          "id": "ward-bed-furniture",
+          "k": 1.25
+        },
+        {
+          "id": "actors-ward",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.64
+        }
+      ],
+      "ambient": [
+        "ward window curtain sways gently in morning breeze",
+        "courtyard trees sway softly outside window"
+      ],
+      "namedMoves": [
+        {
+          "move": "crane",
+          "at": 94,
+          "seconds": 2.53,
+          "beat": "kamera turun vertikal dari kartu 15 tahun menuju Pak Soleh berambut putih yang terbaring tenang di samping kursi kosong"
+        }
+      ]
+    },
+    {
+      "id": "S05_Payoff_KursiTerisi",
+      "startFrame": 1250,
+      "durationInFrames": 418,
+      "wordsFrom": 1256,
+      "componentPath": "src/scenes/S05PayoffKursiTerisi.tsx",
+      "beat": "Babak 5 — Perawat Muda Membawa Termos, Kilas Anak Kecil & Kursi Samping Ranjang Tak Pernah Kosong",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:ward-thermos-warm-cup",
+        "new:ward-visitors-full-chair",
+        "kit:Figure(pak-soleh-old)"
+      ],
+      "light": "gold",
+      "anchor": {
+        "x": 540,
+        "y": 850
+      },
+      "cameraPreset": "parallax-2-5d",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "puppet-sway",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 470,
+          "cy": 845,
+          "zoom": 1.18,
+          "ease": "glide"
+        },
+        {
+          "at": 76,
+          "cx": 520,
+          "cy": 822,
+          "zoom": 1.4,
+          "ease": "settle"
+        },
+        {
+          "at": 136,
+          "cx": 620,
+          "cy": 830,
+          "zoom": 1.26,
+          "ease": "settle"
+        },
+        {
+          "at": 172,
+          "cx": 555,
+          "cy": 828,
+          "zoom": 1.36,
+          "ease": "settle"
+        },
+        {
+          "at": 270,
+          "cx": 550,
+          "cy": 845,
+          "zoom": 1.24,
+          "ease": "glide"
+        },
+        {
+          "at": 360,
+          "cx": 540,
+          "cy": 855,
+          "zoom": 1,
+          "ease": "settle"
+        },
+        {
+          "at": 418,
+          "cx": 540,
+          "cy": 855,
+          "zoom": 0.99,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          },
+          {
+            "at": 272,
+            "mood": "gold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 240,
+            "y": 470,
+            "radius": 380,
+            "color": "#FFDD8A",
+            "kind": "glow",
+            "source": "golden morning sun pouring through wide hospital ward window"
+          },
+          {
+            "x": 540,
+            "y": 740,
+            "radius": 280,
+            "color": "#FFF2C8",
+            "kind": "glow",
+            "source": "warm sunlit glow around thermos and filled bedside chair",
+            "on": [
+              32,
+              420
+            ]
+          }
+        ],
+        "rays": [
+          {
+            "x": 240,
+            "y": 470,
+            "angle": 28,
+            "length": 1360,
+            "spread": 38,
+            "count": 6,
+            "color": "#FFDD8A",
+            "intensity": 0.42,
+            "source": "golden morning rays sweeping across Pak Soleh bed, nurse, and visitors"
+          }
+        ],
+        "beats": [
+          {
+            "at": 64,
+            "kind": "sweep",
+            "color": "#FFEAB0",
+            "length": 18
+          },
+          {
+            "at": 272,
+            "kind": "pulse",
+            "color": "#FFDD8A",
+            "length": 20
+          }
+        ]
+      },
+      "drift": 3,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "outside-morning-sky",
+          "k": 40
+        },
+        {
+          "id": "outside-trees-yard",
+          "k": 5.2
+        },
+        {
+          "id": "ward-back-wall",
+          "k": 2
+        },
+        {
+          "id": "ward-bed-furniture",
+          "k": 1.25
+        },
+        {
+          "id": "actors-payoff",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.64
+        }
+      ],
+      "ambient": [
+        "golden morning dust sparkles across ward",
+        "soft steam rises from warm cup on nightstand",
+        "lush courtyard trees sway gently outside"
+      ],
+      "namedMoves": [
+        {
+          "move": "land",
+          "at": 270,
+          "seconds": 3,
+          "beat": "mendarat lebar membuka ruang rawat terang keemasan saat warga datang bergantian mengisi kursi di samping ranjang Pak Soleh"
+        }
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "name": "parking-night-loop",
+      "atFrame": 8,
+      "volume": 0.05
+    },
+    {
+      "name": "clunk",
+      "atFrame": 75,
+      "volume": 0.27
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 114,
+      "volume": 0.15
+    },
+    {
+      "name": "slide",
+      "atFrame": 154,
+      "volume": 0.27
+    },
+    {
+      "name": "tap",
+      "atFrame": 185,
+      "volume": 0.26
+    },
+    {
+      "name": "ping",
+      "atFrame": 235,
+      "volume": 0.26
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 302,
+      "volume": 0.15
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 383,
+      "volume": 0.15
+    },
+    {
+      "name": "booth-midnight-loop",
+      "atFrame": 391,
+      "volume": 0.06
+    },
+    {
+      "name": "tick",
+      "atFrame": 399,
+      "volume": 0.27
+    },
+    {
+      "name": "slide",
+      "atFrame": 464,
+      "volume": 0.26
+    },
+    {
+      "name": "tap",
+      "atFrame": 509,
+      "volume": 0.27
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 586,
+      "volume": 0.17
+    },
+    {
+      "name": "thermos-pour",
+      "atFrame": 600,
+      "volume": 0.16
+    },
+    {
+      "name": "cloth",
+      "atFrame": 682,
+      "volume": 0.26
+    },
+    {
+      "name": "coin",
+      "atFrame": 741,
+      "volume": 0.26
+    },
+    {
+      "name": "drizzle-dusk-loop",
+      "atFrame": 793,
+      "volume": 0.05
+    },
+    {
+      "name": "rain",
+      "atFrame": 843,
+      "volume": 0.15
+    },
+    {
+      "name": "crack",
+      "atFrame": 880,
+      "volume": 0.26
+    },
+    {
+      "name": "pulse",
+      "atFrame": 974,
+      "volume": 0.25
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 1031,
+      "volume": 0.16
+    },
+    {
+      "name": "tick",
+      "atFrame": 1045,
+      "volume": 0.26
+    },
+    {
+      "name": "ding",
+      "atFrame": 1065,
+      "volume": 0.31
+    },
+    {
+      "name": "ward-morning-loop",
+      "atFrame": 1115,
+      "volume": 0.05
+    },
+    {
+      "name": "cloth",
+      "atFrame": 1171,
+      "volume": 0.25
+    },
+    {
+      "name": "ping",
+      "atFrame": 1199,
+      "volume": 0.25
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1252,
+      "volume": 0.17
+    },
+    {
+      "name": "golden-ward-loop",
+      "atFrame": 1264,
+      "volume": 0.05
+    },
+    {
+      "name": "clunk",
+      "atFrame": 1312,
+      "volume": 0.28
+    },
+    {
+      "name": "pop",
+      "atFrame": 1322,
+      "volume": 0.26
+    },
+    {
+      "name": "ping",
+      "atFrame": 1382,
+      "volume": 0.28
+    },
+    {
+      "name": "tap",
+      "atFrame": 1479,
+      "volume": 0.27
+    },
+    {
+      "name": "ding",
+      "atFrame": 1520,
+      "volume": 0.3
+    },
+    {
+      "name": "sparkle",
+      "atFrame": 1606,
+      "volume": 0.29
+    }
+  ]
+}
