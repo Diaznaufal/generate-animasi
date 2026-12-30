@@ -1,0 +1,141 @@
+{
+  "project": "lonceng-pagar-bidan-sri",
+  "preset": "faceless-2d-cutout",
+  "tokensPath": ".motion/style-tokens.json",
+  "assets": [
+    {
+      "id": "kit:Figure",
+      "source": "src/art/Kit.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.character.outline",
+        "color.character.skin",
+        "stroke.width.character",
+        "color.prop.bidanCoat",
+        "color.prop.bidanScarf",
+        "color.prop.darkTrousers",
+        "color.prop.sriHairGray",
+        "color.prop.villagerJacket",
+        "color.prop.motherShirt",
+        "color.prop.doctorCoat",
+        "color.prop.nurseShirt",
+        "color.prop.carpenterShirt"
+      ]
+    },
+    {
+      "id": "new:padlocked-village-fence",
+      "source": "src/scenes/S01HookPagarLonceng.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.woodDark",
+        "color.prop.padlockIron",
+        "color.prop.villageWall",
+        "color.prop.villageRoad",
+        "color.character.outline"
+      ]
+    },
+    {
+      "id": "new:brass-bell-rope-gate",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.woodWarm",
+        "color.prop.brassBell",
+        "color.prop.brassShine",
+        "color.prop.hempRope",
+        "color.prop.lampGlow",
+        "color.character.outline"
+      ]
+    },
+    {
+      "id": "new:wall-clock-0200",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.text.primary",
+        "color.surface.panel",
+        "color.accent.primary",
+        "color.prop.brassBell"
+      ]
+    },
+    {
+      "id": "new:leather-medical-bag",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.leatherBag",
+        "color.prop.leatherNew",
+        "color.prop.brassBell",
+        "color.character.outline"
+      ]
+    },
+    {
+      "id": "new:three-eggs-cassava-basket",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.basketWeave",
+        "color.prop.eggShell",
+        "color.prop.cassavaBrown",
+        "color.character.outline"
+      ]
+    },
+    {
+      "id": "new:medicine-bottles-shelf",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.medicineBottle",
+        "color.prop.cottonWhite",
+        "color.prop.woodWarm",
+        "color.character.outline"
+      ]
+    },
+    {
+      "id": "new:thin-cash-drawer-torn-bag",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.woodWarm",
+        "color.prop.woodDark",
+        "color.prop.banknoteMuted",
+        "color.prop.leatherBag",
+        "color.character.outline"
+      ]
+    },
+    {
+      "id": "new:time-leap-card-20y",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.surface.panel",
+        "color.accent.primary",
+        "color.text.primary",
+        "type.family.display"
+      ]
+    },
+    {
+      "id": "new:rusted-bell-old-porch",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.woodDark",
+        "color.prop.brassRust",
+        "color.prop.hempRope",
+        "color.character.outline"
+      ]
+    },
+    {
+      "id": "new:wood-planks-new-medical-bag",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.woodNew",
+        "color.prop.leatherNew",
+        "color.prop.brassBell",
+        "color.prop.brassShine",
+        "color.character.outline"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1199 @@
+{
+  "project": "Lonceng Pagar Bidan Sri — Tali Kuningan di Depan Rumah Ujung Desa",
+  "version": "1.0.0",
+  "channel": "negeri-dongeng",
+  "format": "kisah-hidup",
+  "staging": "stage-2d",
+  "composition": {
+    "id": "LoncengPagarBidanSri",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "totalDurationFrames": 1770
+  },
+  "cover": {
+    "badge": "NEGERI DONGENG",
+    "title": "Lonceng Pagar Bidan Sri"
+  },
+  "style": {
+    "selectionPath": ".motion/style-selection.yaml",
+    "directionPath": ".motion/style-direction.md",
+    "tokensPath": ".motion/style-tokens.json",
+    "motionPackage": "explorer-2-5d"
+  },
+  "requiredRemotionSkills": [
+    "remotion-best-practices",
+    "remotion-markup",
+    "remotion-captions",
+    "remotion-render"
+  ],
+  "audio": {
+    "narration": {
+      "file": "public/audio/narration.mp3",
+      "wordTimings": "public/audio/narration-words.json",
+      "manifest": ".motion/audio-manifest.json",
+      "durationSeconds": 58.17,
+      "durationFrames": 1746,
+      "startFrame": 0,
+      "volume": 1,
+      "engine": "edge-tts id-ID-ArdiNeural (rate +0%)",
+      "wordTimingMethod": "edge-tts-word-boundary"
+    },
+    "music": {
+      "file": "public/sfx/bed.mp3",
+      "volume": 0.2
+    },
+    "sfxDir": "public/sfx",
+    "sfxGenerator": "scripts/make-bed.py"
+  },
+  "captions": {
+    "maxWordsPerGroup": 2,
+    "mergeWordsUpToChars": 3,
+    "centerY": 1344,
+    "switchOn": "spoken word start",
+    "stripPunctuation": true,
+    "replacements": [
+      {
+        "words": [
+          "dua",
+          "puluh",
+          "tahun"
+        ],
+        "text": "20 tahun"
+      },
+      {
+        "words": [
+          "jam",
+          "dua"
+        ],
+        "text": "02.00"
+      },
+      {
+        "words": [
+          "tiga",
+          "telur"
+        ],
+        "text": "3 telur"
+      }
+    ]
+  },
+  "jokeBeats": [],
+  "texture": {
+    "kit": "motion-kit/cinema/Texture.tsx",
+    "paper": 0.4,
+    "line": 0.32,
+    "rough": false,
+    "surfaces": [
+      {
+        "target": "village-house-and-room-walls",
+        "layers": [
+          "plaster",
+          "stucco"
+        ]
+      },
+      {
+        "target": "village-road-and-room-floor",
+        "layers": [
+          "sand",
+          "stone",
+          "patches"
+        ]
+      },
+      {
+        "target": "fence-porch-door-and-desk-wood",
+        "layers": [
+          "wood",
+          "woodV"
+        ]
+      },
+      {
+        "target": "window-curtain-and-tablecloth",
+        "layers": [
+          "fabric"
+        ]
+      },
+      {
+        "target": "village-trees-shrubs-and-grass",
+        "layers": [
+          "leaf",
+          "grass",
+          "grass2"
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S01_Hook_PagarLonceng",
+      "startFrame": 0,
+      "durationInFrames": 371,
+      "wordsFrom": 3,
+      "componentPath": "src/scenes/S01HookPagarLonceng.tsx",
+      "beat": "Babak 1 — Kontras Pagar Bergembok vs Lonceng Bertali & Lompatan Waktu",
+      "archetypeId": "comparison",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:padlocked-village-fence",
+        "new:brass-bell-rope-gate",
+        "kit:Figure(bidan-sri)"
+      ],
+      "light": "warm",
+      "anchor": {
+        "x": 540,
+        "y": 850
+      },
+      "cameraPreset": "parallax-2-5d",
+      "objectMotionPresets": [
+        "puppet-sway",
+        "spring-pop",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 380,
+          "cy": 858,
+          "zoom": 1.14,
+          "ease": "glide"
+        },
+        {
+          "at": 73,
+          "cx": 405,
+          "cy": 845,
+          "zoom": 1.36,
+          "ease": "settle"
+        },
+        {
+          "at": 151,
+          "cx": 685,
+          "cy": 830,
+          "zoom": 1.32,
+          "ease": "settle"
+        },
+        {
+          "at": 183,
+          "cx": 650,
+          "cy": 815,
+          "zoom": 1.46,
+          "ease": "snap"
+        },
+        {
+          "at": 241,
+          "cx": 595,
+          "cy": 835,
+          "zoom": 1.36,
+          "ease": "glide"
+        },
+        {
+          "at": 313,
+          "cx": 540,
+          "cy": 855,
+          "zoom": 1,
+          "ease": "settle"
+        },
+        {
+          "at": 371,
+          "cx": 540,
+          "cy": 850,
+          "zoom": 1.02,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 14,
+        "reason": "Masuk dari pagar luar desa ke dalam ruang rumah Bidan Sri saat lonceng berdenting jam 02.00 malam."
+      },
+      "lighting": {
+        "mood": "night",
+        "lights": [
+          {
+            "x": 740,
+            "y": 540,
+            "radius": 280,
+            "color": "#FFE08A",
+            "kind": "glow",
+            "source": "warm yellow porch bulb above Bidan Sri wooden gate"
+          },
+          {
+            "x": 320,
+            "y": 600,
+            "radius": 230,
+            "color": "#7AA4D6",
+            "kind": "glow",
+            "source": "cool night village sky over padlocked neighbor fence"
+          }
+        ],
+        "rays": [
+          {
+            "x": 740,
+            "y": 540,
+            "angle": 128,
+            "length": 940,
+            "spread": 32,
+            "count": 4,
+            "color": "#FFE8B0",
+            "intensity": 0.36,
+            "source": "warm porch bulb light spilling onto brass bell and hemp rope"
+          }
+        ],
+        "beats": [
+          {
+            "at": 151,
+            "kind": "sweep",
+            "color": "#FFE3A0",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 3,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "sky",
+          "k": 40
+        },
+        {
+          "id": "far-hills-roofs",
+          "k": 5.5
+        },
+        {
+          "id": "mid-neighbor-fences",
+          "k": 2.2
+        },
+        {
+          "id": "bidan-house-gate",
+          "k": 1.25
+        },
+        {
+          "id": "actors",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.64
+        }
+      ],
+      "ambient": [
+        "night clouds drift slowly",
+        "hemp rope and brass bell sway gently",
+        "fence shrubs sway lightly",
+        "soft gleam on brass bell"
+      ],
+      "namedMoves": [
+        {
+          "move": "pull-back",
+          "at": 241,
+          "seconds": 2.4,
+          "beat": "membuka keseluruhan jalan desa malam dan rumah hangat Bidan Sri saat narasi melompat dua puluh tahun"
+        }
+      ]
+    },
+    {
+      "id": "S02_Rutinitas_MalamFajar",
+      "startFrame": 357,
+      "durationInFrames": 530,
+      "wordsFrom": 363,
+      "componentPath": "src/scenes/S02RutinitasMalamFajar.tsx",
+      "beat": "Babak 2 — Lonceng Jam 02.00 Hujan, Menolong Warga & Pulang Fajar",
+      "archetypeId": "split-screen",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:wall-clock-0200",
+        "new:leather-medical-bag",
+        "new:three-eggs-cassava-basket",
+        "new:medicine-bottles-shelf",
+        "kit:Figure(bidan-sri)"
+      ],
+      "light": "warm",
+      "anchor": {
+        "x": 540,
+        "y": 840
+      },
+      "cameraPreset": "slow-push-in",
+      "objectMotionPresets": [
+        "puppet-sway",
+        "spring-pop",
+        "staggered-cascade"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 520,
+          "cy": 850,
+          "zoom": 1.12,
+          "ease": "glide"
+        },
+        {
+          "at": 92,
+          "cx": 495,
+          "cy": 808,
+          "zoom": 1.36,
+          "ease": "settle"
+        },
+        {
+          "at": 151,
+          "cx": 560,
+          "cy": 818,
+          "zoom": 1.24,
+          "ease": "glide"
+        },
+        {
+          "at": 333,
+          "cx": 410,
+          "cy": 822,
+          "zoom": 1.22,
+          "ease": "whip"
+        },
+        {
+          "at": 393,
+          "cx": 420,
+          "cy": 832,
+          "zoom": 1.44,
+          "ease": "settle"
+        },
+        {
+          "at": 433,
+          "cx": 680,
+          "cy": 836,
+          "zoom": 1.26,
+          "ease": "settle"
+        },
+        {
+          "at": 457,
+          "cx": 605,
+          "cy": 838,
+          "zoom": 1.34,
+          "ease": "settle"
+        },
+        {
+          "at": 473,
+          "cx": 535,
+          "cy": 852,
+          "zoom": 1.08,
+          "ease": "settle"
+        },
+        {
+          "at": 530,
+          "cx": 540,
+          "cy": 855,
+          "zoom": 1.04,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 14,
+        "reason": "Peralihan dari fajar dingin di meja obat menuju malam hujan sunyi saat uang laci menipis dan tas kulit sobek."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "night"
+          },
+          {
+            "at": 153,
+            "mood": "aha"
+          },
+          {
+            "at": 337,
+            "mood": "cold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 520,
+            "y": 430,
+            "radius": 280,
+            "color": "#FFE099",
+            "kind": "glow",
+            "source": "warm porch and front-room bulb at 02.00 rain call"
+          },
+          {
+            "x": 430,
+            "y": 620,
+            "radius": 240,
+            "color": "#FFD76A",
+            "kind": "glow",
+            "source": "soft dawn glow at villager doorway with three eggs basket",
+            "on": [
+              190,
+              440
+            ]
+          }
+        ],
+        "rays": [
+          {
+            "x": 260,
+            "y": 520,
+            "angle": 34,
+            "length": 940,
+            "spread": 34,
+            "count": 4,
+            "color": "#D6E8F8",
+            "intensity": 0.34,
+            "source": "night rain sheen and cool dawn rays entering open door"
+          }
+        ],
+        "beats": [
+          {
+            "at": 153,
+            "kind": "pulse",
+            "color": "#FFE296",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 3,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "outside-sky",
+          "k": 40
+        },
+        {
+          "id": "outside-gate-trees",
+          "k": 3.5
+        },
+        {
+          "id": "interior-wall-shelf",
+          "k": 1.25
+        },
+        {
+          "id": "actors-routine",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.62
+        }
+      ],
+      "ambient": [
+        "slanted night rain streaks outside doorway",
+        "wall clock 02.00 ticks",
+        "brass bell rings and ripples",
+        "window curtain sways gently"
+      ],
+      "namedMoves": [
+        {
+          "move": "truck",
+          "at": 393,
+          "seconds": 1.33,
+          "beat": "kamera menyamping dari keranjang tiga telur dan singkong ke meja botol obat yang dibeli sendiri"
+        }
+      ]
+    },
+    {
+      "id": "S03_Keraguan_LaciJendela",
+      "startFrame": 873,
+      "durationInFrames": 278,
+      "wordsFrom": 879,
+      "componentPath": "src/scenes/S03KeraguanLaciJendela.tsx",
+      "beat": "Babak 3 — Uang Laci Tipis, Tas Kulit Sobek & Tali Lonceng di Jendela Hujan",
+      "archetypeId": "close-up-detail",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:thin-cash-drawer-torn-bag",
+        "kit:Figure(bidan-sri)"
+      ],
+      "light": "night",
+      "anchor": {
+        "x": 540,
+        "y": 830
+      },
+      "cameraPreset": "focus-dive",
+      "objectMotionPresets": [
+        "puppet-sway",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 540,
+          "cy": 790,
+          "zoom": 1.06,
+          "ease": "glide",
+          "lens": 1,
+          "roll": 0
+        },
+        {
+          "at": 95,
+          "cx": 540,
+          "cy": 825,
+          "zoom": 1.28,
+          "ease": "glide",
+          "lens": 1,
+          "roll": -1
+        },
+        {
+          "at": 164,
+          "cx": 515,
+          "cy": 840,
+          "zoom": 1.36,
+          "ease": "settle",
+          "lens": 1,
+          "roll": -2
+        },
+        {
+          "at": 204,
+          "cx": 515,
+          "cy": 840,
+          "zoom": 1.36,
+          "ease": "glide",
+          "lens": 1.44,
+          "roll": -3
+        },
+        {
+          "at": 218,
+          "cx": 548,
+          "cy": 846,
+          "zoom": 1.22,
+          "ease": "settle",
+          "lens": 1.2,
+          "roll": 0
+        },
+        {
+          "at": 278,
+          "cx": 540,
+          "cy": 846,
+          "zoom": 1.26,
+          "ease": "glide",
+          "lens": 1.18,
+          "roll": 0
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "iris",
+        "origin": [
+          0.5,
+          0.52
+        ],
+        "durationInFrames": 18,
+        "move": "lingkaran menutup tepat pada tali lonceng basah di balik jendela lalu membuka ke lompatan 20 tahun"
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "night"
+          },
+          {
+            "at": 196,
+            "mood": "tension"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 420,
+            "radius": 220,
+            "color": "#E6B87A",
+            "kind": "glow",
+            "flicker": 0.08,
+            "source": "dim yellow desk lamp over thin cash drawer and torn leather bag"
+          },
+          {
+            "x": 290,
+            "y": 610,
+            "radius": 250,
+            "color": "#7AA4D6",
+            "kind": "glow",
+            "source": "cold blue rain night light through study window"
+          }
+        ],
+        "rays": [
+          {
+            "x": 290,
+            "y": 580,
+            "angle": 34,
+            "length": 920,
+            "spread": 26,
+            "count": 3,
+            "color": "#8FB6E0",
+            "intensity": 0.28,
+            "source": "cold night rain glow entering study window"
+          }
+        ],
+        "beats": [
+          {
+            "at": 196,
+            "kind": "pulse",
+            "color": "#8FB6E0",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 5,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "outside-sky",
+          "k": 40
+        },
+        {
+          "id": "outside-gate-trees",
+          "k": 3.5
+        },
+        {
+          "id": "interior-wall-shelf",
+          "k": 1.25
+        },
+        {
+          "id": "actors-interior",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.62
+        }
+      ],
+      "ambient": [
+        "rain streaks trickle down glass window",
+        "dust motes float in dim lamp cone",
+        "desk lamp subtly flickers"
+      ],
+      "namedMoves": [
+        {
+          "move": "dolly-zoom",
+          "at": 164,
+          "seconds": 1.33,
+          "beat": "Bidan Sri tetap ukuran sementara jendela hujan dan tali lonceng di belakang membesar menekan"
+        }
+      ]
+    },
+    {
+      "id": "S04_Lompatan_TerasTua",
+      "startFrame": 1133,
+      "durationInFrames": 216,
+      "wordsFrom": 1139,
+      "componentPath": "src/scenes/S04LompatanTerasTua.tsx",
+      "beat": "Babak 4 — Lompatan Waktu 20 Tahun & Lonceng Berkarat di Teras Tua",
+      "archetypeId": "cutaway",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:time-leap-card-20y",
+        "new:rusted-bell-old-porch",
+        "kit:Figure(bidan-sri-old)"
+      ],
+      "light": "night",
+      "anchor": {
+        "x": 540,
+        "y": 820
+      },
+      "cameraPreset": "parallax-2-5d",
+      "objectMotionPresets": [
+        "spring-pop",
+        "pulse-ripple",
+        "puppet-sway"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 540,
+          "cy": 675,
+          "zoom": 1.1,
+          "ease": "snap"
+        },
+        {
+          "at": 31,
+          "cx": 540,
+          "cy": 685,
+          "zoom": 1.24,
+          "ease": "settle"
+        },
+        {
+          "at": 92,
+          "cx": 505,
+          "cy": 695,
+          "zoom": 1.18,
+          "ease": "glide"
+        },
+        {
+          "at": 176,
+          "cx": 540,
+          "cy": 900,
+          "zoom": 1.32,
+          "ease": "settle"
+        },
+        {
+          "at": 216,
+          "cx": 540,
+          "cy": 895,
+          "zoom": 1.28,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "light-leak",
+        "move": "sapuan cahaya pagi keemasan membawa teras tua yang sunyi menuju pagi ramai penuh suara lonceng"
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "cold"
+          },
+          {
+            "at": 129,
+            "mood": "night"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 520,
+            "radius": 240,
+            "color": "#D6C49A",
+            "kind": "glow",
+            "source": "soft dim indoor glow behind aging wooden porch window"
+          },
+          {
+            "x": 240,
+            "y": 740,
+            "radius": 220,
+            "color": "#7CA9DB",
+            "kind": "glow",
+            "source": "cool dusk sky over rusted gate bell"
+          }
+        ],
+        "rays": [
+          {
+            "x": 240,
+            "y": 720,
+            "angle": 30,
+            "length": 880,
+            "spread": 24,
+            "count": 3,
+            "color": "#9CC4EB",
+            "intensity": 0.26,
+            "source": "cool dusk light across weathered porch"
+          }
+        ],
+        "beats": [
+          {
+            "at": 139,
+            "kind": "flash",
+            "color": "#B8DBFF",
+            "length": 12
+          }
+        ]
+      },
+      "drift": 4,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "outside-sky",
+          "k": 40
+        },
+        {
+          "id": "far-hills-roofs",
+          "k": 5.5
+        },
+        {
+          "id": "porch-cutaway-wall",
+          "k": 1.25
+        },
+        {
+          "id": "actors-aged-porch",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.64
+        }
+      ],
+      "ambient": [
+        "window curtain sways in evening air",
+        "dust floats over quiet wooden porch",
+        "dry leaf drifts past old gate"
+      ],
+      "namedMoves": [
+        {
+          "move": "crane",
+          "at": 92,
+          "seconds": 2.8,
+          "beat": "kamera turun vertikal dari kartu 20 tahun menuju Bidan Sri tua dan lonceng berkarat di teras"
+        }
+      ]
+    },
+    {
+      "id": "S05_Payoff_LoncengBaru",
+      "startFrame": 1349,
+      "durationInFrames": 421,
+      "wordsFrom": 1355,
+      "componentPath": "src/scenes/S05PayoffLoncengBaru.tsx",
+      "beat": "Babak 5 — Lonceng Berdenting Pagi, Papan Kayu & Tas Baru, Lonceng Kuningan Baru",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:wood-planks-new-medical-bag",
+        "new:brass-bell-rope-gate",
+        "kit:Figure(bidan-sri-old)"
+      ],
+      "light": "gold",
+      "anchor": {
+        "x": 540,
+        "y": 850
+      },
+      "cameraPreset": "parallax-2-5d",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "puppet-sway",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 470,
+          "cy": 845,
+          "zoom": 1.18,
+          "ease": "glide"
+        },
+        {
+          "at": 71,
+          "cx": 520,
+          "cy": 822,
+          "zoom": 1.4,
+          "ease": "settle"
+        },
+        {
+          "at": 175,
+          "cx": 620,
+          "cy": 830,
+          "zoom": 1.26,
+          "ease": "settle"
+        },
+        {
+          "at": 207,
+          "cx": 555,
+          "cy": 828,
+          "zoom": 1.36,
+          "ease": "settle"
+        },
+        {
+          "at": 258,
+          "cx": 550,
+          "cy": 845,
+          "zoom": 1.24,
+          "ease": "glide"
+        },
+        {
+          "at": 344,
+          "cx": 540,
+          "cy": 855,
+          "zoom": 1,
+          "ease": "settle"
+        },
+        {
+          "at": 421,
+          "cx": 540,
+          "cy": 855,
+          "zoom": 0.99,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          },
+          {
+            "at": 260,
+            "mood": "gold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 240,
+            "y": 470,
+            "radius": 380,
+            "color": "#FFDD8A",
+            "kind": "glow",
+            "source": "golden morning sun pouring over village hill and road"
+          },
+          {
+            "x": 540,
+            "y": 740,
+            "radius": 280,
+            "color": "#FFF2C8",
+            "kind": "glow",
+            "source": "warm golden highlight on new brass bell and renewed porch",
+            "on": [
+              32,
+              380
+            ]
+          }
+        ],
+        "rays": [
+          {
+            "x": 240,
+            "y": 470,
+            "angle": 28,
+            "length": 1360,
+            "spread": 38,
+            "count": 6,
+            "color": "#FFDD8A",
+            "intensity": 0.42,
+            "source": "golden morning sun sweeping across new porch planks and brass bell"
+          }
+        ],
+        "beats": [
+          {
+            "at": 56,
+            "kind": "sweep",
+            "color": "#FFEAB0",
+            "length": 18
+          },
+          {
+            "at": 260,
+            "kind": "pulse",
+            "color": "#FFDD8A",
+            "length": 20
+          }
+        ]
+      },
+      "drift": 3,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "outside-sky",
+          "k": 40
+        },
+        {
+          "id": "far-hills-roofs",
+          "k": 5.5
+        },
+        {
+          "id": "outside-road-crowd",
+          "k": 2.2
+        },
+        {
+          "id": "bidan-renewed-porch",
+          "k": 1.25
+        },
+        {
+          "id": "actors-payoff",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.64
+        }
+      ],
+      "ambient": [
+        "golden morning dust sparkles across yard",
+        "morning birds cross far sky",
+        "village shrubs sway gently",
+        "bright gleam on new brass bell"
+      ],
+      "namedMoves": [
+        {
+          "move": "land",
+          "at": 258,
+          "seconds": 2.87,
+          "beat": "mendarat lebar membuka seluruh halaman terang keemasan dengan lonceng kuningan baru di pagarnya"
+        }
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "name": "night-village-loop",
+      "atFrame": 8,
+      "volume": 0.05
+    },
+    {
+      "name": "clunk",
+      "atFrame": 51,
+      "volume": 0.27
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 111,
+      "volume": 0.15
+    },
+    {
+      "name": "pop",
+      "atFrame": 149,
+      "volume": 0.26
+    },
+    {
+      "name": "brass-bell",
+      "atFrame": 160,
+      "volume": 0.3
+    },
+    {
+      "name": "ping",
+      "atFrame": 220,
+      "volume": 0.26
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 284,
+      "volume": 0.15
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 359,
+      "volume": 0.15
+    },
+    {
+      "name": "night-rain-loop",
+      "atFrame": 367,
+      "volume": 0.06
+    },
+    {
+      "name": "brass-bell",
+      "atFrame": 378,
+      "volume": 0.33
+    },
+    {
+      "name": "tick",
+      "atFrame": 390,
+      "volume": 0.26
+    },
+    {
+      "name": "cloth",
+      "atFrame": 447,
+      "volume": 0.25
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 690,
+      "volume": 0.17
+    },
+    {
+      "name": "tap",
+      "atFrame": 743,
+      "volume": 0.27
+    },
+    {
+      "name": "slide",
+      "atFrame": 764,
+      "volume": 0.16
+    },
+    {
+      "name": "clunk",
+      "atFrame": 803,
+      "volume": 0.27
+    },
+    {
+      "name": "rain-window-loop",
+      "atFrame": 879,
+      "volume": 0.05
+    },
+    {
+      "name": "slide",
+      "atFrame": 922,
+      "volume": 0.16
+    },
+    {
+      "name": "cloth",
+      "atFrame": 966,
+      "volume": 0.25
+    },
+    {
+      "name": "pulse",
+      "atFrame": 1069,
+      "volume": 0.25
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 1127,
+      "volume": 0.16
+    },
+    {
+      "name": "tick",
+      "atFrame": 1141,
+      "volume": 0.26
+    },
+    {
+      "name": "ding",
+      "atFrame": 1158,
+      "volume": 0.31
+    },
+    {
+      "name": "quiet-dusk-loop",
+      "atFrame": 1208,
+      "volume": 0.04
+    },
+    {
+      "name": "porch-creak",
+      "atFrame": 1268,
+      "volume": 0.16
+    },
+    {
+      "name": "tap",
+      "atFrame": 1303,
+      "volume": 0.25
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1351,
+      "volume": 0.17
+    },
+    {
+      "name": "morning-village-loop",
+      "atFrame": 1363,
+      "volume": 0.05
+    },
+    {
+      "name": "brass-bell",
+      "atFrame": 1403,
+      "volume": 0.32
+    },
+    {
+      "name": "footsteps-crowd",
+      "atFrame": 1453,
+      "volume": 0.16
+    },
+    {
+      "name": "knock",
+      "atFrame": 1520,
+      "volume": 0.29
+    },
+    {
+      "name": "pop",
+      "atFrame": 1546,
+      "volume": 0.28
+    },
+    {
+      "name": "brass-bell",
+      "atFrame": 1607,
+      "volume": 0.33
+    },
+    {
+      "name": "sparkle",
+      "atFrame": 1689,
+      "volume": 0.28
+    }
+  ]
+}
