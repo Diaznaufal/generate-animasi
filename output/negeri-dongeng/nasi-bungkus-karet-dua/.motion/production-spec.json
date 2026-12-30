@@ -1,0 +1,1220 @@
+{
+  "project": "Nasi Bungkus Karet Dua — Porsi Rahasia di Meja Warung Bu Marni",
+  "version": "1.0.0",
+  "channel": "negeri-dongeng",
+  "format": "kisah-hidup",
+  "staging": "stage-2d",
+  "composition": {
+    "id": "NasiBungkusKaretDua",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "totalDurationFrames": 1718
+  },
+  "cover": {
+    "badge": "NEGERI DONGENG",
+    "title": "Nasi Bungkus Karet Dua"
+  },
+  "style": {
+    "selectionPath": ".motion/style-selection.yaml",
+    "directionPath": ".motion/style-direction.md",
+    "tokensPath": ".motion/style-tokens.json",
+    "motionPackage": "explorer-2-5d"
+  },
+  "requiredRemotionSkills": [
+    "remotion-best-practices",
+    "remotion-markup",
+    "remotion-captions",
+    "remotion-render"
+  ],
+  "audio": {
+    "narration": {
+      "file": "public/audio/narration.mp3",
+      "wordTimings": "public/audio/narration-words.json",
+      "manifest": ".motion/audio-manifest.json",
+      "durationSeconds": 56.444,
+      "durationFrames": 1694,
+      "startFrame": 0,
+      "volume": 1,
+      "engine": "edge-tts id-ID-ArdiNeural (rate +0%)",
+      "wordTimingMethod": "edge-tts-word-boundary"
+    },
+    "music": {
+      "file": "public/sfx/bed.mp3",
+      "volume": 0.2
+    },
+    "sfxDir": "public/sfx",
+    "sfxGenerator": "scripts/make-bed.py"
+  },
+  "captions": {
+    "maxWordsPerGroup": 2,
+    "mergeWordsUpToChars": 3,
+    "centerY": 1344,
+    "switchOn": "spoken word start",
+    "stripPunctuation": true,
+    "replacements": [
+      {
+        "words": [
+          "lima",
+          "belas",
+          "tahun"
+        ],
+        "text": "15 tahun"
+      },
+      {
+        "words": [
+          "jam",
+          "empat"
+        ],
+        "text": "04.00"
+      },
+      {
+        "words": [
+          "dua",
+          "karet"
+        ],
+        "text": "2 karet"
+      },
+      {
+        "words": [
+          "lima",
+          "bungkus"
+        ],
+        "text": "5 bungkus"
+      },
+      {
+        "words": [
+          "tinggal",
+          "dua"
+        ],
+        "text": "tinggal 2"
+      }
+    ]
+  },
+  "jokeBeats": [],
+  "texture": {
+    "kit": "motion-kit/cinema/Texture.tsx",
+    "paper": 0.4,
+    "line": 0.32,
+    "rough": false,
+    "surfaces": [
+      {
+        "target": "warung-and-kitchen-walls",
+        "layers": [
+          "plaster",
+          "stucco"
+        ]
+      },
+      {
+        "target": "alley-and-kitchen-floor",
+        "layers": [
+          "stone",
+          "patches",
+          "sand"
+        ]
+      },
+      {
+        "target": "counter-door-and-bench-wood",
+        "layers": [
+          "wood",
+          "woodV"
+        ]
+      },
+      {
+        "target": "curtain-rag-and-rice-sacks",
+        "layers": [
+          "fabric"
+        ]
+      },
+      {
+        "target": "alley-pots-and-grass",
+        "layers": [
+          "leaf",
+          "grass",
+          "grass2"
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S01_Hook_DuaTumpukan",
+      "startFrame": 0,
+      "durationInFrames": 375,
+      "wordsFrom": 3,
+      "componentPath": "src/scenes/S01HookDuaTumpukan.tsx",
+      "beat": "Babak 1 — Kontras Dua Tumpukan Nasi Bungkus & Lompatan Waktu",
+      "archetypeId": "comparison",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:wooden-warung-counter",
+        "new:nasi-bungkus-yellow-stack",
+        "new:nasi-bungkus-double-red-egg",
+        "kit:Figure(bu-marni)"
+      ],
+      "light": "warm",
+      "anchor": {
+        "x": 540,
+        "y": 850
+      },
+      "cameraPreset": "parallax-2-5d",
+      "objectMotionPresets": [
+        "puppet-sway",
+        "spring-pop",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 380,
+          "cy": 858,
+          "zoom": 1.2,
+          "ease": "glide"
+        },
+        {
+          "at": 123,
+          "cx": 405,
+          "cy": 845,
+          "zoom": 1.36,
+          "ease": "settle"
+        },
+        {
+          "at": 173,
+          "cx": 685,
+          "cy": 835,
+          "zoom": 1.32,
+          "ease": "settle"
+        },
+        {
+          "at": 195,
+          "cx": 650,
+          "cy": 815,
+          "zoom": 1.46,
+          "ease": "snap"
+        },
+        {
+          "at": 254,
+          "cx": 605,
+          "cy": 835,
+          "zoom": 1.36,
+          "ease": "glide"
+        },
+        {
+          "at": 321,
+          "cx": 540,
+          "cy": 855,
+          "zoom": 1,
+          "ease": "settle"
+        },
+        {
+          "at": 375,
+          "cx": 540,
+          "cy": 850,
+          "zoom": 1.02,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 14,
+        "reason": "Berpindah dari meja depan warung subuh ke dapur belakang saat Bu Marni menanak nasi jam 04.00."
+      },
+      "lighting": {
+        "mood": "day",
+        "lights": [
+          {
+            "x": 740,
+            "y": 540,
+            "radius": 260,
+            "color": "#FFD98A",
+            "kind": "glow",
+            "source": "warm yellow bulb under Bu Marni wooden warung eaves"
+          },
+          {
+            "x": 330,
+            "y": 580,
+            "radius": 240,
+            "color": "#C8E0E8",
+            "kind": "glow",
+            "source": "soft dawn sky light across left counter pile"
+          }
+        ],
+        "rays": [
+          {
+            "x": 740,
+            "y": 540,
+            "angle": 128,
+            "length": 940,
+            "spread": 32,
+            "count": 4,
+            "color": "#FFE8B0",
+            "intensity": 0.34,
+            "source": "early morning sun across warung nasi bungkus counter"
+          }
+        ],
+        "beats": [
+          {
+            "at": 173,
+            "kind": "sweep",
+            "color": "#FFE3A0",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 3,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "sky",
+          "k": 40
+        },
+        {
+          "id": "far-kampung-roofs",
+          "k": 5.5
+        },
+        {
+          "id": "mid-alley-stalls",
+          "k": 2.2
+        },
+        {
+          "id": "warung-facade-counter",
+          "k": 1.25
+        },
+        {
+          "id": "actors",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.64
+        }
+      ],
+      "ambient": [
+        "dawn clouds drift slowly",
+        "soft steam rises from warm rice",
+        "door curtain sways lightly",
+        "alley pot leaves sway"
+      ],
+      "namedMoves": [
+        {
+          "move": "pull-back",
+          "at": 254,
+          "seconds": 2.23,
+          "beat": "membuka keseluruhan depan warung kayu hangat di gang saat narasi melompat lima belas tahun"
+        }
+      ]
+    },
+    {
+      "id": "S02_Rutinitas_SubuhMeja",
+      "startFrame": 361,
+      "durationInFrames": 493,
+      "wordsFrom": 367,
+      "componentPath": "src/scenes/S02RutinitasSubuhMeja.tsx",
+      "beat": "Babak 2 — Subuh Jam 04.00, Lima Bungkus Khusus & Menggeser ke Perantau",
+      "archetypeId": "split-screen",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:kitchen-wall-clock-0400",
+        "new:steaming-rice-pot",
+        "new:nasi-bungkus-double-red-egg",
+        "new:coin-counting-drawer",
+        "kit:Figure(bu-marni)"
+      ],
+      "light": "warm",
+      "anchor": {
+        "x": 540,
+        "y": 840
+      },
+      "cameraPreset": "slow-push-in",
+      "objectMotionPresets": [
+        "puppet-sway",
+        "spring-pop",
+        "staggered-cascade"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 520,
+          "cy": 850,
+          "zoom": 1.14,
+          "ease": "glide"
+        },
+        {
+          "at": 63,
+          "cx": 495,
+          "cy": 808,
+          "zoom": 1.36,
+          "ease": "settle"
+        },
+        {
+          "at": 114,
+          "cx": 560,
+          "cy": 818,
+          "zoom": 1.24,
+          "ease": "glide"
+        },
+        {
+          "at": 159,
+          "cx": 410,
+          "cy": 822,
+          "zoom": 1.28,
+          "ease": "whip"
+        },
+        {
+          "at": 192,
+          "cx": 425,
+          "cy": 832,
+          "zoom": 1.32,
+          "ease": "glide"
+        },
+        {
+          "at": 286,
+          "cx": 415,
+          "cy": 832,
+          "zoom": 1.38,
+          "ease": "settle"
+        },
+        {
+          "at": 363,
+          "cx": 680,
+          "cy": 836,
+          "zoom": 1.26,
+          "ease": "settle"
+        },
+        {
+          "at": 411,
+          "cx": 605,
+          "cy": 835,
+          "zoom": 1.34,
+          "ease": "settle"
+        },
+        {
+          "at": 437,
+          "cx": 535,
+          "cy": 852,
+          "zoom": 1.08,
+          "ease": "settle"
+        },
+        {
+          "at": 493,
+          "cx": 540,
+          "cy": 855,
+          "zoom": 1.04,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 14,
+        "reason": "Peralihan waktu dari siang meredup di meja warung menuju malam sunyi di dapur saat harga beras naik."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          },
+          {
+            "at": 290,
+            "mood": "aha"
+          },
+          {
+            "at": 365,
+            "mood": "cold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 520,
+            "y": 430,
+            "radius": 280,
+            "color": "#FFE099",
+            "kind": "glow",
+            "source": "warm 04.00 kitchen bulb above steaming rice pot"
+          },
+          {
+            "x": 430,
+            "y": 620,
+            "radius": 240,
+            "color": "#FFD76A",
+            "kind": "glow",
+            "source": "warm counter glow as double red band packet slides to migrant",
+            "on": [
+              150,
+              410
+            ]
+          }
+        ],
+        "rays": [
+          {
+            "x": 260,
+            "y": 520,
+            "angle": 34,
+            "length": 940,
+            "spread": 34,
+            "count": 4,
+            "color": "#FFE8B0",
+            "intensity": 0.34,
+            "source": "early light streaming through kitchen and warung window"
+          }
+        ],
+        "beats": [
+          {
+            "at": 290,
+            "kind": "pulse",
+            "color": "#FFE296",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 3,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "outside-sky",
+          "k": 40
+        },
+        {
+          "id": "outside-alley",
+          "k": 3.5
+        },
+        {
+          "id": "kitchen-and-warung-wall",
+          "k": 1.25
+        },
+        {
+          "id": "actors-routine",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.62
+        }
+      ],
+      "ambient": [
+        "steaming wisps rise from aluminum rice pot",
+        "wall clock 04.00 ticks",
+        "kitchen curtain sways gently",
+        "coins glint subtly on palm"
+      ],
+      "namedMoves": [
+        {
+          "move": "truck",
+          "at": 286,
+          "seconds": 2.57,
+          "beat": "kamera menyamping dari tangan perantau ke laci uang kayu tipis dan pedagang sebelah yang heran"
+        }
+      ]
+    },
+    {
+      "id": "S03_Keraguan_DapurRedup",
+      "startFrame": 840,
+      "durationInFrames": 274,
+      "wordsFrom": 846,
+      "componentPath": "src/scenes/S03KeraguanDapurRedup.tsx",
+      "beat": "Babak 3 — Harga Beras Naik, Sisa Dua Telur & Karet Merah di Dapur Redup",
+      "archetypeId": "close-up-detail",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:price-note-egg-basket-two",
+        "kit:Figure(bu-marni)"
+      ],
+      "light": "night",
+      "anchor": {
+        "x": 540,
+        "y": 830
+      },
+      "cameraPreset": "focus-dive",
+      "objectMotionPresets": [
+        "puppet-sway",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 540,
+          "cy": 790,
+          "zoom": 1.08,
+          "ease": "glide",
+          "lens": 1,
+          "roll": 0
+        },
+        {
+          "at": 92,
+          "cx": 540,
+          "cy": 825,
+          "zoom": 1.26,
+          "ease": "glide",
+          "lens": 1,
+          "roll": -1
+        },
+        {
+          "at": 151,
+          "cx": 515,
+          "cy": 840,
+          "zoom": 1.36,
+          "ease": "settle",
+          "lens": 1,
+          "roll": -2
+        },
+        {
+          "at": 195,
+          "cx": 515,
+          "cy": 840,
+          "zoom": 1.36,
+          "ease": "glide",
+          "lens": 1.44,
+          "roll": -3
+        },
+        {
+          "at": 206,
+          "cx": 548,
+          "cy": 846,
+          "zoom": 1.22,
+          "ease": "settle",
+          "lens": 1.2,
+          "roll": 0
+        },
+        {
+          "at": 274,
+          "cx": 540,
+          "cy": 846,
+          "zoom": 1.26,
+          "ease": "glide",
+          "lens": 1.18,
+          "roll": 0
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "iris",
+        "origin": [
+          0.5,
+          0.56
+        ],
+        "durationInFrames": 18,
+        "move": "lingkaran menutup tepat pada dua karet merah di genggaman Bu Marni lalu membuka ke lompatan 15 tahun"
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "night"
+          },
+          {
+            "at": 193,
+            "mood": "tension"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 420,
+            "radius": 220,
+            "color": "#E6B87A",
+            "kind": "glow",
+            "flicker": 0.08,
+            "source": "dim yellow kitchen bulb over egg basket and red rubber bands"
+          },
+          {
+            "x": 290,
+            "y": 610,
+            "radius": 250,
+            "color": "#7AA4D6",
+            "kind": "glow",
+            "source": "cold blue night air through kitchen window"
+          }
+        ],
+        "rays": [
+          {
+            "x": 290,
+            "y": 580,
+            "angle": 34,
+            "length": 920,
+            "spread": 26,
+            "count": 3,
+            "color": "#8FB6E0",
+            "intensity": 0.28,
+            "source": "cold night moonlight entering kitchen window"
+          }
+        ],
+        "beats": [
+          {
+            "at": 193,
+            "kind": "pulse",
+            "color": "#8FB6E0",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 5,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "outside-sky",
+          "k": 40
+        },
+        {
+          "id": "outside-alley-wall",
+          "k": 3.5
+        },
+        {
+          "id": "kitchen-wall-shelf",
+          "k": 1.25
+        },
+        {
+          "id": "actors-kitchen",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.62
+        }
+      ],
+      "ambient": [
+        "dust motes float in dim bulb cone",
+        "kitchen bulb subtly flickers",
+        "curtain barely moves in still night air"
+      ],
+      "namedMoves": [
+        {
+          "move": "dolly-zoom",
+          "at": 151,
+          "seconds": 1.47,
+          "beat": "Bu Marni dan dua karet merah tetap ukuran sementara jendela malam dapur membesar menekan"
+        }
+      ]
+    },
+    {
+      "id": "S04_Lompatan_PintuWarung",
+      "startFrame": 1096,
+      "durationInFrames": 207,
+      "wordsFrom": 1102,
+      "componentPath": "src/scenes/S04LompatanPintuWarung.tsx",
+      "beat": "Babak 4 — Lompatan Waktu 15 Tahun & Menutup Pintu Kayu Warung",
+      "archetypeId": "cutaway",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:time-leap-card-15y",
+        "kit:Figure(bu-marni-old)"
+      ],
+      "light": "night",
+      "anchor": {
+        "x": 540,
+        "y": 820
+      },
+      "cameraPreset": "parallax-2-5d",
+      "objectMotionPresets": [
+        "spring-pop",
+        "pulse-ripple",
+        "puppet-sway"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 540,
+          "cy": 675,
+          "zoom": 1.1,
+          "ease": "snap"
+        },
+        {
+          "at": 34,
+          "cx": 540,
+          "cy": 685,
+          "zoom": 1.24,
+          "ease": "settle"
+        },
+        {
+          "at": 93,
+          "cx": 505,
+          "cy": 695,
+          "zoom": 1.18,
+          "ease": "glide"
+        },
+        {
+          "at": 162,
+          "cx": 540,
+          "cy": 900,
+          "zoom": 1.32,
+          "ease": "settle"
+        },
+        {
+          "at": 207,
+          "cx": 540,
+          "cy": 895,
+          "zoom": 1.28,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "light-leak",
+        "move": "sapuan cahaya pagi keemasan membawa pintu warung yang hampir tertutup menuju pagi ramai"
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "cold"
+          },
+          {
+            "at": 133,
+            "mood": "night"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 520,
+            "radius": 240,
+            "color": "#D6C49A",
+            "kind": "glow",
+            "source": "soft fading bulb glow inside wooden warung doorway"
+          },
+          {
+            "x": 240,
+            "y": 740,
+            "radius": 220,
+            "color": "#7CA9DB",
+            "kind": "glow",
+            "source": "cool dusk alley sky outside closing door"
+          }
+        ],
+        "rays": [
+          {
+            "x": 240,
+            "y": 720,
+            "angle": 30,
+            "length": 880,
+            "spread": 24,
+            "count": 3,
+            "color": "#9CC4EB",
+            "intensity": 0.26,
+            "source": "dusk light across empty warung counter"
+          }
+        ],
+        "beats": [
+          {
+            "at": 143,
+            "kind": "flash",
+            "color": "#B8DBFF",
+            "length": 12
+          }
+        ]
+      },
+      "drift": 4,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "outside-sky",
+          "k": 40
+        },
+        {
+          "id": "far-kampung-roofs",
+          "k": 5.5
+        },
+        {
+          "id": "warung-cutaway-wall",
+          "k": 1.25
+        },
+        {
+          "id": "actors-aged-warung",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.64
+        }
+      ],
+      "ambient": [
+        "window curtain sways in evening air",
+        "dust floats over empty counter",
+        "aged hand trembles gently on wooden door"
+      ],
+      "namedMoves": [
+        {
+          "move": "crane",
+          "at": 93,
+          "seconds": 2.3,
+          "beat": "kamera turun vertikal dari kartu 15 tahun menuju Bu Marni berambut putih menutup pintu kayunya"
+        }
+      ]
+    },
+    {
+      "id": "S05_Payoff_EtalaseBaru",
+      "startFrame": 1303,
+      "durationInFrames": 415,
+      "wordsFrom": 1309,
+      "componentPath": "src/scenes/S05PayoffEtalaseBaru.tsx",
+      "beat": "Babak 5 — Depan Warung Ramai, Etalase Baru, Karung Beras & Dua Karet Merah",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:glass-display-case-rice-sacks",
+        "new:nasi-bungkus-double-red-egg",
+        "kit:Figure(bu-marni-old)"
+      ],
+      "light": "gold",
+      "anchor": {
+        "x": 540,
+        "y": 850
+      },
+      "cameraPreset": "parallax-2-5d",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "puppet-sway",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 470,
+          "cy": 845,
+          "zoom": 1.22,
+          "ease": "glide"
+        },
+        {
+          "at": 71,
+          "cx": 520,
+          "cy": 822,
+          "zoom": 1.4,
+          "ease": "settle"
+        },
+        {
+          "at": 169,
+          "cx": 620,
+          "cy": 830,
+          "zoom": 1.26,
+          "ease": "settle"
+        },
+        {
+          "at": 205,
+          "cx": 555,
+          "cy": 828,
+          "zoom": 1.36,
+          "ease": "settle"
+        },
+        {
+          "at": 257,
+          "cx": 550,
+          "cy": 845,
+          "zoom": 1.24,
+          "ease": "glide"
+        },
+        {
+          "at": 294,
+          "cx": 540,
+          "cy": 855,
+          "zoom": 1,
+          "ease": "settle"
+        },
+        {
+          "at": 415,
+          "cx": 540,
+          "cy": 855,
+          "zoom": 0.99,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          },
+          {
+            "at": 259,
+            "mood": "gold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 240,
+            "y": 470,
+            "radius": 380,
+            "color": "#FFDD8A",
+            "kind": "glow",
+            "source": "golden morning sun pouring down the kampung alley"
+          },
+          {
+            "x": 540,
+            "y": 740,
+            "radius": 280,
+            "color": "#FFF2C8",
+            "kind": "glow",
+            "source": "warm golden highlight on new glass display case and two red bands",
+            "on": [
+              32,
+              380
+            ]
+          }
+        ],
+        "rays": [
+          {
+            "x": 240,
+            "y": 470,
+            "angle": 28,
+            "length": 1360,
+            "spread": 38,
+            "count": 6,
+            "color": "#FFDD8A",
+            "intensity": 0.42,
+            "source": "golden morning sun sweeping across new glass case and counter"
+          }
+        ],
+        "beats": [
+          {
+            "at": 69,
+            "kind": "sweep",
+            "color": "#FFEAB0",
+            "length": 18
+          },
+          {
+            "at": 259,
+            "kind": "pulse",
+            "color": "#FFDD8A",
+            "length": 20
+          }
+        ]
+      },
+      "drift": 3,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "outside-sky",
+          "k": 40
+        },
+        {
+          "id": "far-kampung-roofs",
+          "k": 5.5
+        },
+        {
+          "id": "outside-alley-crowd",
+          "k": 2.2
+        },
+        {
+          "id": "warung-renewed-facade",
+          "k": 1.25
+        },
+        {
+          "id": "actors-payoff",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.64
+        }
+      ],
+      "ambient": [
+        "golden morning dust sparkles across counter",
+        "morning birds cross far sky",
+        "alley pot leaves sway",
+        "soft gleam on new glass display case"
+      ],
+      "namedMoves": [
+        {
+          "move": "land",
+          "at": 257,
+          "seconds": 1.23,
+          "beat": "mendarat lebar membuka seluruh warung keemasan dengan etalase baru dan dua karet merah di meja"
+        }
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "name": "dawn-warung-loop",
+      "atFrame": 8,
+      "volume": 0.05
+    },
+    {
+      "name": "page",
+      "atFrame": 57,
+      "volume": 0.25
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 113,
+      "volume": 0.15
+    },
+    {
+      "name": "pop",
+      "atFrame": 171,
+      "volume": 0.28
+    },
+    {
+      "name": "tap",
+      "atFrame": 193,
+      "volume": 0.27
+    },
+    {
+      "name": "ping",
+      "atFrame": 230,
+      "volume": 0.26
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 280,
+      "volume": 0.15
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 363,
+      "volume": 0.15
+    },
+    {
+      "name": "kitchen-steam-loop",
+      "atFrame": 371,
+      "volume": 0.05
+    },
+    {
+      "name": "tick",
+      "atFrame": 378,
+      "volume": 0.26
+    },
+    {
+      "name": "clunk",
+      "atFrame": 422,
+      "volume": 0.26
+    },
+    {
+      "name": "pop",
+      "atFrame": 473,
+      "volume": 0.28
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 520,
+      "volume": 0.17
+    },
+    {
+      "name": "coin",
+      "atFrame": 553,
+      "volume": 0.28
+    },
+    {
+      "name": "slide",
+      "atFrame": 606,
+      "volume": 0.16
+    },
+    {
+      "name": "clunk",
+      "atFrame": 738,
+      "volume": 0.26
+    },
+    {
+      "name": "night-kitchen-loop",
+      "atFrame": 846,
+      "volume": 0.04
+    },
+    {
+      "name": "page",
+      "atFrame": 884,
+      "volume": 0.25
+    },
+    {
+      "name": "tap",
+      "atFrame": 928,
+      "volume": 0.26
+    },
+    {
+      "name": "pulse",
+      "atFrame": 1033,
+      "volume": 0.25
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 1090,
+      "volume": 0.16
+    },
+    {
+      "name": "tick",
+      "atFrame": 1104,
+      "volume": 0.26
+    },
+    {
+      "name": "ding",
+      "atFrame": 1124,
+      "volume": 0.31
+    },
+    {
+      "name": "quiet-dusk-loop",
+      "atFrame": 1175,
+      "volume": 0.04
+    },
+    {
+      "name": "door-creak",
+      "atFrame": 1225,
+      "volume": 0.16
+    },
+    {
+      "name": "clunk",
+      "atFrame": 1252,
+      "volume": 0.25
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1305,
+      "volume": 0.17
+    },
+    {
+      "name": "morning-glow-loop",
+      "atFrame": 1317,
+      "volume": 0.05
+    },
+    {
+      "name": "footsteps-crowd",
+      "atFrame": 1366,
+      "volume": 0.16
+    },
+    {
+      "name": "slide",
+      "atFrame": 1466,
+      "volume": 0.17
+    },
+    {
+      "name": "clunk",
+      "atFrame": 1497,
+      "volume": 0.28
+    },
+    {
+      "name": "pop",
+      "atFrame": 1560,
+      "volume": 0.29
+    },
+    {
+      "name": "sparkle",
+      "atFrame": 1593,
+      "volume": 0.28
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1642,
+      "volume": 0.17
+    }
+  ]
+}
