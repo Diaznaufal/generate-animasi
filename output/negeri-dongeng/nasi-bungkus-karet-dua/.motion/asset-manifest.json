@@ -1,0 +1,131 @@
+{
+  "project": "nasi-bungkus-karet-dua",
+  "preset": "faceless-2d-cutout",
+  "tokensPath": ".motion/style-tokens.json",
+  "assets": [
+    {
+      "id": "kit:Figure",
+      "source": "src/art/Kit.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.character.outline",
+        "color.character.skin",
+        "stroke.width.character",
+        "color.prop.marniShirt",
+        "color.prop.marniApron",
+        "color.prop.marniHairGray",
+        "color.prop.migrantShirtA",
+        "color.prop.migrantBag",
+        "color.prop.neighborVendorShirt",
+        "color.prop.adultShirtA",
+        "color.prop.adultShirtB"
+      ]
+    },
+    {
+      "id": "new:wooden-warung-counter",
+      "source": "src/scenes/S01HookDuaTumpukan.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.woodWarm",
+        "color.prop.woodDark",
+        "color.prop.alleyWall",
+        "color.prop.alleyPaving",
+        "color.prop.foliageGreen"
+      ]
+    },
+    {
+      "id": "new:nasi-bungkus-yellow-stack",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.wrapPaper",
+        "color.prop.wrapPaperFold",
+        "color.prop.rubberYellow",
+        "color.character.outline"
+      ]
+    },
+    {
+      "id": "new:nasi-bungkus-double-red-egg",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.wrapPaper",
+        "color.prop.wrapPaperFold",
+        "color.prop.rubberRed",
+        "color.prop.riceWhite",
+        "color.prop.eggWhite",
+        "color.prop.eggYolk",
+        "color.character.outline"
+      ]
+    },
+    {
+      "id": "new:kitchen-wall-clock-0400",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.text.primary",
+        "color.surface.panel",
+        "color.accent.primary",
+        "color.prop.rubberRed"
+      ]
+    },
+    {
+      "id": "new:steaming-rice-pot",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.metalPot",
+        "color.prop.riceWhite",
+        "color.prop.steamGlow",
+        "color.character.outline"
+      ]
+    },
+    {
+      "id": "new:coin-counting-drawer",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.woodWarm",
+        "color.prop.woodDark",
+        "color.prop.coinSilver",
+        "color.character.outline"
+      ]
+    },
+    {
+      "id": "new:price-note-egg-basket-two",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.priceNote",
+        "color.prop.basketWeave",
+        "color.prop.eggShell",
+        "color.prop.rubberRed",
+        "color.character.outline"
+      ]
+    },
+    {
+      "id": "new:time-leap-card-15y",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.surface.panel",
+        "color.accent.primary",
+        "color.text.primary",
+        "type.family.display"
+      ]
+    },
+    {
+      "id": "new:glass-display-case-rice-sacks",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.glassCase",
+        "color.prop.glassFrame",
+        "color.prop.riceSack",
+        "color.prop.woodNew",
+        "color.prop.rubberRed",
+        "color.character.outline"
+      ]
+    }
+  ]
+}

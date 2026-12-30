@@ -1,0 +1,602 @@
+[
+  {
+    "text": "Di",
+    "start": 0.1,
+    "end": 0.263
+  },
+  {
+    "text": "meja",
+    "start": 0.263,
+    "end": 0.538
+  },
+  {
+    "text": "Bu",
+    "start": 0.537,
+    "end": 0.65
+  },
+  {
+    "text": "Marni,",
+    "start": 0.65,
+    "end": 1.212
+  },
+  {
+    "text": "semua",
+    "start": 1.475,
+    "end": 1.8
+  },
+  {
+    "text": "nasi",
+    "start": 1.8,
+    "end": 2.038
+  },
+  {
+    "text": "bungkus",
+    "start": 2.038,
+    "end": 2.375
+  },
+  {
+    "text": "sama",
+    "start": 2.375,
+    "end": 2.575
+  },
+  {
+    "text": "murah.",
+    "start": 2.575,
+    "end": 3.05
+  },
+  {
+    "text": "Karet",
+    "start": 3.888,
+    "end": 4.163
+  },
+  {
+    "text": "kuning",
+    "start": 4.162,
+    "end": 4.387
+  },
+  {
+    "text": "biasa,",
+    "start": 4.388,
+    "end": 5.0
+  },
+  {
+    "text": "dua",
+    "start": 5.287,
+    "end": 5.525
+  },
+  {
+    "text": "karet",
+    "start": 5.525,
+    "end": 5.75
+  },
+  {
+    "text": "merah",
+    "start": 5.75,
+    "end": 6.025
+  },
+  {
+    "text": "penuh",
+    "start": 6.025,
+    "end": 6.238
+  },
+  {
+    "text": "berisi",
+    "start": 6.237,
+    "end": 6.5
+  },
+  {
+    "text": "telur.",
+    "start": 6.5,
+    "end": 6.963
+  },
+  {
+    "text": "Lima",
+    "start": 7.8,
+    "end": 8.062
+  },
+  {
+    "text": "belas",
+    "start": 8.062,
+    "end": 8.275
+  },
+  {
+    "text": "tahun",
+    "start": 8.275,
+    "end": 8.525
+  },
+  {
+    "text": "kemudian,",
+    "start": 8.525,
+    "end": 9.162
+  },
+  {
+    "text": "warungnya",
+    "start": 9.463,
+    "end": 9.9
+  },
+  {
+    "text": "tak",
+    "start": 9.9,
+    "end": 10.062
+  },
+  {
+    "text": "dibiarkan",
+    "start": 10.062,
+    "end": 10.55
+  },
+  {
+    "text": "tutup.",
+    "start": 10.55,
+    "end": 11.013
+  },
+  {
+    "text": "Tiap",
+    "start": 12.249,
+    "end": 12.461
+  },
+  {
+    "text": "jam",
+    "start": 12.461,
+    "end": 12.661
+  },
+  {
+    "text": "empat",
+    "start": 12.661,
+    "end": 12.874
+  },
+  {
+    "text": "subuh,",
+    "start": 12.874,
+    "end": 13.386
+  },
+  {
+    "text": "ia",
+    "start": 13.661,
+    "end": 13.824
+  },
+  {
+    "text": "menanak",
+    "start": 13.824,
+    "end": 14.136
+  },
+  {
+    "text": "nasi",
+    "start": 14.136,
+    "end": 14.361
+  },
+  {
+    "text": "lalu",
+    "start": 14.361,
+    "end": 14.586
+  },
+  {
+    "text": "mengikat",
+    "start": 14.586,
+    "end": 14.961
+  },
+  {
+    "text": "dua",
+    "start": 14.961,
+    "end": 15.149
+  },
+  {
+    "text": "karet",
+    "start": 15.149,
+    "end": 15.386
+  },
+  {
+    "text": "merah",
+    "start": 15.386,
+    "end": 15.724
+  },
+  {
+    "text": "di",
+    "start": 15.724,
+    "end": 15.824
+  },
+  {
+    "text": "lima",
+    "start": 15.824,
+    "end": 16.024
+  },
+  {
+    "text": "bungkus.",
+    "start": 16.024,
+    "end": 16.624
+  },
+  {
+    "text": "Saat",
+    "start": 17.461,
+    "end": 17.774
+  },
+  {
+    "text": "perantau",
+    "start": 17.774,
+    "end": 18.111
+  },
+  {
+    "text": "menghitung",
+    "start": 18.111,
+    "end": 18.499
+  },
+  {
+    "text": "receh",
+    "start": 18.499,
+    "end": 18.774
+  },
+  {
+    "text": "lama,",
+    "start": 18.774,
+    "end": 19.261
+  },
+  {
+    "text": "bungkus",
+    "start": 19.536,
+    "end": 19.874
+  },
+  {
+    "text": "itu",
+    "start": 19.874,
+    "end": 20.111
+  },
+  {
+    "text": "ia",
+    "start": 20.111,
+    "end": 20.274
+  },
+  {
+    "text": "geser.",
+    "start": 20.274,
+    "end": 20.849
+  },
+  {
+    "text": "\"Ambil",
+    "start": 21.686,
+    "end": 22.074
+  },
+  {
+    "text": "ini,",
+    "start": 22.074,
+    "end": 22.586
+  },
+  {
+    "text": "Nak.\"",
+    "start": 22.836,
+    "end": 23.249
+  },
+  {
+    "text": "Modalnya",
+    "start": 24.211,
+    "end": 24.661
+  },
+  {
+    "text": "menipis,",
+    "start": 24.661,
+    "end": 25.274
+  },
+  {
+    "text": "dan",
+    "start": 25.524,
+    "end": 25.749
+  },
+  {
+    "text": "pedagang",
+    "start": 25.749,
+    "end": 26.161
+  },
+  {
+    "text": "sebelah",
+    "start": 26.161,
+    "end": 26.474
+  },
+  {
+    "text": "heran.",
+    "start": 26.474,
+    "end": 26.974
+  },
+  {
+    "text": "Suatu",
+    "start": 28.212,
+    "end": 28.537
+  },
+  {
+    "text": "malam,",
+    "start": 28.537,
+    "end": 29.012
+  },
+  {
+    "text": "harga",
+    "start": 29.3,
+    "end": 29.612
+  },
+  {
+    "text": "beras",
+    "start": 29.612,
+    "end": 29.862
+  },
+  {
+    "text": "naik",
+    "start": 29.862,
+    "end": 30.15
+  },
+  {
+    "text": "dan",
+    "start": 30.15,
+    "end": 30.325
+  },
+  {
+    "text": "telurnya",
+    "start": 30.325,
+    "end": 30.687
+  },
+  {
+    "text": "tinggal",
+    "start": 30.687,
+    "end": 31.012
+  },
+  {
+    "text": "dua.",
+    "start": 31.012,
+    "end": 31.45
+  },
+  {
+    "text": "Ia",
+    "start": 32.3,
+    "end": 32.475
+  },
+  {
+    "text": "menggenggam",
+    "start": 32.475,
+    "end": 32.887
+  },
+  {
+    "text": "karet",
+    "start": 32.887,
+    "end": 33.112
+  },
+  {
+    "text": "merah",
+    "start": 33.112,
+    "end": 33.387
+  },
+  {
+    "text": "di",
+    "start": 33.387,
+    "end": 33.475
+  },
+  {
+    "text": "dapur",
+    "start": 33.475,
+    "end": 33.725
+  },
+  {
+    "text": "redup,",
+    "start": 33.725,
+    "end": 34.187
+  },
+  {
+    "text": "ragu",
+    "start": 34.425,
+    "end": 34.737
+  },
+  {
+    "text": "meneruskan.",
+    "start": 34.737,
+    "end": 35.487
+  },
+  {
+    "text": "Lima",
+    "start": 36.744,
+    "end": 37.044
+  },
+  {
+    "text": "belas",
+    "start": 37.044,
+    "end": 37.294
+  },
+  {
+    "text": "tahun",
+    "start": 37.294,
+    "end": 37.607
+  },
+  {
+    "text": "berlalu.",
+    "start": 37.607,
+    "end": 38.244
+  },
+  {
+    "text": "Tangan",
+    "start": 39.094,
+    "end": 39.382
+  },
+  {
+    "text": "Bu",
+    "start": 39.382,
+    "end": 39.494
+  },
+  {
+    "text": "Marni",
+    "start": 39.494,
+    "end": 39.757
+  },
+  {
+    "text": "gemetar,",
+    "start": 39.757,
+    "end": 40.357
+  },
+  {
+    "text": "dan",
+    "start": 40.632,
+    "end": 40.832
+  },
+  {
+    "text": "ia",
+    "start": 40.832,
+    "end": 40.982
+  },
+  {
+    "text": "menutup",
+    "start": 40.982,
+    "end": 41.307
+  },
+  {
+    "text": "pintu",
+    "start": 41.307,
+    "end": 41.594
+  },
+  {
+    "text": "warung",
+    "start": 41.594,
+    "end": 41.807
+  },
+  {
+    "text": "kayunya.",
+    "start": 41.807,
+    "end": 42.394
+  },
+  {
+    "text": "Esok",
+    "start": 43.644,
+    "end": 43.932
+  },
+  {
+    "text": "paginya,",
+    "start": 43.932,
+    "end": 44.582
+  },
+  {
+    "text": "depan",
+    "start": 44.844,
+    "end": 45.169
+  },
+  {
+    "text": "warung",
+    "start": 45.169,
+    "end": 45.407
+  },
+  {
+    "text": "mendadak",
+    "start": 45.407,
+    "end": 45.732
+  },
+  {
+    "text": "ramai.",
+    "start": 45.732,
+    "end": 46.244
+  },
+  {
+    "text": "Mereka",
+    "start": 47.082,
+    "end": 47.382
+  },
+  {
+    "text": "yang",
+    "start": 47.382,
+    "end": 47.519
+  },
+  {
+    "text": "dulu",
+    "start": 47.519,
+    "end": 47.732
+  },
+  {
+    "text": "menghitung",
+    "start": 47.732,
+    "end": 48.082
+  },
+  {
+    "text": "receh",
+    "start": 48.082,
+    "end": 48.344
+  },
+  {
+    "text": "datang",
+    "start": 48.344,
+    "end": 48.694
+  },
+  {
+    "text": "membawa",
+    "start": 48.694,
+    "end": 48.994
+  },
+  {
+    "text": "etalase",
+    "start": 48.994,
+    "end": 49.369
+  },
+  {
+    "text": "baru",
+    "start": 49.369,
+    "end": 49.732
+  },
+  {
+    "text": "dan",
+    "start": 49.732,
+    "end": 49.957
+  },
+  {
+    "text": "karung",
+    "start": 49.957,
+    "end": 50.194
+  },
+  {
+    "text": "beras.",
+    "start": 50.194,
+    "end": 50.694
+  },
+  {
+    "text": "Dua",
+    "start": 52.069,
+    "end": 52.281
+  },
+  {
+    "text": "karet",
+    "start": 52.281,
+    "end": 52.506
+  },
+  {
+    "text": "merah",
+    "start": 52.506,
+    "end": 52.719
+  },
+  {
+    "text": "kembali",
+    "start": 52.719,
+    "end": 53.019
+  },
+  {
+    "text": "di",
+    "start": 53.019,
+    "end": 53.106
+  },
+  {
+    "text": "meja,",
+    "start": 53.106,
+    "end": 53.656
+  },
+  {
+    "text": "dan",
+    "start": 53.919,
+    "end": 54.119
+  },
+  {
+    "text": "warungnya",
+    "start": 54.119,
+    "end": 54.506
+  },
+  {
+    "text": "tak",
+    "start": 54.506,
+    "end": 54.669
+  },
+  {
+    "text": "dibiarkan",
+    "start": 54.669,
+    "end": 55.131
+  },
+  {
+    "text": "tutup.",
+    "start": 55.131,
+    "end": 55.606
+  }
+]
