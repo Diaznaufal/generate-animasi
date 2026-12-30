@@ -1,0 +1,1184 @@
+{
+  "project": "Teknik Putar Sosrobahu — Balok Beton 480 Ton yang Diputar 90 Derajat di Atas Lapisan Oli",
+  "version": "1.0.0",
+  "channel": "the-architales",
+  "format": "kisah-sejarah",
+  "staging": "pov-3d",
+  "fps": 30,
+  "composition": {
+    "id": "TeknikPutarSosrobahu",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "totalDurationFrames": 1652
+  },
+  "cover": {
+    "badge": "THE ARCHITALES",
+    "title": "Teknik Putar Sosrobahu"
+  },
+  "style": {
+    "selectionPath": ".motion/style-selection.yaml",
+    "directionPath": ".motion/style-direction.md",
+    "tokensPath": ".motion/style-tokens.json",
+    "motionPackage": "explorer-2-5d"
+  },
+  "requiredRemotionSkills": [
+    "remotion-best-practices",
+    "remotion-markup",
+    "remotion-captions",
+    "remotion-render"
+  ],
+  "audio": {
+    "narration": {
+      "file": "public/audio/narration.mp3",
+      "wordTimings": "public/audio/narration-words.json",
+      "manifest": ".motion/audio-manifest.json",
+      "durationSeconds": 54.23,
+      "durationFrames": 1627,
+      "startFrame": 0,
+      "volume": 1,
+      "engine": "edge-tts id-ID-ArdiNeural (rate +0%)",
+      "wordTimingMethod": "edge-tts-sentence-boundary-pause-aligned"
+    },
+    "music": {
+      "file": "public/sfx/bed.mp3",
+      "volume": 0.2
+    },
+    "sfxDir": "public/sfx",
+    "sfxGenerator": "scripts/make-bed.py"
+  },
+  "captions": {
+    "maxWordsPerGroup": 2,
+    "mergeWordsUpToChars": 3,
+    "centerY": 1344,
+    "switchOn": "spoken word start",
+    "stripPunctuation": true,
+    "replacements": [
+      {
+        "words": [
+          "sembilan",
+          "puluh",
+          "derajat"
+        ],
+        "text": "90 derajat"
+      },
+      {
+        "words": [
+          "Cokorda"
+        ],
+        "text": "Tjokorda"
+      },
+      {
+        "words": [
+          "sembilan",
+          "belas",
+          "delapan",
+          "puluh",
+          "delapan"
+        ],
+        "text": "1988"
+      },
+      {
+        "words": [
+          "dua",
+          "puluh",
+          "dua",
+          "meter"
+        ],
+        "text": "22 meter"
+      },
+      {
+        "words": [
+          "empat",
+          "ratus",
+          "delapan",
+          "puluh",
+          "ton"
+        ],
+        "text": "480 ton"
+      },
+      {
+        "words": [
+          "delapan",
+          "puluh",
+          "sentimeter"
+        ],
+        "text": "80 cm"
+      }
+    ]
+  },
+  "jokeBeats": [],
+  "texture": {
+    "kit": "motion-kit/cinema/Texture.tsx",
+    "paper": 0.4,
+    "line": 0.32,
+    "rough": false,
+    "surfaces": [
+      {
+        "target": "office-walls-piers-and-pier-heads",
+        "layers": [
+          "plaster",
+          "stone"
+        ]
+      },
+      {
+        "target": "ahmad-yani-asphalt-and-sidewalks",
+        "layers": [
+          "patches",
+          "sand"
+        ]
+      },
+      {
+        "target": "map-desk-analogy-table-and-crates",
+        "layers": [
+          "wood",
+          "woodV"
+        ]
+      },
+      {
+        "target": "desk-cloth-and-safety-pennant",
+        "layers": [
+          "fabric"
+        ]
+      },
+      {
+        "target": "median-corridor-grass",
+        "layers": [
+          "grass"
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S01_Hook_BalokBerputar",
+      "startFrame": 0,
+      "durationInFrames": 207,
+      "wordsFrom": 6,
+      "componentPath": "src/scenes/S01HookBalokBerputar.tsx",
+      "beat": "Beat 1 — Inversion Hook",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:ahmad-yani-pillar-rotating-beam-3d",
+        "new:lpbh-oil-sheen-detail-3d",
+        "kit:Person(modern-road-technician)"
+      ],
+      "light": "warm",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "puppet-sway",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S01a",
+          "start": 0,
+          "end": 3.3,
+          "drift": 2.2,
+          "focus": 30,
+          "dof": 0.16,
+          "keys": [
+            {
+              "at": 0,
+              "pos": [
+                -5.2,
+                2.1,
+                -20.5
+              ],
+              "target": [
+                1.5,
+                7.8,
+                10
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 99,
+              "pos": [
+                -4,
+                2.2,
+                -16.5
+              ],
+              "target": [
+                1.5,
+                8.2,
+                12
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S01b",
+          "start": 3.3,
+          "end": 6.9,
+          "drift": 1.8,
+          "focus": 5.5,
+          "dof": 0.24,
+          "keys": [
+            {
+              "at": 99,
+              "pos": [
+                4.2,
+                7.6,
+                -4.5
+              ],
+              "target": [
+                0,
+                6.8,
+                0
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 207,
+              "pos": [
+                3.2,
+                7.4,
+                -3.4
+              ],
+              "target": [
+                0,
+                6.8,
+                0
+              ],
+              "ease": "settle"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "cut",
+        "reason": "Potong langsung pada ketukan dari kilau celah piringan oli ke meja peta ruang gambar Jalan Ahmad Yani."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          },
+          {
+            "at": 99,
+            "mood": "aha"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 240,
+            "radius": 340,
+            "color": "#FFE2A8",
+            "kind": "glow",
+            "source": "sunlight over Jalan Ahmad Yani corridor"
+          },
+          {
+            "x": 560,
+            "y": 260,
+            "radius": 290,
+            "color": "#FFD166",
+            "kind": "glow",
+            "source": "hydraulic oil gap shimmer key light"
+          }
+        ],
+        "rays": [
+          {
+            "x": 540,
+            "y": 210,
+            "angle": 102,
+            "length": 1360,
+            "spread": 28,
+            "count": 5,
+            "color": "#FFE2A8",
+            "intensity": 0.32,
+            "source": "daylight Jakarta corridor rays"
+          }
+        ],
+        "beats": [
+          {
+            "at": 103,
+            "kind": "sweep",
+            "color": "#FFD166",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 2.2,
+      "impacts": [],
+      "ambient": [
+        "clouds drift over Jakarta corridor",
+        "safety pennant sway",
+        "oil film shimmer in steel gap"
+      ]
+    },
+    {
+      "id": "S02_Lokasi_AhmadYani1988",
+      "startFrame": 207,
+      "durationInFrames": 416,
+      "wordsFrom": 213,
+      "componentPath": "src/scenes/S02LokasiAhmadYani1988.tsx",
+      "beat": "Beat 2 — Peta Jalan Ahmad Yani & Uji Malam 27 Juli 1988",
+      "archetypeId": "close-up-detail",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:jakarta-bypass-map-table-3d",
+        "new:night-floodlight-pier-rotation-3d"
+      ],
+      "light": "warm",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "puppet-sway"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S02a",
+          "start": 6.9,
+          "end": 13.6,
+          "drift": 1.5,
+          "focus": 2.8,
+          "dof": 0.3,
+          "keys": [
+            {
+              "at": 207,
+              "pos": [
+                1.2,
+                2.05,
+                -2.5
+              ],
+              "target": [
+                3,
+                0.78,
+                -0.4
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 408,
+              "pos": [
+                1.65,
+                1.82,
+                -2
+              ],
+              "target": [
+                3,
+                0.78,
+                -0.4
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S02b",
+          "start": 13.6,
+          "end": 20.77,
+          "drift": 2,
+          "focus": 48,
+          "dof": 0.14,
+          "keys": [
+            {
+              "at": 408,
+              "pos": [
+                19,
+                8.4,
+                -34
+              ],
+              "target": [
+                -1,
+                7.2,
+                14
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 623,
+              "pos": [
+                14,
+                9.2,
+                -26
+              ],
+              "target": [
+                -1,
+                7.6,
+                16
+              ],
+              "ease": "settle"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 12,
+        "reason": "Peralihan suasana dari malam sorot uji 1988 ke kepadatan lalu lintas jalur Tanjung Priok di Beat 3."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          },
+          {
+            "at": 201,
+            "mood": "night"
+          }
+        ],
+        "lights": [
+          {
+            "x": 480,
+            "y": 310,
+            "radius": 300,
+            "color": "#FFF3C8",
+            "kind": "glow",
+            "source": "project drafting room map desk lamp"
+          },
+          {
+            "x": 540,
+            "y": 230,
+            "radius": 340,
+            "color": "#FFF2C6",
+            "kind": "glow",
+            "source": "27 July 1988 night site floodlight tower"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 112,
+            "kind": "pulse",
+            "color": "#F4B62F",
+            "length": 18
+          }
+        ]
+      },
+      "drift": 2,
+      "impacts": [],
+      "ambient": [
+        "map pin pulse on Jalan Ahmad Yani",
+        "window dust in drafting room",
+        "floodlight beam dust over rotating beam"
+      ]
+    },
+    {
+      "id": "S03_Ancaman_MacetTanjungPriok",
+      "startFrame": 611,
+      "durationInFrames": 277,
+      "wordsFrom": 617,
+      "componentPath": "src/scenes/S03AncamanMacetTanjungPriok.tsx",
+      "beat": "Beat 3 — Jalur Padat Tanjung Priok & Blokade Perancah",
+      "archetypeId": "comparison",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "flow-arrow-connector",
+        "new:tanjung-priok-traffic-corridor-3d",
+        "new:conventional-scaffolding-blockade-3d"
+      ],
+      "light": "night",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "pulse-ripple",
+        "kinetic-whip",
+        "spring-pop"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S03a",
+          "start": 20.37,
+          "end": 24.23,
+          "drift": 3.8,
+          "focus": 34,
+          "dof": 0.16,
+          "keys": [
+            {
+              "at": 611,
+              "pos": [
+                -12.5,
+                4.6,
+                -24
+              ],
+              "target": [
+                2,
+                2.6,
+                10
+              ],
+              "roll": -2.5,
+              "ease": "glide"
+            },
+            {
+              "at": 727,
+              "pos": [
+                -9.5,
+                4.1,
+                -18.5
+              ],
+              "target": [
+                2,
+                2.5,
+                11.5
+              ],
+              "roll": 2,
+              "ease": "snap"
+            }
+          ]
+        },
+        {
+          "id": "S03b",
+          "start": 24.23,
+          "end": 29.6,
+          "drift": 4.2,
+          "focus": 24,
+          "dof": 0.18,
+          "keys": [
+            {
+              "at": 727,
+              "pos": [
+                11.5,
+                2.1,
+                -16.5
+              ],
+              "target": [
+                -1.5,
+                3.6,
+                6
+              ],
+              "roll": -3.5,
+              "ease": "glide"
+            },
+            {
+              "at": 888,
+              "pos": [
+                9,
+                2.4,
+                -13
+              ],
+              "target": [
+                -1.5,
+                3.8,
+                7
+              ],
+              "roll": 3,
+              "ease": "snap"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "iris",
+        "origin": [
+          0.5,
+          0.48
+        ],
+        "durationInFrames": 18,
+        "reason": "Bukaan iris dari barikade perancah menuju peraga piring berminyak dan rahasia LPBH di S04."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "tension"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 250,
+            "radius": 320,
+            "color": "#93C5FD",
+            "kind": "glow",
+            "source": "overcast Tanjung Priok corridor sky glow"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 176,
+            "kind": "flash",
+            "color": "#EF4444",
+            "length": 14
+          }
+        ]
+      },
+      "drift": 4.2,
+      "impacts": [
+        176
+      ],
+      "ambient": [
+        "red brake light pulse along traffic queue",
+        "exhaust haze over corridor",
+        "barricade warning beacon blink"
+      ]
+    },
+    {
+      "id": "S04_Rahasia_PiringanOli80cm",
+      "startFrame": 870,
+      "durationInFrames": 453,
+      "wordsFrom": 877,
+      "componentPath": "src/scenes/S04RahasiaPiringanOli80cm.tsx",
+      "beat": "Beat 4 — Analogi Piring Berminyak, Cor Sejajar, LPBH 80 cm & Putar 90° Mulus",
+      "archetypeId": "cutaway",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "flow-arrow-connector",
+        "product-ui-panel",
+        "new:oiled-plate-analogy-table-3d",
+        "new:parallel-cast-pier-head-3d",
+        "new:lpbh-80cm-cutaway-gauge-3d",
+        "new:smooth-90deg-rotation-over-traffic-3d"
+      ],
+      "light": "night",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S04a",
+          "start": 29,
+          "end": 33,
+          "drift": 1.5,
+          "focus": 2.8,
+          "dof": 0.3,
+          "keys": [
+            {
+              "at": 870,
+              "pos": [
+                1.25,
+                1.95,
+                -2.5
+              ],
+              "target": [
+                3,
+                0.9,
+                -0.4
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 990,
+              "pos": [
+                1.6,
+                1.8,
+                -2
+              ],
+              "target": [
+                3,
+                0.9,
+                -0.4
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S04b",
+          "start": 33,
+          "end": 37.97,
+          "drift": 1.8,
+          "focus": 33,
+          "dof": 0.16,
+          "keys": [
+            {
+              "at": 990,
+              "pos": [
+                14,
+                10.2,
+                -24
+              ],
+              "target": [
+                -1.5,
+                7.2,
+                8
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1139,
+              "pos": [
+                10.5,
+                9.6,
+                -18.5
+              ],
+              "target": [
+                -1.5,
+                7.4,
+                9
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S04c",
+          "start": 37.97,
+          "end": 40.6,
+          "drift": 1.8,
+          "focus": 6.2,
+          "dof": 0.24,
+          "keys": [
+            {
+              "at": 1139,
+              "pos": [
+                -4.8,
+                7.1,
+                -5.2
+              ],
+              "target": [
+                0,
+                6.4,
+                0
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1218,
+              "pos": [
+                -3.6,
+                6.9,
+                -4
+              ],
+              "target": [
+                0,
+                6.4,
+                0
+              ],
+              "ease": "snap"
+            }
+          ]
+        },
+        {
+          "id": "S04d",
+          "start": 40.6,
+          "end": 44.1,
+          "drift": 1.6,
+          "focus": 29,
+          "dof": 0.18,
+          "keys": [
+            {
+              "at": 1218,
+              "pos": [
+                13.5,
+                11.4,
+                -22
+              ],
+              "target": [
+                -1,
+                6.4,
+                6
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1323,
+              "pos": [
+                10.2,
+                10.6,
+                -17
+              ],
+              "target": [
+                -1,
+                6.6,
+                7.5
+              ],
+              "ease": "snap"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "light-leak",
+        "reason": "Sapuan cahaya senja emas membawa penonton menuju warisan Tol Wiyoto Wiyono dan paten internasional di S05."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "aha"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 240,
+            "radius": 340,
+            "color": "#38BDF8",
+            "kind": "glow",
+            "source": "analytical LPBH hydraulic pressure glow"
+          }
+        ],
+        "rays": [
+          {
+            "x": 540,
+            "y": 220,
+            "angle": 96,
+            "length": 1320,
+            "spread": 26,
+            "count": 4,
+            "color": "#BAE6FD",
+            "intensity": 0.3,
+            "source": "cutaway chamber key rays"
+          }
+        ],
+        "beats": [
+          {
+            "at": 326,
+            "kind": "pulse",
+            "color": "#FFD166",
+            "length": 18
+          },
+          {
+            "at": 373,
+            "kind": "sweep",
+            "color": "#38BDF8",
+            "length": 18
+          }
+        ]
+      },
+      "drift": 1.8,
+      "impacts": [],
+      "ambient": [
+        "oil sheen under sliding ceramic plate",
+        "pressurized oil flow inside 80cm discs",
+        "gauge needle settle at 78 kg/cm2",
+        "smooth traffic flow under turning beam"
+      ]
+    },
+    {
+      "id": "S05_Warisan_PatenSosrobahu",
+      "startFrame": 1323,
+      "durationInFrames": 329,
+      "wordsFrom": 1330,
+      "componentPath": "src/scenes/S05WarisanPatenSosrobahu.tsx",
+      "beat": "Beat 5 — Paten Jepang–Indonesia, Manila–Kuala Lumpur & Payoff",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:completed-flyover-corridor-3d",
+        "new:patent-and-cities-badges-3d",
+        "kit:Person(modern-road-technician)"
+      ],
+      "light": "gold",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "staggered-cascade",
+        "spring-pop",
+        "puppet-sway"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S05a",
+          "start": 44.1,
+          "end": 51.23,
+          "drift": 1.5,
+          "focus": 24,
+          "dof": 0.22,
+          "keys": [
+            {
+              "at": 1323,
+              "pos": [
+                -6.4,
+                2.2,
+                -22
+              ],
+              "target": [
+                1.5,
+                4.4,
+                2
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1537,
+              "pos": [
+                -4.8,
+                2.4,
+                -17.5
+              ],
+              "target": [
+                1.2,
+                4.6,
+                3.5
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S05b",
+          "start": 51.23,
+          "end": 55.07,
+          "drift": 1.5,
+          "focus": 56,
+          "dof": 0.14,
+          "keys": [
+            {
+              "at": 1537,
+              "pos": [
+                16.5,
+                8.8,
+                -36
+              ],
+              "target": [
+                -1.5,
+                5.2,
+                14
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1628,
+              "pos": [
+                23.5,
+                11.2,
+                -48
+              ],
+              "target": [
+                -1.5,
+                5.6,
+                18
+              ],
+              "ease": "settle"
+            },
+            {
+              "at": 1652,
+              "pos": [
+                24.2,
+                11.5,
+                -49.2
+              ],
+              "target": [
+                -1.5,
+                5.6,
+                18.4
+              ],
+              "ease": "glide"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": null,
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "gold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 230,
+            "radius": 360,
+            "color": "#FFDD8A",
+            "kind": "glow",
+            "source": "warm golden twilight sun over Jakarta flyover"
+          }
+        ],
+        "rays": [
+          {
+            "x": 520,
+            "y": 205,
+            "angle": 112,
+            "length": 1420,
+            "spread": 32,
+            "count": 5,
+            "color": "#FFDD8A",
+            "intensity": 0.42,
+            "source": "golden twilight flyover rays"
+          }
+        ],
+        "beats": [
+          {
+            "at": 261,
+            "kind": "pulse",
+            "color": "#FFDD8A",
+            "length": 24
+          }
+        ]
+      },
+      "drift": 1.5,
+      "impacts": [],
+      "ambient": [
+        "golden twilight dust over flyover",
+        "gentle safety pennant sway",
+        "smooth multi-level traffic flow"
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "name": "city-traffic-loop",
+      "atFrame": 0,
+      "volume": 0.05
+    },
+    {
+      "name": "beam-rotate-hum",
+      "atFrame": 60,
+      "volume": 0.17
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 99,
+      "volume": 0.16
+    },
+    {
+      "name": "sparkle",
+      "atFrame": 157,
+      "volume": 0.3
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 209,
+      "volume": 0.16
+    },
+    {
+      "name": "tap",
+      "atFrame": 271,
+      "volume": 0.26
+    },
+    {
+      "name": "ping",
+      "atFrame": 319,
+      "volume": 0.3
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 408,
+      "volume": 0.17
+    },
+    {
+      "name": "floodlight-hum",
+      "atFrame": 414,
+      "volume": 0.15
+    },
+    {
+      "name": "tick",
+      "atFrame": 500,
+      "volume": 0.28
+    },
+    {
+      "name": "heavy-traffic-loop",
+      "atFrame": 613,
+      "volume": 0.08
+    },
+    {
+      "name": "blare",
+      "atFrame": 660,
+      "volume": 0.15
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 727,
+      "volume": 0.16
+    },
+    {
+      "name": "scaffold-slam-thud",
+      "atFrame": 783,
+      "volume": 0.33
+    },
+    {
+      "name": "pulse",
+      "atFrame": 828,
+      "volume": 0.29
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 874,
+      "volume": 0.16
+    },
+    {
+      "name": "slide",
+      "atFrame": 907,
+      "volume": 0.28
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 990,
+      "volume": 0.16
+    },
+    {
+      "name": "tap",
+      "atFrame": 1048,
+      "volume": 0.27
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 1139,
+      "volume": 0.17
+    },
+    {
+      "name": "hydraulic-pump-rise",
+      "atFrame": 1143,
+      "volume": 0.18
+    },
+    {
+      "name": "ping",
+      "atFrame": 1196,
+      "volume": 0.33
+    },
+    {
+      "name": "smooth-turn-lock",
+      "atFrame": 1243,
+      "volume": 0.32
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1326,
+      "volume": 0.17
+    },
+    {
+      "name": "highway-flow-loop",
+      "atFrame": 1351,
+      "volume": 0.04
+    },
+    {
+      "name": "ding",
+      "atFrame": 1366,
+      "volume": 0.3
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 1537,
+      "volume": 0.15
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1584,
+      "volume": 0.17
+    }
+  ]
+}
