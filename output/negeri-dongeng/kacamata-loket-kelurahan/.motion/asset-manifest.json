@@ -1,0 +1,145 @@
+{
+  "project": "kacamata-loket-kelurahan",
+  "preset": "faceless-2d-cutout",
+  "tokensPath": ".motion/style-tokens.json",
+  "assets": [
+    {
+      "id": "kit:Figure",
+      "source": "src/art/Kit.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.character.outline",
+        "color.character.skin",
+        "stroke.width.character",
+        "color.prop.harisUniform",
+        "color.prop.harisRetired",
+        "color.prop.harisHairGray",
+        "color.prop.clerkOther",
+        "color.prop.youngClerk",
+        "color.prop.elderShirt",
+        "color.prop.elderScarf",
+        "color.prop.childShirt",
+        "color.prop.darkTrousers"
+      ]
+    },
+    {
+      "id": "new:loket-one-forms-counter",
+      "source": "src/scenes/S01HookDuaLoket.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.woodCounter",
+        "color.prop.woodDark",
+        "color.prop.glassPane",
+        "color.prop.paperForm",
+        "color.prop.stampRed",
+        "color.character.outline"
+      ]
+    },
+    {
+      "id": "new:loket-haris-glasses-counter",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.woodCounter",
+        "color.prop.glassesFrame",
+        "color.prop.glassesFrameWarm",
+        "color.prop.glassesLens",
+        "color.prop.penCup",
+        "color.prop.penBlue",
+        "color.character.outline"
+      ]
+    },
+    {
+      "id": "new:wall-clock-0700",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.text.primary",
+        "color.surface.panel",
+        "color.accent.primary",
+        "color.prop.woodDark"
+      ]
+    },
+    {
+      "id": "new:two-reading-glasses-cloth",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.glassesFrame",
+        "color.prop.glassesFrameWarm",
+        "color.prop.glassesLens",
+        "color.prop.curtainCloth",
+        "color.character.outline"
+      ]
+    },
+    {
+      "id": "new:form-pen-coins-photocopier",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.paperForm",
+        "color.prop.penBlue",
+        "color.prop.coinSilver",
+        "color.prop.photocopier",
+        "color.character.outline"
+      ]
+    },
+    {
+      "id": "new:closed-lunch-box-queue",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.lunchBox",
+        "color.prop.woodCounter",
+        "color.character.outline"
+      ]
+    },
+    {
+      "id": "new:cracked-glasses-tape-files",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.glassesFrame",
+        "color.prop.glassesLens",
+        "color.prop.tapeFix",
+        "color.prop.paperStack",
+        "color.character.outline"
+      ]
+    },
+    {
+      "id": "new:thin-honor-envelope-desk",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.envelopeBrown",
+        "color.prop.woodCounter",
+        "color.prop.lampGlow",
+        "color.character.outline"
+      ]
+    },
+    {
+      "id": "new:time-leap-card-15y",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.surface.panel",
+        "color.accent.primary",
+        "color.text.primary",
+        "type.family.display"
+      ]
+    },
+    {
+      "id": "new:glass-box-haris-label",
+      "source": "src/art/Props.tsx",
+      "renderer": "svg",
+      "tokenDependencies": [
+        "color.prop.glassPane",
+        "color.prop.glassShine",
+        "color.prop.labelGold",
+        "color.prop.glassesFrame",
+        "color.prop.woodNew",
+        "color.character.outline"
+      ]
+    }
+  ]
+}

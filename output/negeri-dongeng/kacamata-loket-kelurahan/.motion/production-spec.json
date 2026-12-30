@@ -1,0 +1,1198 @@
+{
+  "project": "Kacamata Loket Kelurahan — Dua Kacamata Baca di Meja Pak Haris",
+  "version": "1.0.0",
+  "channel": "negeri-dongeng",
+  "format": "kisah-hidup",
+  "staging": "stage-2d",
+  "composition": {
+    "id": "KacamataLoketKelurahan",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "totalDurationFrames": 1766
+  },
+  "cover": {
+    "badge": "NEGERI DONGENG",
+    "title": "Kacamata Loket Kelurahan"
+  },
+  "style": {
+    "selectionPath": ".motion/style-selection.yaml",
+    "directionPath": ".motion/style-direction.md",
+    "tokensPath": ".motion/style-tokens.json",
+    "motionPackage": "explorer-2-5d"
+  },
+  "requiredRemotionSkills": [
+    "remotion-best-practices",
+    "remotion-markup",
+    "remotion-captions",
+    "remotion-render"
+  ],
+  "audio": {
+    "narration": {
+      "file": "public/audio/narration.mp3",
+      "wordTimings": "public/audio/narration-words.json",
+      "manifest": ".motion/audio-manifest.json",
+      "durationSeconds": 58.19,
+      "durationFrames": 1746,
+      "startFrame": 0,
+      "volume": 1,
+      "engine": "edge-tts id-ID-ArdiNeural (rate +0%)",
+      "wordTimingMethod": "edge-tts-word-boundary"
+    },
+    "music": {
+      "file": "public/sfx/bed.mp3",
+      "volume": 0.2
+    },
+    "sfxDir": "public/sfx",
+    "sfxGenerator": "scripts/make-bed.py"
+  },
+  "captions": {
+    "maxWordsPerGroup": 2,
+    "mergeWordsUpToChars": 3,
+    "centerY": 1344,
+    "switchOn": "spoken word start",
+    "stripPunctuation": true,
+    "replacements": [
+      {
+        "words": [
+          "lima",
+          "belas",
+          "tahun"
+        ],
+        "text": "15 tahun"
+      },
+      {
+        "words": [
+          "jam",
+          "tujuh"
+        ],
+        "text": "07.00"
+      },
+      {
+        "words": [
+          "dua",
+          "kacamata"
+        ],
+        "text": "2 kacamata"
+      }
+    ]
+  },
+  "jokeBeats": [],
+  "texture": {
+    "kit": "motion-kit/cinema/Texture.tsx",
+    "paper": 0.4,
+    "line": 0.32,
+    "rough": false,
+    "surfaces": [
+      {
+        "target": "kelurahan-hall-and-booth-walls",
+        "layers": [
+          "plaster",
+          "stucco"
+        ]
+      },
+      {
+        "target": "waiting-hall-and-booth-floor",
+        "layers": [
+          "patches",
+          "stone"
+        ]
+      },
+      {
+        "target": "loket-counter-shelves-and-benches",
+        "layers": [
+          "wood",
+          "woodV"
+        ]
+      },
+      {
+        "target": "office-window-curtain-and-lens-cloth",
+        "layers": [
+          "fabric"
+        ]
+      },
+      {
+        "target": "courtyard-trees-and-potted-plants",
+        "layers": [
+          "leaf",
+          "grass"
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S01_Hook_DuaLoket",
+      "startFrame": 0,
+      "durationInFrames": 378,
+      "wordsFrom": 3,
+      "componentPath": "src/scenes/S01HookDuaLoket.tsx",
+      "beat": "Babak 1 — Kontras Loket Formulir Cepat vs Dua Kacamata Baca Pak Haris",
+      "archetypeId": "comparison",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:loket-one-forms-counter",
+        "new:loket-haris-glasses-counter",
+        "kit:Figure(pak-haris)"
+      ],
+      "light": "warm",
+      "anchor": {
+        "x": 540,
+        "y": 850
+      },
+      "cameraPreset": "parallax-2-5d",
+      "objectMotionPresets": [
+        "puppet-sway",
+        "spring-pop",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 385,
+          "cy": 855,
+          "zoom": 1.14,
+          "ease": "glide"
+        },
+        {
+          "at": 93,
+          "cx": 400,
+          "cy": 842,
+          "zoom": 1.36,
+          "ease": "settle"
+        },
+        {
+          "at": 177,
+          "cx": 685,
+          "cy": 830,
+          "zoom": 1.32,
+          "ease": "settle"
+        },
+        {
+          "at": 191,
+          "cx": 650,
+          "cy": 818,
+          "zoom": 1.44,
+          "ease": "snap"
+        },
+        {
+          "at": 250,
+          "cx": 600,
+          "cy": 835,
+          "zoom": 1.36,
+          "ease": "glide"
+        },
+        {
+          "at": 322,
+          "cx": 540,
+          "cy": 855,
+          "zoom": 1,
+          "ease": "settle"
+        },
+        {
+          "at": 378,
+          "cx": 540,
+          "cy": 850,
+          "zoom": 1.02,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 14,
+        "reason": "Masuk dari lorong dua loket ruang pelayanan ke dalam bilik meja Pak Haris jam 07.00 pagi."
+      },
+      "lighting": {
+        "mood": "day",
+        "lights": [
+          {
+            "x": 740,
+            "y": 540,
+            "radius": 280,
+            "color": "#FFE08A",
+            "kind": "glow",
+            "source": "warm hanging counter lamp above Pak Haris Loket 2"
+          },
+          {
+            "x": 260,
+            "y": 560,
+            "radius": 260,
+            "color": "#E8F2F6",
+            "kind": "glow",
+            "source": "morning daylight through kelurahan waiting hall window"
+          }
+        ],
+        "rays": [
+          {
+            "x": 240,
+            "y": 460,
+            "angle": 34,
+            "length": 1080,
+            "spread": 34,
+            "count": 4,
+            "color": "#FFF0C8",
+            "intensity": 0.34,
+            "source": "slanted morning sunbeams entering hall window across loket counters"
+          }
+        ],
+        "beats": [
+          {
+            "at": 177,
+            "kind": "sweep",
+            "color": "#FFE3A0",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 3,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "outside-sky",
+          "k": 40
+        },
+        {
+          "id": "outside-yard-trees",
+          "k": 5
+        },
+        {
+          "id": "interior-back-wall",
+          "k": 2
+        },
+        {
+          "id": "loket-counters",
+          "k": 1.25
+        },
+        {
+          "id": "actors",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.62
+        }
+      ],
+      "ambient": [
+        "morning dust motes drift in window rays",
+        "office curtains sway lightly",
+        "courtyard leaves sway outside window",
+        "soft glint on two reading glasses"
+      ],
+      "namedMoves": [
+        {
+          "move": "pull-back",
+          "at": 250,
+          "seconds": 2.4,
+          "beat": "membuka keseluruhan ruang pelayanan kelurahan saat narasi melompat lima belas tahun"
+        }
+      ]
+    },
+    {
+      "id": "S02_Rutinitas_JamTujuh",
+      "startFrame": 364,
+      "durationInFrames": 524,
+      "wordsFrom": 370,
+      "componentPath": "src/scenes/S02RutinitasJamTujuh.tsx",
+      "beat": "Babak 2 — Jam 07.00 Mengelap Kacamata, Menuntun Warga Sepuh & Antrean Panjang",
+      "archetypeId": "split-screen",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:wall-clock-0700",
+        "new:two-reading-glasses-cloth",
+        "new:form-pen-coins-photocopier",
+        "new:closed-lunch-box-queue",
+        "kit:Figure(pak-haris)"
+      ],
+      "light": "warm",
+      "anchor": {
+        "x": 540,
+        "y": 840
+      },
+      "cameraPreset": "slow-push-in",
+      "objectMotionPresets": [
+        "puppet-sway",
+        "spring-pop",
+        "staggered-cascade"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 520,
+          "cy": 848,
+          "zoom": 1.12,
+          "ease": "glide"
+        },
+        {
+          "at": 71,
+          "cx": 495,
+          "cy": 810,
+          "zoom": 1.36,
+          "ease": "settle"
+        },
+        {
+          "at": 145,
+          "cx": 560,
+          "cy": 820,
+          "zoom": 1.24,
+          "ease": "glide"
+        },
+        {
+          "at": 220,
+          "cx": 410,
+          "cy": 824,
+          "zoom": 1.22,
+          "ease": "whip"
+        },
+        {
+          "at": 316,
+          "cx": 420,
+          "cy": 834,
+          "zoom": 1.42,
+          "ease": "settle"
+        },
+        {
+          "at": 384,
+          "cx": 680,
+          "cy": 838,
+          "zoom": 1.26,
+          "ease": "settle"
+        },
+        {
+          "at": 431,
+          "cx": 605,
+          "cy": 840,
+          "zoom": 1.34,
+          "ease": "settle"
+        },
+        {
+          "at": 469,
+          "cx": 535,
+          "cy": 852,
+          "zoom": 1.08,
+          "ease": "settle"
+        },
+        {
+          "at": 524,
+          "cx": 540,
+          "cy": 855,
+          "zoom": 1.04,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 14,
+        "reason": "Peralihan dari siang yang sibuk dan jam makan lewat menuju sore sepi di kantor yang kosong."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          },
+          {
+            "at": 147,
+            "mood": "aha"
+          },
+          {
+            "at": 384,
+            "mood": "cold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 520,
+            "y": 430,
+            "radius": 280,
+            "color": "#FFE099",
+            "kind": "glow",
+            "source": "warm 07.00 morning window and booth lamp over glasses"
+          },
+          {
+            "x": 430,
+            "y": 620,
+            "radius": 240,
+            "color": "#FFD76A",
+            "kind": "glow",
+            "source": "warm focus highlight as Pak Haris hands reading glasses through slot",
+            "on": [
+              80,
+              320
+            ]
+          }
+        ],
+        "rays": [
+          {
+            "x": 250,
+            "y": 500,
+            "angle": 32,
+            "length": 960,
+            "spread": 34,
+            "count": 4,
+            "color": "#FFF0C8",
+            "intensity": 0.34,
+            "source": "morning rays through office window onto desk and forms"
+          }
+        ],
+        "beats": [
+          {
+            "at": 147,
+            "kind": "pulse",
+            "color": "#FFE296",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 3,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "outside-sky",
+          "k": 40
+        },
+        {
+          "id": "outside-trees",
+          "k": 4.2
+        },
+        {
+          "id": "booth-wall-clock",
+          "k": 1.3
+        },
+        {
+          "id": "actors-routine",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.6
+        }
+      ],
+      "ambient": [
+        "wall clock 07.00 ticks",
+        "lens glint flashes gently while wiped",
+        "window curtain sways softly",
+        "photocopier scan bar sweeps"
+      ],
+      "namedMoves": [
+        {
+          "move": "truck",
+          "at": 316,
+          "seconds": 2.27,
+          "beat": "kamera menyamping dari meja formulir dan receh fotokopi menuju antrean panjang dan kotak bekal tertutup"
+        }
+      ]
+    },
+    {
+      "id": "S03_Keraguan_SoreSepi",
+      "startFrame": 874,
+      "durationInFrames": 274,
+      "wordsFrom": 881,
+      "componentPath": "src/scenes/S03KeraguanSoreSepi.tsx",
+      "beat": "Babak 3 — Berkas Menumpuk, Gagang Kacamata Retak & Amplop Honor Tipis",
+      "archetypeId": "close-up-detail",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:cracked-glasses-tape-files",
+        "new:thin-honor-envelope-desk",
+        "kit:Figure(pak-haris)"
+      ],
+      "light": "night",
+      "anchor": {
+        "x": 540,
+        "y": 830
+      },
+      "cameraPreset": "focus-dive",
+      "objectMotionPresets": [
+        "puppet-sway",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 540,
+          "cy": 790,
+          "zoom": 1.06,
+          "ease": "glide",
+          "lens": 1,
+          "roll": 0
+        },
+        {
+          "at": 99,
+          "cx": 540,
+          "cy": 826,
+          "zoom": 1.28,
+          "ease": "glide",
+          "lens": 1,
+          "roll": -1
+        },
+        {
+          "at": 149,
+          "cx": 515,
+          "cy": 840,
+          "zoom": 1.36,
+          "ease": "settle",
+          "lens": 1,
+          "roll": -2
+        },
+        {
+          "at": 201,
+          "cx": 515,
+          "cy": 840,
+          "zoom": 1.36,
+          "ease": "glide",
+          "lens": 1.44,
+          "roll": -3
+        },
+        {
+          "at": 214,
+          "cx": 548,
+          "cy": 846,
+          "zoom": 1.22,
+          "ease": "settle",
+          "lens": 1.2,
+          "roll": 0
+        },
+        {
+          "at": 274,
+          "cx": 540,
+          "cy": 846,
+          "zoom": 1.26,
+          "ease": "glide",
+          "lens": 1.18,
+          "roll": 0
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "iris",
+        "origin": [
+          0.5,
+          0.52
+        ],
+        "durationInFrames": 18,
+        "move": "lingkaran menutup tepat pada kacamata baca retak di meja lalu membuka ke lompatan 15 tahun"
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "night"
+          },
+          {
+            "at": 193,
+            "mood": "tension"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 420,
+            "radius": 220,
+            "color": "#E6B87A",
+            "kind": "glow",
+            "flicker": 0.08,
+            "source": "dim yellow desk lamp over file stacks and cracked glasses"
+          },
+          {
+            "x": 290,
+            "y": 610,
+            "radius": 250,
+            "color": "#7AA4D6",
+            "kind": "glow",
+            "source": "cold dusk light entering empty kelurahan office window"
+          }
+        ],
+        "rays": [
+          {
+            "x": 290,
+            "y": 580,
+            "angle": 34,
+            "length": 920,
+            "spread": 26,
+            "count": 3,
+            "color": "#8FB6E0",
+            "intensity": 0.28,
+            "source": "cool evening dusk light across empty office"
+          }
+        ],
+        "beats": [
+          {
+            "at": 193,
+            "kind": "pulse",
+            "color": "#8FB6E0",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 5,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "outside-sky",
+          "k": 40
+        },
+        {
+          "id": "outside-trees",
+          "k": 4.2
+        },
+        {
+          "id": "booth-wall-clock",
+          "k": 1.3
+        },
+        {
+          "id": "actors-desk",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.6
+        }
+      ],
+      "ambient": [
+        "dust motes float slowly in dim lamp cone",
+        "desk lamp subtly flickers",
+        "curtain barely stirs in dusk air"
+      ],
+      "namedMoves": [
+        {
+          "move": "dolly-zoom",
+          "at": 149,
+          "seconds": 1.73,
+          "beat": "Pak Haris tetap ukuran sementara bilik kantor kosong dan jendela senja di belakang membesar menekan"
+        }
+      ]
+    },
+    {
+      "id": "S04_Lompatan_GedungBaru",
+      "startFrame": 1130,
+      "durationInFrames": 221,
+      "wordsFrom": 1136,
+      "componentPath": "src/scenes/S04LompatanGedungBaru.tsx",
+      "beat": "Babak 4 — Kartu 15 Tahun & Pak Haris Berambut Putih Datang Tanpa Kacamata",
+      "archetypeId": "cutaway",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:time-leap-card-15y",
+        "kit:Figure(pak-haris-old)"
+      ],
+      "light": "night",
+      "anchor": {
+        "x": 540,
+        "y": 820
+      },
+      "cameraPreset": "parallax-2-5d",
+      "objectMotionPresets": [
+        "spring-pop",
+        "pulse-ripple",
+        "puppet-sway"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 540,
+          "cy": 675,
+          "zoom": 1.1,
+          "ease": "snap"
+        },
+        {
+          "at": 34,
+          "cx": 540,
+          "cy": 685,
+          "zoom": 1.24,
+          "ease": "settle"
+        },
+        {
+          "at": 94,
+          "cx": 505,
+          "cy": 695,
+          "zoom": 1.18,
+          "ease": "glide"
+        },
+        {
+          "at": 172,
+          "cx": 540,
+          "cy": 895,
+          "zoom": 1.32,
+          "ease": "settle"
+        },
+        {
+          "at": 221,
+          "cx": 540,
+          "cy": 890,
+          "zoom": 1.28,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "light-leak",
+        "move": "sapuan cahaya pagi keemasan membawa Pak Haris di depan loket baru menuju sambutan hangat petugas muda"
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "cold"
+          },
+          {
+            "at": 135,
+            "mood": "day"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 500,
+            "radius": 260,
+            "color": "#E6EFEF",
+            "kind": "glow",
+            "source": "clean daylight inside renovated kelurahan service hall"
+          },
+          {
+            "x": 240,
+            "y": 720,
+            "radius": 220,
+            "color": "#9CC4EB",
+            "kind": "glow",
+            "source": "cool crisp morning window glow behind waiting counter"
+          }
+        ],
+        "rays": [
+          {
+            "x": 240,
+            "y": 700,
+            "angle": 30,
+            "length": 900,
+            "spread": 26,
+            "count": 3,
+            "color": "#D6E8F8",
+            "intensity": 0.28,
+            "source": "clean morning light entering wide renovated windows"
+          }
+        ],
+        "beats": [
+          {
+            "at": 168,
+            "kind": "flash",
+            "color": "#D8EEFF",
+            "length": 12
+          }
+        ]
+      },
+      "drift": 4,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "outside-sky",
+          "k": 40
+        },
+        {
+          "id": "outside-yard",
+          "k": 5.2
+        },
+        {
+          "id": "new-hall-wall",
+          "k": 2
+        },
+        {
+          "id": "new-counters",
+          "k": 1.25
+        },
+        {
+          "id": "actors-new",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.64
+        }
+      ],
+      "ambient": [
+        "bright morning dust drifts across new hall",
+        "courtyard trees sway softly outside wide window"
+      ],
+      "namedMoves": [
+        {
+          "move": "crane",
+          "at": 94,
+          "seconds": 2.6,
+          "beat": "kamera turun vertikal dari kartu 15 tahun menuju Pak Haris tua yang menyipitkan mata memegang formulir"
+        }
+      ]
+    },
+    {
+      "id": "S05_Payoff_KotakKacamata",
+      "startFrame": 1351,
+      "durationInFrames": 415,
+      "wordsFrom": 1358,
+      "componentPath": "src/scenes/S05PayoffKotakKacamata.tsx",
+      "beat": "Babak 5 — Petugas Muda, Kilas Anak Kecil & Kotak Kacamata Loket Pak Haris di Tiap Meja",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:glass-box-haris-label",
+        "kit:Figure(pak-haris-old)"
+      ],
+      "light": "gold",
+      "anchor": {
+        "x": 540,
+        "y": 850
+      },
+      "cameraPreset": "parallax-2-5d",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "puppet-sway",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 470,
+          "cy": 845,
+          "zoom": 1.18,
+          "ease": "glide"
+        },
+        {
+          "at": 83,
+          "cx": 520,
+          "cy": 822,
+          "zoom": 1.4,
+          "ease": "settle"
+        },
+        {
+          "at": 143,
+          "cx": 620,
+          "cy": 830,
+          "zoom": 1.26,
+          "ease": "settle"
+        },
+        {
+          "at": 193,
+          "cx": 555,
+          "cy": 828,
+          "zoom": 1.36,
+          "ease": "settle"
+        },
+        {
+          "at": 273,
+          "cx": 550,
+          "cy": 845,
+          "zoom": 1.24,
+          "ease": "glide"
+        },
+        {
+          "at": 357,
+          "cx": 540,
+          "cy": 855,
+          "zoom": 1,
+          "ease": "settle"
+        },
+        {
+          "at": 415,
+          "cx": 540,
+          "cy": 855,
+          "zoom": 0.99,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          },
+          {
+            "at": 275,
+            "mood": "gold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 240,
+            "y": 470,
+            "radius": 380,
+            "color": "#FFDD8A",
+            "kind": "glow",
+            "source": "golden morning sun pouring through wide windows of renovated kelurahan hall"
+          },
+          {
+            "x": 540,
+            "y": 740,
+            "radius": 280,
+            "color": "#FFF2C8",
+            "kind": "glow",
+            "source": "warm golden glint on Kacamata Loket Pak Haris glass boxes across counters",
+            "on": [
+              32,
+              420
+            ]
+          }
+        ],
+        "rays": [
+          {
+            "x": 240,
+            "y": 470,
+            "angle": 28,
+            "length": 1360,
+            "spread": 38,
+            "count": 6,
+            "color": "#FFDD8A",
+            "intensity": 0.42,
+            "source": "golden morning sun sweeping across every service desk and glass box"
+          }
+        ],
+        "beats": [
+          {
+            "at": 37,
+            "kind": "sweep",
+            "color": "#FFEAB0",
+            "length": 18
+          },
+          {
+            "at": 275,
+            "kind": "pulse",
+            "color": "#FFDD8A",
+            "length": 20
+          }
+        ]
+      },
+      "drift": 3,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "outside-sky",
+          "k": 40
+        },
+        {
+          "id": "outside-yard",
+          "k": 5.2
+        },
+        {
+          "id": "new-hall-wall",
+          "k": 2
+        },
+        {
+          "id": "new-counters",
+          "k": 1.25
+        },
+        {
+          "id": "actors-payoff",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.64
+        }
+      ],
+      "ambient": [
+        "golden morning dust sparkles across service hall",
+        "glass reading-glasses boxes catch warm morning glint",
+        "lush courtyard trees sway gently outside"
+      ],
+      "namedMoves": [
+        {
+          "move": "land",
+          "at": 273,
+          "seconds": 2.8,
+          "beat": "mendarat lebar membuka seluruh deretan meja layanan terang keemasan dengan kotak kacamata baca di tiap meja"
+        }
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "name": "office-morning-loop",
+      "atFrame": 8,
+      "volume": 0.05
+    },
+    {
+      "name": "page",
+      "atFrame": 68,
+      "volume": 0.27
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 133,
+      "volume": 0.15
+    },
+    {
+      "name": "tap",
+      "atFrame": 169,
+      "volume": 0.27
+    },
+    {
+      "name": "pop",
+      "atFrame": 175,
+      "volume": 0.26
+    },
+    {
+      "name": "ping",
+      "atFrame": 226,
+      "volume": 0.26
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 307,
+      "volume": 0.15
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 366,
+      "volume": 0.15
+    },
+    {
+      "name": "office-queue-loop",
+      "atFrame": 374,
+      "volume": 0.06
+    },
+    {
+      "name": "tick",
+      "atFrame": 381,
+      "volume": 0.27
+    },
+    {
+      "name": "cloth",
+      "atFrame": 418,
+      "volume": 0.26
+    },
+    {
+      "name": "tap",
+      "atFrame": 509,
+      "volume": 0.27
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 584,
+      "volume": 0.17
+    },
+    {
+      "name": "coin",
+      "atFrame": 680,
+      "volume": 0.28
+    },
+    {
+      "name": "photocopier-hum",
+      "atFrame": 699,
+      "volume": 0.16
+    },
+    {
+      "name": "clunk",
+      "atFrame": 816,
+      "volume": 0.26
+    },
+    {
+      "name": "empty-dusk-loop",
+      "atFrame": 880,
+      "volume": 0.04
+    },
+    {
+      "name": "knock",
+      "atFrame": 925,
+      "volume": 0.26
+    },
+    {
+      "name": "crack",
+      "atFrame": 971,
+      "volume": 0.26
+    },
+    {
+      "name": "pulse",
+      "atFrame": 1067,
+      "volume": 0.25
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 1124,
+      "volume": 0.16
+    },
+    {
+      "name": "tick",
+      "atFrame": 1138,
+      "volume": 0.26
+    },
+    {
+      "name": "ding",
+      "atFrame": 1158,
+      "volume": 0.31
+    },
+    {
+      "name": "new-hall-loop",
+      "atFrame": 1208,
+      "volume": 0.05
+    },
+    {
+      "name": "ping",
+      "atFrame": 1271,
+      "volume": 0.27
+    },
+    {
+      "name": "page",
+      "atFrame": 1294,
+      "volume": 0.25
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1353,
+      "volume": 0.17
+    },
+    {
+      "name": "golden-hall-loop",
+      "atFrame": 1365,
+      "volume": 0.05
+    },
+    {
+      "name": "glass-box-clink",
+      "atFrame": 1386,
+      "volume": 0.31
+    },
+    {
+      "name": "pop",
+      "atFrame": 1430,
+      "volume": 0.26
+    },
+    {
+      "name": "ping",
+      "atFrame": 1490,
+      "volume": 0.28
+    },
+    {
+      "name": "glass-box-clink",
+      "atFrame": 1602,
+      "volume": 0.32
+    },
+    {
+      "name": "ding",
+      "atFrame": 1624,
+      "volume": 0.3
+    },
+    {
+      "name": "sparkle",
+      "atFrame": 1704,
+      "volume": 0.29
+    }
+  ]
+}
