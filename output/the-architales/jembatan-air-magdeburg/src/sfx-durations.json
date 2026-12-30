@@ -1,0 +1,20 @@
+{
+  "canal-calm-loop": 180,
+  "ding": 36,
+  "hull-scrape-low": 54,
+  "load-tension-thud": 48,
+  "ping": 15,
+  "pop": 8,
+  "river-ambience-loop": 165,
+  "shallow-river-loop": 150,
+  "ship-horn-soft": 66,
+  "slide": 18,
+  "sparkle": 21,
+  "splash": 18,
+  "tap": 4,
+  "tick": 36,
+  "warm-swell": 54,
+  "water-displace-flow": 66,
+  "whoosh": 21,
+  "bed": 1440
+}

@@ -1,0 +1,1171 @@
+{
+  "project": "Jembatan Air Magdeburg — Kapal Kargo Berlayar di Atas Sungai Tanpa Menambah Beban Jembatan",
+  "version": "1.0.0",
+  "channel": "the-architales",
+  "format": "kisah-sejarah",
+  "staging": "pov-3d",
+  "fps": 30,
+  "composition": {
+    "id": "JembatanAirMagdeburg",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "totalDurationFrames": 1361
+  },
+  "cover": {
+    "badge": "THE ARCHITALES",
+    "title": "Jembatan Air Magdeburg"
+  },
+  "style": {
+    "selectionPath": ".motion/style-selection.yaml",
+    "directionPath": ".motion/style-direction.md",
+    "tokensPath": ".motion/style-tokens.json",
+    "motionPackage": "explorer-2-5d"
+  },
+  "requiredRemotionSkills": [
+    "remotion-best-practices",
+    "remotion-markup",
+    "remotion-captions",
+    "remotion-render"
+  ],
+  "audio": {
+    "narration": {
+      "file": "public/audio/narration.mp3",
+      "wordTimings": "public/audio/narration-words.json",
+      "manifest": ".motion/audio-manifest.json",
+      "durationSeconds": 44.56,
+      "durationFrames": 1337,
+      "startFrame": 0,
+      "volume": 1,
+      "engine": "edge-tts id-ID-ArdiNeural (rate +0%)",
+      "wordTimingMethod": "edge-tts-sentence-boundary-pause-aligned"
+    },
+    "music": {
+      "file": "public/sfx/bed.mp3",
+      "volume": 0.2
+    },
+    "sfxDir": "public/sfx",
+    "sfxGenerator": "scripts/make-bed.py"
+  },
+  "captions": {
+    "maxWordsPerGroup": 2,
+    "mergeWordsUpToChars": 3,
+    "centerY": 1344,
+    "switchOn": "spoken word start",
+    "stripPunctuation": true,
+    "replacements": [
+      {
+        "words": [
+          "dua",
+          "ribu",
+          "tiga"
+        ],
+        "text": "2003"
+      },
+      {
+        "words": [
+          "sembilan",
+          "ratus",
+          "delapan",
+          "belas",
+          "meter"
+        ],
+        "text": "918 meter"
+      },
+      {
+        "words": [
+          "empat",
+          "koma",
+          "dua",
+          "lima",
+          "meter"
+        ],
+        "text": "4,25 meter"
+      },
+      {
+        "words": [
+          "dua",
+          "belas",
+          "kilometer"
+        ],
+        "text": "12 km"
+      },
+      {
+        "words": [
+          "dua",
+          "puluh",
+          "empat",
+          "ribu",
+          "ton"
+        ],
+        "text": "24.000 ton"
+      }
+    ]
+  },
+  "jokeBeats": [],
+  "texture": {
+    "kit": "motion-kit/cinema/Texture.tsx",
+    "paper": 0.4,
+    "line": 0.32,
+    "rough": false,
+    "surfaces": [
+      {
+        "target": "room-walls-piers-and-steel-trough",
+        "layers": [
+          "plaster",
+          "stone"
+        ]
+      },
+      {
+        "target": "bridge-walkway-riverbank-and-sandbar",
+        "layers": [
+          "patches",
+          "sand"
+        ]
+      },
+      {
+        "target": "map-desk-scale-table-and-benches",
+        "layers": [
+          "wood",
+          "woodV"
+        ]
+      },
+      {
+        "target": "desk-cloth-and-harbor-pennant",
+        "layers": [
+          "fabric"
+        ]
+      },
+      {
+        "target": "elbe-riverbank-grass",
+        "layers": [
+          "grass"
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S01_Hook_KapalDiAtasSungai",
+      "startFrame": 0,
+      "durationInFrames": 173,
+      "wordsFrom": 1,
+      "componentPath": "src/scenes/S01HookKapalDiAtasSungai.tsx",
+      "beat": "Beat 1 — Inversion Hook",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:magdeburg-elbe-bridge-3d",
+        "new:pillar-constant-load-indicator-3d",
+        "kit:Person(modern-pedestrian)"
+      ],
+      "light": "warm",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "puppet-sway",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S01a",
+          "start": 0,
+          "end": 3.9,
+          "drift": 2,
+          "focus": 35,
+          "dof": 0.16,
+          "keys": [
+            {
+              "at": 0,
+              "pos": [
+                -6.5,
+                2,
+                -24
+              ],
+              "target": [
+                2,
+                8,
+                12
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 117,
+              "pos": [
+                -4.8,
+                2.2,
+                -19
+              ],
+              "target": [
+                2,
+                8.4,
+                14
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S01b",
+          "start": 3.9,
+          "end": 5.77,
+          "drift": 1.6,
+          "focus": 6.2,
+          "dof": 0.24,
+          "keys": [
+            {
+              "at": 117,
+              "pos": [
+                5.5,
+                7.2,
+                -5
+              ],
+              "target": [
+                0,
+                6.4,
+                0.5
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 173,
+              "pos": [
+                4.2,
+                6.8,
+                -3.8
+              ],
+              "target": [
+                0,
+                6.4,
+                0.5
+              ],
+              "ease": "settle"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "cut",
+        "reason": "Potong langsung pada ketukan dari indikator beban tetap ke meja peta Jerman di S02."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          },
+          {
+            "at": 117,
+            "mood": "aha"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 230,
+            "radius": 340,
+            "color": "#FFE2A8",
+            "kind": "glow",
+            "source": "sunlight over River Elbe valley"
+          },
+          {
+            "x": 550,
+            "y": 270,
+            "radius": 280,
+            "color": "#22C55E",
+            "kind": "glow",
+            "source": "constant pier load indicator glow"
+          }
+        ],
+        "rays": [
+          {
+            "x": 540,
+            "y": 210,
+            "angle": 102,
+            "length": 1360,
+            "spread": 28,
+            "count": 5,
+            "color": "#FFE2A8",
+            "intensity": 0.32,
+            "source": "daylight Elbe valley rays"
+          }
+        ],
+        "beats": [
+          {
+            "at": 121,
+            "kind": "sweep",
+            "color": "#B7E7F5",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 2,
+      "impacts": [],
+      "ambient": [
+        "clouds drift over Elbe valley",
+        "two ships pass at two elevations",
+        "harbor pennant sway"
+      ]
+    },
+    {
+      "id": "S02_Skala_Magdeburg2003",
+      "startFrame": 173,
+      "durationInFrames": 277,
+      "wordsFrom": 180,
+      "componentPath": "src/scenes/S02SkalaMagdeburg2003.tsx",
+      "beat": "Beat 2 — Peta Magdeburg & Skala 918 m × 4,25 m",
+      "archetypeId": "close-up-detail",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:germany-canal-map-table-3d",
+        "new:bridge-walkway-scale-918m-3d",
+        "kit:Person(modern-pedestrian)"
+      ],
+      "light": "warm",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "puppet-sway"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S02a",
+          "start": 5.77,
+          "end": 10.27,
+          "drift": 1.5,
+          "focus": 2.9,
+          "dof": 0.28,
+          "keys": [
+            {
+              "at": 173,
+              "pos": [
+                1.1,
+                2.1,
+                -2.5
+              ],
+              "target": [
+                3,
+                0.78,
+                -0.4
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 308,
+              "pos": [
+                1.55,
+                1.85,
+                -2
+              ],
+              "target": [
+                3,
+                0.78,
+                -0.4
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S02b",
+          "start": 10.27,
+          "end": 15,
+          "drift": 2,
+          "focus": 45,
+          "dof": 0.14,
+          "keys": [
+            {
+              "at": 308,
+              "pos": [
+                18.5,
+                9.6,
+                -32
+              ],
+              "target": [
+                -1,
+                8,
+                14
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 450,
+              "pos": [
+                14,
+                10.2,
+                -24.5
+              ],
+              "target": [
+                -1,
+                8.2,
+                16
+              ],
+              "ease": "settle"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 12,
+        "reason": "Peralihan suasana dari skala jembatan modern ke kilas balik kendala rute memutar 12 km dan beban pilar di Beat 3."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          }
+        ],
+        "lights": [
+          {
+            "x": 480,
+            "y": 310,
+            "radius": 300,
+            "color": "#FFF3C8",
+            "kind": "glow",
+            "source": "engineering office map desk window light"
+          },
+          {
+            "x": 540,
+            "y": 230,
+            "radius": 340,
+            "color": "#FFE2A8",
+            "kind": "glow",
+            "source": "sunlight shimmer across 918m water trough"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 45,
+            "kind": "pulse",
+            "color": "#F4B62F",
+            "length": 18
+          }
+        ]
+      },
+      "drift": 2,
+      "impacts": [],
+      "ambient": [
+        "map pin pulse on Magdeburg",
+        "window dust in map room",
+        "water ripple along 918m canal trough"
+      ]
+    },
+    {
+      "id": "S03_Ancaman_ElbeSurutBeban",
+      "startFrame": 438,
+      "durationInFrames": 282,
+      "wordsFrom": 444,
+      "componentPath": "src/scenes/S03AncamanElbeSurutBeban.tsx",
+      "beat": "Beat 3 — Rute Memutar 12 km & Pertanyaan Beban Pilar",
+      "archetypeId": "comparison",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "flow-arrow-connector",
+        "new:shallow-elbe-detour-12km-3d",
+        "new:pillar-heavy-load-question-3d"
+      ],
+      "light": "night",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "pulse-ripple",
+        "kinetic-whip",
+        "spring-pop"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S03a",
+          "start": 14.6,
+          "end": 19.23,
+          "drift": 3.6,
+          "focus": 31,
+          "dof": 0.16,
+          "keys": [
+            {
+              "at": 438,
+              "pos": [
+                -13,
+                4.4,
+                -22
+              ],
+              "target": [
+                2,
+                1.8,
+                8
+              ],
+              "roll": -2.2,
+              "ease": "glide"
+            },
+            {
+              "at": 577,
+              "pos": [
+                -9.8,
+                3.9,
+                -17
+              ],
+              "target": [
+                2,
+                1.9,
+                9.5
+              ],
+              "roll": 1.8,
+              "ease": "snap"
+            }
+          ]
+        },
+        {
+          "id": "S03b",
+          "start": 19.23,
+          "end": 24,
+          "drift": 4,
+          "focus": 21,
+          "dof": 0.18,
+          "keys": [
+            {
+              "at": 577,
+              "pos": [
+                10.5,
+                2,
+                -14.5
+              ],
+              "target": [
+                -1.2,
+                5.4,
+                4
+              ],
+              "roll": -3.2,
+              "ease": "glide"
+            },
+            {
+              "at": 720,
+              "pos": [
+                8.2,
+                2.3,
+                -11.2
+              ],
+              "target": [
+                -1.2,
+                5.6,
+                5
+              ],
+              "roll": 2.8,
+              "ease": "snap"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "iris",
+        "origin": [
+          0.5,
+          0.46
+        ],
+        "durationInFrames": 18,
+        "reason": "Bukaan iris dari pusat panah beban pilar menuju analogi baskom timbangan dan prinsip Archimedes di S04."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "tension"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 250,
+            "radius": 320,
+            "color": "#93C5FD",
+            "kind": "glow",
+            "source": "overcast Elbe valley tension sky"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 222,
+            "kind": "flash",
+            "color": "#EF4444",
+            "length": 14
+          }
+        ]
+      },
+      "drift": 4,
+      "impacts": [
+        222
+      ],
+      "ambient": [
+        "shallow river ripples around sandbar",
+        "red warning beacon pulse",
+        "pulsing downward load arrows on pier"
+      ]
+    },
+    {
+      "id": "S04_Rahasia_BaskomDanArchimedes",
+      "startFrame": 702,
+      "durationInFrames": 395,
+      "wordsFrom": 708,
+      "componentPath": "src/scenes/S04RahasiaBaskomDanArchimedes.tsx",
+      "beat": "Beat 4 — Baskom Timbangan, Penampang Palung 4,25 m & Beban Konstan",
+      "archetypeId": "cutaway",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "flow-arrow-connector",
+        "product-ui-panel",
+        "new:basin-scale-archimedes-table-3d",
+        "new:scale-needle-steady-detail-3d",
+        "new:trough-425m-displacement-cutaway-3d",
+        "new:pillar-constant-meter-3d"
+      ],
+      "light": "night",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S04a",
+          "start": 23.4,
+          "end": 26.13,
+          "drift": 1.5,
+          "focus": 2.8,
+          "dof": 0.28,
+          "keys": [
+            {
+              "at": 702,
+              "pos": [
+                1.2,
+                1.85,
+                -2.5
+              ],
+              "target": [
+                3,
+                0.88,
+                -0.4
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 784,
+              "pos": [
+                1.55,
+                1.72,
+                -2
+              ],
+              "target": [
+                3,
+                0.88,
+                -0.4
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S04b",
+          "start": 26.13,
+          "end": 30.8,
+          "drift": 1.4,
+          "focus": 2,
+          "dof": 0.3,
+          "keys": [
+            {
+              "at": 784,
+              "pos": [
+                4.65,
+                1.34,
+                -1.75
+              ],
+              "target": [
+                3,
+                0.88,
+                -0.4
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 924,
+              "pos": [
+                4.25,
+                1.3,
+                -1.4
+              ],
+              "target": [
+                3,
+                0.88,
+                -0.4
+              ],
+              "ease": "snap"
+            }
+          ]
+        },
+        {
+          "id": "S04c",
+          "start": 30.8,
+          "end": 34.73,
+          "drift": 1.8,
+          "focus": 6.5,
+          "dof": 0.24,
+          "keys": [
+            {
+              "at": 924,
+              "pos": [
+                -5.2,
+                7.6,
+                -5.8
+              ],
+              "target": [
+                0,
+                6.8,
+                0
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1042,
+              "pos": [
+                -3.8,
+                7.3,
+                -4.4
+              ],
+              "target": [
+                0,
+                6.8,
+                0
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S04d",
+          "start": 34.73,
+          "end": 36.57,
+          "drift": 1.6,
+          "focus": 28,
+          "dof": 0.18,
+          "keys": [
+            {
+              "at": 1042,
+              "pos": [
+                13.5,
+                10.8,
+                -21
+              ],
+              "target": [
+                -1,
+                6.8,
+                6
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1097,
+              "pos": [
+                10.4,
+                10.2,
+                -16.5
+              ],
+              "target": [
+                -1,
+                7,
+                7
+              ],
+              "ease": "snap"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "light-leak",
+        "reason": "Sapuan cahaya senja emas membawa penonton menuju warisan dua kanal utama Jerman di S05."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "aha"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 240,
+            "radius": 340,
+            "color": "#38BDF8",
+            "kind": "glow",
+            "source": "analytical Archimedes water cutaway glow"
+          }
+        ],
+        "rays": [
+          {
+            "x": 540,
+            "y": 220,
+            "angle": 96,
+            "length": 1320,
+            "spread": 26,
+            "count": 4,
+            "color": "#BAE6FD",
+            "intensity": 0.3,
+            "source": "cutaway lab key rays"
+          }
+        ],
+        "beats": [
+          {
+            "at": 176,
+            "kind": "pulse",
+            "color": "#FFD166",
+            "length": 18
+          },
+          {
+            "at": 384,
+            "kind": "sweep",
+            "color": "#22C55E",
+            "length": 18
+          }
+        ]
+      },
+      "drift": 1.8,
+      "impacts": [],
+      "ambient": [
+        "basin overflow droplets into side tray",
+        "steady scale needle hold",
+        "displaced water flow arrows out of 4.25m trough",
+        "constant green load meter pulse"
+      ]
+    },
+    {
+      "id": "S05_Warisan_DuaKanalJerman",
+      "startFrame": 1097,
+      "durationInFrames": 264,
+      "wordsFrom": 1103,
+      "componentPath": "src/scenes/S05WarisanDuaKanalJerman.tsx",
+      "beat": "Beat 5 — 24.000 Ton Baja, Dua Kanal Utama & Payoff",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:golden-hour-water-bridge-panorama-3d",
+        "new:material-and-canals-badges-3d",
+        "kit:Person(modern-pedestrian)"
+      ],
+      "light": "gold",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "staggered-cascade",
+        "spring-pop",
+        "puppet-sway"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S05a",
+          "start": 36.57,
+          "end": 42.13,
+          "drift": 1.5,
+          "focus": 18,
+          "dof": 0.22,
+          "keys": [
+            {
+              "at": 1097,
+              "pos": [
+                -5.2,
+                8.6,
+                -14.5
+              ],
+              "target": [
+                1.2,
+                9.4,
+                2.5
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1264,
+              "pos": [
+                -3.9,
+                8.8,
+                -11.5
+              ],
+              "target": [
+                1,
+                9.5,
+                3.8
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S05b",
+          "start": 42.13,
+          "end": 45.37,
+          "drift": 1.5,
+          "focus": 54,
+          "dof": 0.14,
+          "keys": [
+            {
+              "at": 1264,
+              "pos": [
+                17,
+                11.4,
+                -35
+              ],
+              "target": [
+                -1.5,
+                6.2,
+                14
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1337,
+              "pos": [
+                24,
+                13.8,
+                -47
+              ],
+              "target": [
+                -1.5,
+                6.6,
+                18
+              ],
+              "ease": "settle"
+            },
+            {
+              "at": 1361,
+              "pos": [
+                24.8,
+                14.1,
+                -48.2
+              ],
+              "target": [
+                -1.5,
+                6.6,
+                18.4
+              ],
+              "ease": "glide"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": null,
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "gold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 230,
+            "radius": 360,
+            "color": "#FFDD8A",
+            "kind": "glow",
+            "source": "warm golden twilight sun over Magdeburg water bridge"
+          }
+        ],
+        "rays": [
+          {
+            "x": 520,
+            "y": 205,
+            "angle": 112,
+            "length": 1420,
+            "spread": 32,
+            "count": 5,
+            "color": "#FFDD8A",
+            "intensity": 0.42,
+            "source": "golden twilight Elbe crossing rays"
+          }
+        ],
+        "beats": [
+          {
+            "at": 214,
+            "kind": "pulse",
+            "color": "#FFDD8A",
+            "length": 24
+          }
+        ]
+      },
+      "drift": 1.5,
+      "impacts": [],
+      "ambient": [
+        "golden twilight dust over water bridge",
+        "gentle golden ripples on canal and river",
+        "smooth vessel passage on both levels"
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "name": "river-ambience-loop",
+      "atFrame": 0,
+      "volume": 0.05
+    },
+    {
+      "name": "ship-horn-soft",
+      "atFrame": 41,
+      "volume": 0.17
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 117,
+      "volume": 0.16
+    },
+    {
+      "name": "sparkle",
+      "atFrame": 144,
+      "volume": 0.3
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 175,
+      "volume": 0.16
+    },
+    {
+      "name": "ping",
+      "atFrame": 218,
+      "volume": 0.3
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 308,
+      "volume": 0.17
+    },
+    {
+      "name": "slide",
+      "atFrame": 324,
+      "volume": 0.15
+    },
+    {
+      "name": "tick",
+      "atFrame": 390,
+      "volume": 0.29
+    },
+    {
+      "name": "shallow-river-loop",
+      "atFrame": 440,
+      "volume": 0.07
+    },
+    {
+      "name": "tap",
+      "atFrame": 491,
+      "volume": 0.27
+    },
+    {
+      "name": "hull-scrape-low",
+      "atFrame": 561,
+      "volume": 0.16
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 577,
+      "volume": 0.17
+    },
+    {
+      "name": "load-tension-thud",
+      "atFrame": 656,
+      "volume": 0.33
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 706,
+      "volume": 0.16
+    },
+    {
+      "name": "pop",
+      "atFrame": 743,
+      "volume": 0.28
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 784,
+      "volume": 0.15
+    },
+    {
+      "name": "splash",
+      "atFrame": 831,
+      "volume": 0.18
+    },
+    {
+      "name": "ping",
+      "atFrame": 880,
+      "volume": 0.32
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 924,
+      "volume": 0.17
+    },
+    {
+      "name": "water-displace-flow",
+      "atFrame": 974,
+      "volume": 0.17
+    },
+    {
+      "name": "ding",
+      "atFrame": 1082,
+      "volume": 0.34
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1100,
+      "volume": 0.17
+    },
+    {
+      "name": "canal-calm-loop",
+      "atFrame": 1125,
+      "volume": 0.04
+    },
+    {
+      "name": "ding",
+      "atFrame": 1159,
+      "volume": 0.3
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 1264,
+      "volume": 0.15
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1311,
+      "volume": 0.17
+    }
+  ]
+}
