@@ -1,0 +1,21 @@
+{
+  "beam-rotate-hum": 66,
+  "blare": 24,
+  "city-traffic-loop": 150,
+  "ding": 36,
+  "floodlight-hum": 60,
+  "heavy-traffic-loop": 150,
+  "highway-flow-loop": 180,
+  "hydraulic-pump-rise": 66,
+  "ping": 15,
+  "pulse": 21,
+  "scaffold-slam-thud": 48,
+  "slide": 18,
+  "smooth-turn-lock": 48,
+  "sparkle": 21,
+  "tap": 4,
+  "tick": 36,
+  "warm-swell": 54,
+  "whoosh": 21,
+  "bed": 1800
+}

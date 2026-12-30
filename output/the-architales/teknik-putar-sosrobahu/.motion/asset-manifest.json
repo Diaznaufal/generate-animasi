@@ -1,0 +1,50 @@
+{
+  "project": "teknik-putar-sosrobahu",
+  "preset": "faceless-2d-cutout",
+  "staging": "pov-3d",
+  "tokensSource": ".motion/style-tokens.json",
+  "assets": [
+    {
+      "id": "building-shell-basic",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "Architectural shell primitives across S01, S03, S04, S05"
+    },
+    {
+      "id": "room-module-basic",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "Project drafting room plaster walls and corridor window opening in S02a and S04a"
+    },
+    {
+      "id": "flow-arrow-connector",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "3D-projected rotation arc, hydraulic pressure arrows, and traffic flow indicators in S01, S03, S04"
+    },
+    {
+      "id": "product-ui-panel",
+      "source": "catalog",
+      "renderer": "html-css",
+      "usage": "Hydraulic pressure gauge dial (78 kg/cm2) and LPBH telemetry panel in S04c"
+    },
+    {
+      "id": "sosrobahu-worlds-3d",
+      "source": "src/pov/SosrobahuWorlds.tsx",
+      "renderer": "svg",
+      "usage": "Jalan Ahmad Yani 6-lane corridor, median piers with 22m rotating pier heads, 27 July 1988 floodlit night site, Tanjung Priok traffic & scaffolding blockade, LPBH 80cm cutaway chamber, and golden-hour Tol Wiyoto Wiyono"
+    },
+    {
+      "id": "sosrobahu-props-3d",
+      "source": "src/pov/SosrobahuProps.tsx",
+      "renderer": "svg",
+      "usage": "affineTo Jakarta Timur-Tanjung Priok map, Ir. Tjokorda Raka Sukawati name card, ceramic plate & oil analogy bench, 80cm LPBH cast-iron discs & 78 kg/cm2 gauge, vehicles, scaffolding barricades, patent cards, safety pennant, wooden crates, and mini citation card"
+    },
+    {
+      "id": "kit:Person",
+      "source": "src/art/Kit.tsx + src/pov/person.tsx",
+      "renderer": "svg",
+      "usage": "Modern faceless highway technician (safety vest and hard hat) in S01a and S05a"
+    }
+  ]
+}
