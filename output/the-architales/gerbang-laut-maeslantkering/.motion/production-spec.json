@@ -1,0 +1,1184 @@
+{
+  "project": "Gerbang Laut Maeslantkering — Gerbang Baja Berongga yang Sengaja Ditenggelamkan",
+  "version": "1.0.0",
+  "channel": "the-architales",
+  "format": "kisah-sejarah",
+  "staging": "pov-3d",
+  "fps": 30,
+  "composition": {
+    "id": "GerbangLautMaeslantkering",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "totalDurationFrames": 1608
+  },
+  "cover": {
+    "badge": "THE ARCHITALES",
+    "title": "Gerbang Laut Maeslantkering"
+  },
+  "style": {
+    "selectionPath": ".motion/style-selection.yaml",
+    "directionPath": ".motion/style-direction.md",
+    "tokensPath": ".motion/style-tokens.json",
+    "motionPackage": "explorer-2-5d"
+  },
+  "requiredRemotionSkills": [
+    "remotion-best-practices",
+    "remotion-markup",
+    "remotion-captions",
+    "remotion-render"
+  ],
+  "audio": {
+    "narration": {
+      "file": "public/audio/narration.mp3",
+      "wordTimings": "public/audio/narration-words.json",
+      "manifest": ".motion/audio-manifest.json",
+      "durationSeconds": 52.78,
+      "durationFrames": 1584,
+      "startFrame": 0,
+      "volume": 1,
+      "engine": "edge-tts id-ID-ArdiNeural (rate +0%)",
+      "wordTimingMethod": "edge-tts-word-boundary"
+    },
+    "music": {
+      "file": "public/sfx/bed.mp3",
+      "volume": 0.2
+    },
+    "sfxDir": "public/sfx",
+    "sfxGenerator": "scripts/make-bed.py"
+  },
+  "captions": {
+    "maxWordsPerGroup": 2,
+    "mergeWordsUpToChars": 3,
+    "centerY": 1344,
+    "switchOn": "spoken word start",
+    "stripPunctuation": true,
+    "replacements": [
+      {
+        "words": [
+          "tujuh",
+          "lantai"
+        ],
+        "text": "7 lantai"
+      },
+      {
+        "words": [
+          "sembilan",
+          "belas",
+          "sembilan",
+          "puluh",
+          "tujuh"
+        ],
+        "text": "1997"
+      },
+      {
+        "words": [
+          "tiga",
+          "ratus",
+          "enam",
+          "puluh",
+          "meter"
+        ],
+        "text": "360 meter"
+      },
+      {
+        "words": [
+          "sembilan",
+          "belas",
+          "lima",
+          "puluh",
+          "tiga"
+        ],
+        "text": "1953"
+      },
+      {
+        "words": [
+          "tiga",
+          "meter"
+        ],
+        "text": "3 meter"
+      },
+      {
+        "words": [
+          "sepuluh",
+          "meter"
+        ],
+        "text": "10 meter"
+      },
+      {
+        "words": [
+          "dua",
+          "ribu",
+          "dua",
+          "puluh",
+          "tiga"
+        ],
+        "text": "2023"
+      }
+    ]
+  },
+  "jokeBeats": [],
+  "texture": {
+    "kit": "motion-kit/cinema/Texture.tsx",
+    "paper": 0.4,
+    "line": 0.32,
+    "rough": false,
+    "surfaces": [
+      {
+        "target": "concrete-docks-pivot-chamber-and-walls",
+        "layers": [
+          "plaster",
+          "stone"
+        ]
+      },
+      {
+        "target": "quay-pavement-canal-sill-and-dike",
+        "layers": [
+          "patches",
+          "sand"
+        ]
+      },
+      {
+        "target": "control-desk-demo-table-and-crates",
+        "layers": [
+          "wood",
+          "woodV"
+        ]
+      },
+      {
+        "target": "table-cloth-and-harbor-windsock",
+        "layers": [
+          "fabric"
+        ]
+      },
+      {
+        "target": "dutch-dike-grass",
+        "layers": [
+          "grass"
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S01_Hook_GerbangBerongga",
+      "startFrame": 0,
+      "durationInFrames": 213,
+      "wordsFrom": 3,
+      "componentPath": "src/scenes/S01HookGerbangBerongga.tsx",
+      "beat": "Beat 1 — Inversion Hook",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:maeslantkering-canal-gates-3d",
+        "new:ballast-chamber-cutaway-3d",
+        "kit:Person(modern-port-technician)"
+      ],
+      "light": "warm",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "puppet-sway",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S01a",
+          "start": 0,
+          "end": 3.77,
+          "drift": 2.2,
+          "focus": 38,
+          "dof": 0.16,
+          "keys": [
+            {
+              "at": 0,
+              "pos": [
+                -5.2,
+                4.2,
+                -24
+              ],
+              "target": [
+                2,
+                11.8,
+                16
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 113,
+              "pos": [
+                -3.8,
+                4.4,
+                -19.5
+              ],
+              "target": [
+                2.5,
+                12.2,
+                18
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S01b",
+          "start": 3.77,
+          "end": 7.1,
+          "drift": 2,
+          "focus": 18,
+          "dof": 0.2,
+          "keys": [
+            {
+              "at": 113,
+              "pos": [
+                -9.5,
+                -2.4,
+                -14
+              ],
+              "target": [
+                1.5,
+                -1.2,
+                3
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 213,
+              "pos": [
+                -7.4,
+                -1.9,
+                -11
+              ],
+              "target": [
+                1.8,
+                -1,
+                4
+              ],
+              "ease": "settle"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "cut",
+        "reason": "Potong langsung pada ketukan dari irisan tangki pemberat ke meja peta ruang kontrol Hoek van Holland."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          },
+          {
+            "at": 113,
+            "mood": "cold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 240,
+            "radius": 340,
+            "color": "#FFE2A8",
+            "kind": "glow",
+            "source": "sunlight over Nieuwe Waterweg canal"
+          },
+          {
+            "x": 560,
+            "y": 230,
+            "radius": 300,
+            "color": "#BAE6FD",
+            "kind": "glow",
+            "source": "underwater ballast cutaway key light"
+          }
+        ],
+        "rays": [
+          {
+            "x": 540,
+            "y": 210,
+            "angle": 102,
+            "length": 1360,
+            "spread": 28,
+            "count": 5,
+            "color": "#FFE2A8",
+            "intensity": 0.32,
+            "source": "daylight coastal harbor rays"
+          }
+        ],
+        "beats": [
+          {
+            "at": 117,
+            "kind": "sweep",
+            "color": "#BAE6FD",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 2.2,
+      "impacts": [],
+      "ambient": [
+        "clouds drift over Rotterdam canal",
+        "harbor windsock sway",
+        "ballast intake water bubbles"
+      ]
+    },
+    {
+      "id": "S02_Lokasi_HoekVanHolland1997",
+      "startFrame": 213,
+      "durationInFrames": 345,
+      "wordsFrom": 219,
+      "componentPath": "src/scenes/S02LokasiHoekVanHolland1997.tsx",
+      "beat": "Beat 2 — Peta Hoek van Holland 1997 & Kanal 360 Meter",
+      "archetypeId": "close-up-detail",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:netherlands-rotterdam-map-table-3d",
+        "new:nieuwe-waterweg-360m-canal-3d",
+        "new:cargo-container-ship-3d"
+      ],
+      "light": "warm",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "puppet-sway"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S02a",
+          "start": 7.1,
+          "end": 13.33,
+          "drift": 1.5,
+          "focus": 3,
+          "dof": 0.3,
+          "keys": [
+            {
+              "at": 213,
+              "pos": [
+                1.2,
+                2.05,
+                -2.5
+              ],
+              "target": [
+                3,
+                0.78,
+                -0.4
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 400,
+              "pos": [
+                1.65,
+                1.82,
+                -2
+              ],
+              "target": [
+                3,
+                0.78,
+                -0.4
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S02b",
+          "start": 13.33,
+          "end": 18.6,
+          "drift": 2,
+          "focus": 68,
+          "dof": 0.14,
+          "keys": [
+            {
+              "at": 400,
+              "pos": [
+                -26,
+                11.5,
+                -52
+              ],
+              "target": [
+                2,
+                5,
+                18
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 558,
+              "pos": [
+                -20,
+                13,
+                -40
+              ],
+              "target": [
+                2.5,
+                5.5,
+                22
+              ],
+              "ease": "glide"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 12,
+        "reason": "Peralihan suasana dari ruang kontrol dan panorama kanal 360 meter ke kilas balik badai Laut Utara 1953 di Beat 3."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          }
+        ],
+        "lights": [
+          {
+            "x": 480,
+            "y": 310,
+            "radius": 300,
+            "color": "#FFF3C8",
+            "kind": "glow",
+            "source": "control room map desk lamp"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 36,
+            "kind": "pulse",
+            "color": "#F4B62F",
+            "length": 18
+          }
+        ]
+      },
+      "drift": 2,
+      "impacts": [],
+      "ambient": [
+        "map pin pulse on Hoek van Holland",
+        "control room window light dust",
+        "cargo ship wake ripples"
+      ]
+    },
+    {
+      "id": "S03_Ancaman_Badai1953Blokade",
+      "startFrame": 546,
+      "durationInFrames": 284,
+      "wordsFrom": 552,
+      "componentPath": "src/scenes/S03AncamanBadai1953Blokade.tsx",
+      "beat": "Beat 3 — Ancaman Badai Laut Utara 1953 & Blokade Kapal Kargo",
+      "archetypeId": "comparison",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "flow-arrow-connector",
+        "new:north-sea-1953-dike-storm-3d",
+        "new:permanent-dam-ship-blockade-3d"
+      ],
+      "light": "night",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "pulse-ripple",
+        "kinetic-whip",
+        "spring-pop"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S03a",
+          "start": 18.2,
+          "end": 23.27,
+          "drift": 4.2,
+          "focus": 28,
+          "dof": 0.16,
+          "keys": [
+            {
+              "at": 546,
+              "pos": [
+                14.5,
+                6.4,
+                -22
+              ],
+              "target": [
+                -2,
+                1.8,
+                4
+              ],
+              "roll": -3,
+              "ease": "glide"
+            },
+            {
+              "at": 698,
+              "pos": [
+                11.2,
+                5.5,
+                -17
+              ],
+              "target": [
+                -1.5,
+                1.6,
+                5.5
+              ],
+              "roll": 2,
+              "ease": "snap"
+            }
+          ]
+        },
+        {
+          "id": "S03b",
+          "start": 23.27,
+          "end": 27.67,
+          "drift": 4.8,
+          "focus": 34,
+          "dof": 0.18,
+          "keys": [
+            {
+              "at": 698,
+              "pos": [
+                -14,
+                2.65,
+                -26
+              ],
+              "target": [
+                2,
+                4.2,
+                8
+              ],
+              "roll": -4,
+              "ease": "glide"
+            },
+            {
+              "at": 830,
+              "pos": [
+                -11,
+                3.1,
+                -20.5
+              ],
+              "target": [
+                2,
+                4.5,
+                9.5
+              ],
+              "roll": 3.5,
+              "ease": "snap"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "iris",
+        "origin": [
+          0.5,
+          0.48
+        ],
+        "durationInFrames": 18,
+        "reason": "Bukaan iris dari kanal terblokir menuju peraga botol kosong dan rahasia rekayasa Maeslantkering di S04."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "tension"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 250,
+            "radius": 320,
+            "color": "#93C5FD",
+            "kind": "glow",
+            "source": "North Sea storm cloud lightning glow"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 175,
+            "kind": "flash",
+            "color": "#EF4444",
+            "length": 14
+          }
+        ]
+      },
+      "drift": 4.8,
+      "impacts": [
+        175
+      ],
+      "ambient": [
+        "slanted North Sea storm rain",
+        "high surge foam against dike",
+        "red blockade cross blink"
+      ]
+    },
+    {
+      "id": "S04_Rahasia_BotolBOSBallJoint",
+      "startFrame": 812,
+      "durationInFrames": 464,
+      "wordsFrom": 818,
+      "componentPath": "src/scenes/S04RahasiaBotolBOSBallJoint.tsx",
+      "beat": "Beat 4 — Analogi Botol, Komputer BOS +3 m, Tangki Pemberat & Engsel Bola 10 m",
+      "archetypeId": "cutaway",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "flow-arrow-connector",
+        "product-ui-panel",
+        "new:bottle-buoyancy-table-3d",
+        "new:bos-console-floating-gates-3d",
+        "new:ballast-valve-sinking-cutaway-3d",
+        "new:ball-joint-10m-chamber-3d",
+        "kit:Person(modern-port-technician)"
+      ],
+      "light": "night",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S04a",
+          "start": 27.07,
+          "end": 30.07,
+          "drift": 1.5,
+          "focus": 2.9,
+          "dof": 0.3,
+          "keys": [
+            {
+              "at": 812,
+              "pos": [
+                1.25,
+                1.95,
+                -2.5
+              ],
+              "target": [
+                3,
+                0.92,
+                -0.4
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 902,
+              "pos": [
+                1.6,
+                1.8,
+                -2
+              ],
+              "target": [
+                3,
+                0.92,
+                -0.4
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S04b",
+          "start": 30.07,
+          "end": 35.57,
+          "drift": 1.8,
+          "focus": 44,
+          "dof": 0.16,
+          "keys": [
+            {
+              "at": 902,
+              "pos": [
+                -16,
+                9.2,
+                -32
+              ],
+              "target": [
+                3,
+                4,
+                12
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1067,
+              "pos": [
+                -12,
+                8.6,
+                -25
+              ],
+              "target": [
+                3.5,
+                4.2,
+                14
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S04c",
+          "start": 35.57,
+          "end": 38.93,
+          "drift": 2,
+          "focus": 18,
+          "dof": 0.22,
+          "keys": [
+            {
+              "at": 1067,
+              "pos": [
+                10.5,
+                -1.8,
+                -14
+              ],
+              "target": [
+                -1,
+                -0.6,
+                2.5
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1168,
+              "pos": [
+                8.2,
+                -1.2,
+                -10.5
+              ],
+              "target": [
+                -0.8,
+                -0.5,
+                3.2
+              ],
+              "ease": "snap"
+            }
+          ]
+        },
+        {
+          "id": "S04d",
+          "start": 38.93,
+          "end": 42.53,
+          "drift": 1.5,
+          "focus": 20,
+          "dof": 0.2,
+          "keys": [
+            {
+              "at": 1168,
+              "pos": [
+                -7.8,
+                1.6,
+                -15.5
+              ],
+              "target": [
+                1.5,
+                5.2,
+                3
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1276,
+              "pos": [
+                -6,
+                2.1,
+                -12
+              ],
+              "target": [
+                1.5,
+                5.5,
+                4
+              ],
+              "ease": "snap"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "light-leak",
+        "reason": "Sapuan cahaya pagi emas membawa penonton menuju penutupan darurat Desember 2023 di S05."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "aha"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 240,
+            "radius": 340,
+            "color": "#38BDF8",
+            "kind": "glow",
+            "source": "BOS console & analytical hydraulic glow"
+          }
+        ],
+        "rays": [
+          {
+            "x": 540,
+            "y": 220,
+            "angle": 96,
+            "length": 1320,
+            "spread": 26,
+            "count": 4,
+            "color": "#BAE6FD",
+            "intensity": 0.3,
+            "source": "ball joint chamber key rays"
+          }
+        ],
+        "beats": [
+          {
+            "at": 103,
+            "kind": "pulse",
+            "color": "#38BDF8",
+            "length": 18
+          },
+          {
+            "at": 373,
+            "kind": "sweep",
+            "color": "#FFD76A",
+            "length": 18
+          }
+        ]
+      },
+      "drift": 1.8,
+      "impacts": [],
+      "ambient": [
+        "aquarium bottle water ripples",
+        "BOS console telemetry blink",
+        "ballast intake bubbles",
+        "ball joint force arrow pulse"
+      ]
+    },
+    {
+      "id": "S05_Warisan_BadaiPia2023",
+      "startFrame": 1276,
+      "durationInFrames": 332,
+      "wordsFrom": 1282,
+      "componentPath": "src/scenes/S05WarisanBadaiPia2023.tsx",
+      "beat": "Beat 5 — Desember 2023 Badai Pia, Gerbang Mengapung Kembali & Payoff",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:maeslantkering-canal-gates-3d",
+        "new:cargo-container-ship-3d",
+        "kit:Person(modern-port-technician)"
+      ],
+      "light": "gold",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "staggered-cascade",
+        "spring-pop",
+        "puppet-sway"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S05a",
+          "start": 42.53,
+          "end": 47.97,
+          "drift": 1.5,
+          "focus": 23,
+          "dof": 0.22,
+          "keys": [
+            {
+              "at": 1276,
+              "pos": [
+                6.2,
+                2.35,
+                -25.5
+              ],
+              "target": [
+                -1.5,
+                3.6,
+                0.5
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1439,
+              "pos": [
+                4.8,
+                2.55,
+                -20.5
+              ],
+              "target": [
+                -1,
+                3.8,
+                2.5
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S05b",
+          "start": 47.97,
+          "end": 53.6,
+          "drift": 1.5,
+          "focus": 60,
+          "dof": 0.14,
+          "keys": [
+            {
+              "at": 1439,
+              "pos": [
+                -18,
+                8.2,
+                -42
+              ],
+              "target": [
+                2,
+                4.8,
+                14
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1584,
+              "pos": [
+                -24.5,
+                10.6,
+                -53
+              ],
+              "target": [
+                2,
+                5.2,
+                18
+              ],
+              "ease": "settle"
+            },
+            {
+              "at": 1608,
+              "pos": [
+                -25.2,
+                10.9,
+                -54
+              ],
+              "target": [
+                2,
+                5.2,
+                18.4
+              ],
+              "ease": "glide"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": null,
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "gold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 230,
+            "radius": 360,
+            "color": "#FFDD8A",
+            "kind": "glow",
+            "source": "warm golden morning sun over Rotterdam harbor"
+          }
+        ],
+        "rays": [
+          {
+            "x": 520,
+            "y": 205,
+            "angle": 112,
+            "length": 1420,
+            "spread": 32,
+            "count": 5,
+            "color": "#FFDD8A",
+            "intensity": 0.42,
+            "source": "golden morning harbor rays"
+          }
+        ],
+        "beats": [
+          {
+            "at": 228,
+            "kind": "pulse",
+            "color": "#FFDD8A",
+            "length": 24
+          }
+        ]
+      },
+      "drift": 1.5,
+      "impacts": [],
+      "ambient": [
+        "golden morning mist over canal",
+        "gentle windsock sway",
+        "calm harbor water shimmer"
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "name": "harbor-wind-loop",
+      "atFrame": 0,
+      "volume": 0.05
+    },
+    {
+      "name": "gate-swing-hum",
+      "atFrame": 55,
+      "volume": 0.17
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 113,
+      "volume": 0.17
+    },
+    {
+      "name": "ballast-fill-rush",
+      "atFrame": 128,
+      "volume": 0.18
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 215,
+      "volume": 0.16
+    },
+    {
+      "name": "ping",
+      "atFrame": 249,
+      "volume": 0.3
+    },
+    {
+      "name": "tap",
+      "atFrame": 332,
+      "volume": 0.26
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 400,
+      "volume": 0.17
+    },
+    {
+      "name": "blare",
+      "atFrame": 443,
+      "volume": 0.15
+    },
+    {
+      "name": "tick",
+      "atFrame": 484,
+      "volume": 0.28
+    },
+    {
+      "name": "rain",
+      "atFrame": 548,
+      "volume": 0.08
+    },
+    {
+      "name": "wave-crash-dike",
+      "atFrame": 588,
+      "volume": 0.18
+    },
+    {
+      "name": "thunder-distant",
+      "atFrame": 645,
+      "volume": 0.31
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 698,
+      "volume": 0.16
+    },
+    {
+      "name": "wall-slam-thud",
+      "atFrame": 717,
+      "volume": 0.33
+    },
+    {
+      "name": "pulse",
+      "atFrame": 764,
+      "volume": 0.29
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 816,
+      "volume": 0.16
+    },
+    {
+      "name": "splash",
+      "atFrame": 849,
+      "volume": 0.28
+    },
+    {
+      "name": "ping",
+      "atFrame": 915,
+      "volume": 0.31
+    },
+    {
+      "name": "water",
+      "atFrame": 997,
+      "volume": 0.16
+    },
+    {
+      "name": "ballast-fill-rush",
+      "atFrame": 1073,
+      "volume": 0.18
+    },
+    {
+      "name": "clunk",
+      "atFrame": 1138,
+      "volume": 0.33
+    },
+    {
+      "name": "balljoint-lock-chime",
+      "atFrame": 1185,
+      "volume": 0.34
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1279,
+      "volume": 0.17
+    },
+    {
+      "name": "morning-harbor-loop",
+      "atFrame": 1304,
+      "volume": 0.04
+    },
+    {
+      "name": "ding",
+      "atFrame": 1386,
+      "volume": 0.3
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 1439,
+      "volume": 0.15
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1504,
+      "volume": 0.17
+    }
+  ]
+}

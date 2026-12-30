@@ -1,0 +1,627 @@
+[
+  {
+    "text": "Di",
+    "start": 0.1125,
+    "end": 0.2375
+  },
+  {
+    "text": "mulut",
+    "start": 0.2375,
+    "end": 0.475
+  },
+  {
+    "text": "Pelabuhan",
+    "start": 0.475,
+    "end": 0.875
+  },
+  {
+    "text": "Rotterdam",
+    "start": 0.875,
+    "end": 1.5125
+  },
+  {
+    "text": "dua",
+    "start": 1.8125,
+    "end": 2.0375
+  },
+  {
+    "text": "gerbang",
+    "start": 2.0375,
+    "end": 2.3375
+  },
+  {
+    "text": "baja",
+    "start": 2.3375,
+    "end": 2.6125
+  },
+  {
+    "text": "kosong",
+    "start": 2.6125,
+    "end": 2.9
+  },
+  {
+    "text": "setinggi",
+    "start": 2.9,
+    "end": 3.2625
+  },
+  {
+    "text": "tujuh",
+    "start": 3.2625,
+    "end": 3.525
+  },
+  {
+    "text": "lantai",
+    "start": 3.525,
+    "end": 3.9
+  },
+  {
+    "text": "sengaja",
+    "start": 3.9,
+    "end": 4.3375
+  },
+  {
+    "text": "diisi",
+    "start": 4.3375,
+    "end": 4.65
+  },
+  {
+    "text": "air",
+    "start": 4.65,
+    "end": 4.9625
+  },
+  {
+    "text": "agar",
+    "start": 4.9625,
+    "end": 5.2375
+  },
+  {
+    "text": "tenggelam",
+    "start": 5.2375,
+    "end": 5.5875
+  },
+  {
+    "text": "menahan",
+    "start": 5.5875,
+    "end": 5.9125
+  },
+  {
+    "text": "badai",
+    "start": 5.9125,
+    "end": 6.45
+  },
+  {
+    "text": "Inilah",
+    "start": 7.3,
+    "end": 7.6375
+  },
+  {
+    "text": "Maeslantkering",
+    "start": 7.6375,
+    "end": 8.2
+  },
+  {
+    "text": "di",
+    "start": 8.2,
+    "end": 8.3
+  },
+  {
+    "text": "Hoek",
+    "start": 8.3,
+    "end": 8.475
+  },
+  {
+    "text": "van",
+    "start": 8.475,
+    "end": 8.65
+  },
+  {
+    "text": "Holland",
+    "start": 8.65,
+    "end": 9.175
+  },
+  {
+    "text": "Belanda",
+    "start": 9.4125,
+    "end": 10.0875
+  },
+  {
+    "text": "selesai",
+    "start": 10.3625,
+    "end": 10.7875
+  },
+  {
+    "text": "tahun",
+    "start": 10.7875,
+    "end": 11.075
+  },
+  {
+    "text": "sembilan",
+    "start": 11.075,
+    "end": 11.4
+  },
+  {
+    "text": "belas",
+    "start": 11.4,
+    "end": 11.6
+  },
+  {
+    "text": "sembilan",
+    "start": 11.6,
+    "end": 11.9
+  },
+  {
+    "text": "puluh",
+    "start": 11.9,
+    "end": 12.0875
+  },
+  {
+    "text": "tujuh",
+    "start": 12.0875,
+    "end": 12.6125
+  },
+  {
+    "text": "Dua",
+    "start": 13.45,
+    "end": 13.675
+  },
+  {
+    "text": "gerbangnya",
+    "start": 13.675,
+    "end": 14.1625
+  },
+  {
+    "text": "membentang",
+    "start": 14.1625,
+    "end": 14.5625
+  },
+  {
+    "text": "melintasi",
+    "start": 14.5625,
+    "end": 14.975
+  },
+  {
+    "text": "kanal",
+    "start": 14.975,
+    "end": 15.225
+  },
+  {
+    "text": "Rotterdam",
+    "start": 15.225,
+    "end": 15.75
+  },
+  {
+    "text": "selebar",
+    "start": 15.75,
+    "end": 16.15
+  },
+  {
+    "text": "tiga",
+    "start": 16.15,
+    "end": 16.4125
+  },
+  {
+    "text": "ratus",
+    "start": 16.4125,
+    "end": 16.6875
+  },
+  {
+    "text": "enam",
+    "start": 16.6875,
+    "end": 16.9
+  },
+  {
+    "text": "puluh",
+    "start": 16.9,
+    "end": 17.0875
+  },
+  {
+    "text": "meter",
+    "start": 17.0875,
+    "end": 17.575
+  },
+  {
+    "text": "Badai",
+    "start": 18.4125,
+    "end": 18.75
+  },
+  {
+    "text": "Laut",
+    "start": 18.75,
+    "end": 19.025
+  },
+  {
+    "text": "Utara",
+    "start": 19.025,
+    "end": 19.4125
+  },
+  {
+    "text": "pernah",
+    "start": 19.4125,
+    "end": 19.725
+  },
+  {
+    "text": "merendam",
+    "start": 19.725,
+    "end": 20.0625
+  },
+  {
+    "text": "pesisir",
+    "start": 20.0625,
+    "end": 20.4375
+  },
+  {
+    "text": "Belanda",
+    "start": 20.4375,
+    "end": 20.8125
+  },
+  {
+    "text": "tahun",
+    "start": 20.8125,
+    "end": 21.1125
+  },
+  {
+    "text": "sembilan",
+    "start": 21.1125,
+    "end": 21.4375
+  },
+  {
+    "text": "belas",
+    "start": 21.4375,
+    "end": 21.7
+  },
+  {
+    "text": "lima",
+    "start": 21.7,
+    "end": 21.8625
+  },
+  {
+    "text": "puluh",
+    "start": 21.8625,
+    "end": 22.075
+  },
+  {
+    "text": "tiga",
+    "start": 22.075,
+    "end": 22.575
+  },
+  {
+    "text": "Namun",
+    "start": 23.4125,
+    "end": 23.7625
+  },
+  {
+    "text": "tembok",
+    "start": 23.7625,
+    "end": 24.0375
+  },
+  {
+    "text": "permanen",
+    "start": 24.0375,
+    "end": 24.475
+  },
+  {
+    "text": "akan",
+    "start": 24.475,
+    "end": 24.7125
+  },
+  {
+    "text": "memutus",
+    "start": 24.7125,
+    "end": 25.125
+  },
+  {
+    "text": "jalur",
+    "start": 25.125,
+    "end": 25.45
+  },
+  {
+    "text": "kapal",
+    "start": 25.45,
+    "end": 25.725
+  },
+  {
+    "text": "kargo",
+    "start": 25.725,
+    "end": 26.275
+  },
+  {
+    "text": "Rahasianya",
+    "start": 27.27,
+    "end": 27.8375
+  },
+  {
+    "text": "seperti",
+    "start": 27.8375,
+    "end": 28.1625
+  },
+  {
+    "text": "botol",
+    "start": 28.1625,
+    "end": 28.4625
+  },
+  {
+    "text": "kosong",
+    "start": 28.4625,
+    "end": 28.775
+  },
+  {
+    "text": "di",
+    "start": 28.775,
+    "end": 28.8625
+  },
+  {
+    "text": "air",
+    "start": 28.8625,
+    "end": 29.3625
+  },
+  {
+    "text": "Saat",
+    "start": 30.2,
+    "end": 30.5125
+  },
+  {
+    "text": "komputer",
+    "start": 30.5125,
+    "end": 30.8875
+  },
+  {
+    "text": "mendeteksi",
+    "start": 30.8875,
+    "end": 31.35
+  },
+  {
+    "text": "pasang",
+    "start": 31.35,
+    "end": 31.6375
+  },
+  {
+    "text": "tiga",
+    "start": 31.6375,
+    "end": 31.85
+  },
+  {
+    "text": "meter",
+    "start": 31.85,
+    "end": 32.35
+  },
+  {
+    "text": "gerbang",
+    "start": 32.6375,
+    "end": 33.025
+  },
+  {
+    "text": "berongga",
+    "start": 33.025,
+    "end": 33.375
+  },
+  {
+    "text": "mengapung",
+    "start": 33.375,
+    "end": 33.7625
+  },
+  {
+    "text": "lalu",
+    "start": 33.7625,
+    "end": 34.0125
+  },
+  {
+    "text": "menutup",
+    "start": 34.0125,
+    "end": 34.35
+  },
+  {
+    "text": "kanal",
+    "start": 34.35,
+    "end": 34.85
+  },
+  {
+    "text": "Katup",
+    "start": 35.7,
+    "end": 35.9625
+  },
+  {
+    "text": "kemudian",
+    "start": 35.9625,
+    "end": 36.325
+  },
+  {
+    "text": "mengisinya",
+    "start": 36.325,
+    "end": 36.775
+  },
+  {
+    "text": "dengan",
+    "start": 36.775,
+    "end": 37.0125
+  },
+  {
+    "text": "air",
+    "start": 37.0125,
+    "end": 37.3375
+  },
+  {
+    "text": "hingga",
+    "start": 37.3375,
+    "end": 37.5875
+  },
+  {
+    "text": "tenggelam",
+    "start": 37.5875,
+    "end": 37.925
+  },
+  {
+    "text": "mengunci",
+    "start": 37.925,
+    "end": 38.225
+  },
+  {
+    "text": "dasar",
+    "start": 38.225,
+    "end": 38.775
+  },
+  {
+    "text": "sementara",
+    "start": 39.05,
+    "end": 39.5
+  },
+  {
+    "text": "engsel",
+    "start": 39.5,
+    "end": 39.8375
+  },
+  {
+    "text": "bola",
+    "start": 39.8375,
+    "end": 40.075
+  },
+  {
+    "text": "sepuluh",
+    "start": 40.075,
+    "end": 40.3875
+  },
+  {
+    "text": "meter",
+    "start": 40.3875,
+    "end": 40.6625
+  },
+  {
+    "text": "menahan",
+    "start": 40.6625,
+    "end": 41.05
+  },
+  {
+    "text": "dorongan",
+    "start": 41.05,
+    "end": 41.375
+  },
+  {
+    "text": "ombak",
+    "start": 41.375,
+    "end": 41.8875
+  },
+  {
+    "text": "Pada",
+    "start": 42.7375,
+    "end": 42.95
+  },
+  {
+    "text": "Desember",
+    "start": 42.95,
+    "end": 43.35
+  },
+  {
+    "text": "dua",
+    "start": 43.35,
+    "end": 43.5125
+  },
+  {
+    "text": "ribu",
+    "start": 43.5125,
+    "end": 43.675
+  },
+  {
+    "text": "dua",
+    "start": 43.675,
+    "end": 43.8125
+  },
+  {
+    "text": "puluh",
+    "start": 43.8125,
+    "end": 43.9875
+  },
+  {
+    "text": "tiga",
+    "start": 43.9875,
+    "end": 44.5125
+  },
+  {
+    "text": "gerbang",
+    "start": 44.8125,
+    "end": 45.125
+  },
+  {
+    "text": "ini",
+    "start": 45.125,
+    "end": 45.325
+  },
+  {
+    "text": "pertama",
+    "start": 45.325,
+    "end": 45.65
+  },
+  {
+    "text": "kali",
+    "start": 45.65,
+    "end": 45.8875
+  },
+  {
+    "text": "menutup",
+    "start": 45.8875,
+    "end": 46.1875
+  },
+  {
+    "text": "otomatis",
+    "start": 46.1875,
+    "end": 46.7125
+  },
+  {
+    "text": "saat",
+    "start": 46.7125,
+    "end": 46.925
+  },
+  {
+    "text": "badai",
+    "start": 46.925,
+    "end": 47.175
+  },
+  {
+    "text": "sungguhan",
+    "start": 47.175,
+    "end": 47.8375
+  },
+  {
+    "text": "lalu",
+    "start": 48.1,
+    "end": 48.375
+  },
+  {
+    "text": "mengapung",
+    "start": 48.375,
+    "end": 48.7375
+  },
+  {
+    "text": "kembali",
+    "start": 48.7375,
+    "end": 49.3
+  },
+  {
+    "text": "Pesisir",
+    "start": 50.1375,
+    "end": 50.55
+  },
+  {
+    "text": "mana",
+    "start": 50.55,
+    "end": 50.85
+  },
+  {
+    "text": "yang",
+    "start": 50.85,
+    "end": 50.9875
+  },
+  {
+    "text": "butuh",
+    "start": 50.9875,
+    "end": 51.225
+  },
+  {
+    "text": "gerbang",
+    "start": 51.225,
+    "end": 51.5
+  },
+  {
+    "text": "ini",
+    "start": 51.5,
+    "end": 51.9375
+  }
+]

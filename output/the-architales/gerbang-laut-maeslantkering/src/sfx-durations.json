@@ -1,0 +1,23 @@
+{
+  "ballast-fill-rush": 66,
+  "balljoint-lock-chime": 48,
+  "blare": 24,
+  "clunk": 18,
+  "ding": 36,
+  "gate-swing-hum": 66,
+  "harbor-wind-loop": 150,
+  "morning-harbor-loop": 180,
+  "ping": 15,
+  "pulse": 21,
+  "rain": 72,
+  "splash": 18,
+  "tap": 4,
+  "thunder-distant": 72,
+  "tick": 36,
+  "wall-slam-thud": 48,
+  "warm-swell": 54,
+  "water": 24,
+  "wave-crash-dike": 60,
+  "whoosh": 21,
+  "bed": 1800
+}
