@@ -11,6 +11,7 @@ Centang platform setelah video diunggah. File MP4 hanya ada di komputer ini, tid
 | [Nasi Bungkus Karet Dua](nasi-bungkus-karet-dua/) | `nasi-bungkus-karet-dua/out/nasi-bungkus-karet-dua.mp4` | [UPLOAD.md](nasi-bungkus-karet-dua/UPLOAD.md) | [ ] | [ ] | [ ] |
 | [Lonceng Pagar Bidan Sri](lonceng-pagar-bidan-sri/) | `lonceng-pagar-bidan-sri/out/lonceng-pagar-bidan-sri.mp4` | [UPLOAD.md](lonceng-pagar-bidan-sri/UPLOAD.md) | [ ] | [ ] | [ ] |
 | [Kacamata Loket Kelurahan](kacamata-loket-kelurahan/) | `kacamata-loket-kelurahan/out/kacamata-loket-kelurahan.mp4` | [UPLOAD.md](kacamata-loket-kelurahan/UPLOAD.md) | [ ] | [ ] | [ ] |
+| [Kursi Plastik Parkir IGD](kursi-plastik-parkir-igd/) | `kursi-plastik-parkir-igd/out/kursi-plastik-parkir-igd.mp4` | [UPLOAD.md](kursi-plastik-parkir-igd/UPLOAD.md) | [ ] | [ ] | [ ] |
 
 ## Video lama (`_legacy/`, 83 komposisi)
 
