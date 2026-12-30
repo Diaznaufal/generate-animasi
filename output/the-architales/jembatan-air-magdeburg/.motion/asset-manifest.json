@@ -1,0 +1,44 @@
+{
+  "project": "jembatan-air-magdeburg",
+  "preset": "faceless-2d-cutout",
+  "staging": "pov-3d",
+  "tokensSource": ".motion/style-tokens.json",
+  "assets": [
+    {
+      "id": "building-shell-basic",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "Architectural shell primitives across S01, S03, S04, S05"
+    },
+    {
+      "id": "room-module-basic",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "Engineering office & Archimedes lab plaster walls and window opening in S02a, S04a, S04b"
+    },
+    {
+      "id": "flow-arrow-connector",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "3D-projected downward load arrows in S03b and cyan Archimedes water displacement outflow arrows in S04c"
+    },
+    {
+      "id": "product-ui-panel",
+      "source": "catalog",
+      "renderer": "html-css",
+      "usage": "Constant pier load indicator in S01b, mechanical scale dial in S04b, and constant load telemetry card in S04d"
+    },
+    {
+      "id": "magdeburg-worlds-3d",
+      "source": "src/pov/MagdeburgWorlds.tsx",
+      "renderer": "svg",
+      "usage": "River Elbe valley, 918m steel water trough & concrete piers, dual-elevation cargo barges, Germany canal map desk, shallow Elbe 12km detour sandbars, Archimedes basin-on-scale demo bench, 4.25m open trough cutaway, and golden-hour panorama"
+    },
+    {
+      "id": "kit:Person",
+      "source": "src/art/Kit.tsx + src/pov/person.tsx",
+      "renderer": "svg",
+      "usage": "Modern faceless Magdeburg pedestrian (casual jacket and trousers, 1.72m scale reference) in S01a, S02b, and S05a"
+    }
+  ]
+}

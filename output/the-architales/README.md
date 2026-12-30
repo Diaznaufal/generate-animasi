@@ -4,6 +4,7 @@ Centang platform setelah video diunggah. File MP4 hanya ada di komputer ini, tid
 
 | Video | MP4 | Teks unggah | IG | TikTok | YouTube |
 |---|---|---|---|---|---|
+| Jembatan Air Magdeburg, Jerman — Kapal Kargo Berlayar di Atas Sungai Tanpa Menambah Beban Jembatan (`pov-3d`) | [MP4](jembatan-air-magdeburg/out/jembatan-air-magdeburg.mp4) | [UPLOAD.md](jembatan-air-magdeburg/UPLOAD.md) | [ ] | [ ] | [ ] |
 | Teknik Putar Sosrobahu, Jakarta Timur — Balok Beton 480 Ton Diputar 90 Derajat di Atas Lapisan Oli (`pov-3d`) | [MP4](teknik-putar-sosrobahu/out/teknik-putar-sosrobahu.mp4) | [UPLOAD.md](teknik-putar-sosrobahu/UPLOAD.md) | [ ] | [ ] | [ ] |
 | Gerbang Laut Maeslantkering, Hoek van Holland–Rotterdam — Gerbang Baja Berongga yang Sengaja Ditenggelamkan (`pov-3d`) | [MP4](gerbang-laut-maeslantkering/out/gerbang-laut-maeslantkering.mp4) | [UPLOAD.md](gerbang-laut-maeslantkering/UPLOAD.md) | [ ] | [ ] | [ ] |
 | Fondasi Cakar Ayam Prof. Sedyatmo, Ancol & Cengkareng — Pipa Pendek 2 Meter Penopang Landasan Pesawat (`pov-3d`) | [MP4](fondasi-cakar-ayam/out/fondasi-cakar-ayam.mp4) | [UPLOAD.md](fondasi-cakar-ayam/UPLOAD.md) | [ ] | [ ] | [ ] |

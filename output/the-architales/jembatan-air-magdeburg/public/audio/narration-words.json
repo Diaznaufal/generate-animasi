@@ -1,0 +1,612 @@
+[
+  {
+    "text": "Di",
+    "start": 0.02,
+    "end": 0.162
+  },
+  {
+    "text": "atas",
+    "start": 0.162,
+    "end": 0.454
+  },
+  {
+    "text": "Sungai",
+    "start": 0.454,
+    "end": 0.764
+  },
+  {
+    "text": "Elbe,",
+    "start": 0.764,
+    "end": 1.027
+  },
+  {
+    "text": "kapal",
+    "start": 1.504,
+    "end": 1.584
+  },
+  {
+    "text": "kargo",
+    "start": 1.584,
+    "end": 1.737
+  },
+  {
+    "text": "ribuan",
+    "start": 1.737,
+    "end": 2.047
+  },
+  {
+    "text": "ton",
+    "start": 2.047,
+    "end": 2.189
+  },
+  {
+    "text": "berlayar",
+    "start": 2.189,
+    "end": 2.658
+  },
+  {
+    "text": "lewat",
+    "start": 2.658,
+    "end": 2.959
+  },
+  {
+    "text": "jembatan",
+    "start": 2.959,
+    "end": 3.429
+  },
+  {
+    "text": "berisi",
+    "start": 3.429,
+    "end": 3.881
+  },
+  {
+    "text": "air",
+    "start": 3.881,
+    "end": 4.023
+  },
+  {
+    "text": "tanpa",
+    "start": 4.023,
+    "end": 4.324
+  },
+  {
+    "text": "menambah",
+    "start": 4.324,
+    "end": 4.793
+  },
+  {
+    "text": "beban",
+    "start": 4.793,
+    "end": 5.094
+  },
+  {
+    "text": "jembatannya.",
+    "start": 5.094,
+    "end": 5.732
+  },
+  {
+    "text": "Inilah",
+    "start": 5.992,
+    "end": 6.54
+  },
+  {
+    "text": "Jembatan",
+    "start": 6.54,
+    "end": 7.109
+  },
+  {
+    "text": "Air",
+    "start": 7.109,
+    "end": 7.281
+  },
+  {
+    "text": "Magdeburg,",
+    "start": 7.281,
+    "end": 7.955
+  },
+  {
+    "text": "Jerman,",
+    "start": 7.955,
+    "end": 8.424
+  },
+  {
+    "text": "dibuka",
+    "start": 8.811,
+    "end": 8.963
+  },
+  {
+    "text": "tahun",
+    "start": 8.973,
+    "end": 9.338
+  },
+  {
+    "text": "dua",
+    "start": 9.338,
+    "end": 9.51
+  },
+  {
+    "text": "ribu",
+    "start": 9.51,
+    "end": 9.864
+  },
+  {
+    "text": "tiga.",
+    "start": 9.864,
+    "end": 10.218
+  },
+  {
+    "text": "Panjangnya",
+    "start": 10.398,
+    "end": 10.88
+  },
+  {
+    "text": "sembilan",
+    "start": 10.88,
+    "end": 11.344
+  },
+  {
+    "text": "ratus",
+    "start": 11.344,
+    "end": 11.642
+  },
+  {
+    "text": "delapan",
+    "start": 11.642,
+    "end": 12.098
+  },
+  {
+    "text": "belas",
+    "start": 12.098,
+    "end": 12.352
+  },
+  {
+    "text": "meter,",
+    "start": 12.788,
+    "end": 12.868
+  },
+  {
+    "text": "dalamnya",
+    "start": 12.868,
+    "end": 13.235
+  },
+  {
+    "text": "empat",
+    "start": 13.235,
+    "end": 13.533
+  },
+  {
+    "text": "koma",
+    "start": 13.533,
+    "end": 13.822
+  },
+  {
+    "text": "dua",
+    "start": 13.822,
+    "end": 13.962
+  },
+  {
+    "text": "lima",
+    "start": 13.962,
+    "end": 14.251
+  },
+  {
+    "text": "meter.",
+    "start": 14.251,
+    "end": 14.549
+  },
+  {
+    "text": "Sebelumnya,",
+    "start": 14.809,
+    "end": 15.449
+  },
+  {
+    "text": "kapal",
+    "start": 15.894,
+    "end": 15.974
+  },
+  {
+    "text": "barang",
+    "start": 15.974,
+    "end": 16.084
+  },
+  {
+    "text": "harus",
+    "start": 16.084,
+    "end": 16.376
+  },
+  {
+    "text": "memutar",
+    "start": 16.376,
+    "end": 16.821
+  },
+  {
+    "text": "dua",
+    "start": 16.821,
+    "end": 16.958
+  },
+  {
+    "text": "belas",
+    "start": 16.958,
+    "end": 17.25
+  },
+  {
+    "text": "kilometer",
+    "start": 17.25,
+    "end": 17.849
+  },
+  {
+    "text": "lewat",
+    "start": 17.849,
+    "end": 18.141
+  },
+  {
+    "text": "sungai",
+    "start": 18.141,
+    "end": 18.441
+  },
+  {
+    "text": "yang",
+    "start": 18.441,
+    "end": 18.586
+  },
+  {
+    "text": "sering",
+    "start": 18.586,
+    "end": 18.886
+  },
+  {
+    "text": "surut.",
+    "start": 18.886,
+    "end": 19.178
+  },
+  {
+    "text": "Namun",
+    "start": 19.358,
+    "end": 19.651
+  },
+  {
+    "text": "jika",
+    "start": 19.651,
+    "end": 19.936
+  },
+  {
+    "text": "kanal",
+    "start": 19.936,
+    "end": 20.229
+  },
+  {
+    "text": "diangkat,",
+    "start": 20.229,
+    "end": 20.513
+  },
+  {
+    "text": "bukankah",
+    "start": 21.018,
+    "end": 21.098
+  },
+  {
+    "text": "berat",
+    "start": 21.098,
+    "end": 21.376
+  },
+  {
+    "text": "kapal",
+    "start": 21.376,
+    "end": 21.669
+  },
+  {
+    "text": "langsung",
+    "start": 21.669,
+    "end": 21.989
+  },
+  {
+    "text": "membebani",
+    "start": 21.989,
+    "end": 22.593
+  },
+  {
+    "text": "pilar",
+    "start": 22.593,
+    "end": 22.887
+  },
+  {
+    "text": "jembatan?",
+    "start": 22.887,
+    "end": 23.344
+  },
+  {
+    "text": "Rahasianya",
+    "start": 23.604,
+    "end": 24.242
+  },
+  {
+    "text": "seperti",
+    "start": 24.242,
+    "end": 24.708
+  },
+  {
+    "text": "baskom",
+    "start": 24.708,
+    "end": 25.023
+  },
+  {
+    "text": "penuh",
+    "start": 25.023,
+    "end": 25.328
+  },
+  {
+    "text": "air",
+    "start": 25.328,
+    "end": 25.472
+  },
+  {
+    "text": "di",
+    "start": 25.472,
+    "end": 25.615
+  },
+  {
+    "text": "timbangan.",
+    "start": 25.615,
+    "end": 26.1
+  },
+  {
+    "text": "Saat",
+    "start": 26.28,
+    "end": 26.454
+  },
+  {
+    "text": "perahu",
+    "start": 26.454,
+    "end": 26.975
+  },
+  {
+    "text": "ditaruh,",
+    "start": 26.975,
+    "end": 27.2
+  },
+  {
+    "text": "air",
+    "start": 27.646,
+    "end": 27.75
+  },
+  {
+    "text": "tumpah",
+    "start": 27.76,
+    "end": 28.117
+  },
+  {
+    "text": "seberat",
+    "start": 28.117,
+    "end": 28.649
+  },
+  {
+    "text": "perahu,",
+    "start": 28.649,
+    "end": 29.26
+  },
+  {
+    "text": "jarum",
+    "start": 29.26,
+    "end": 29.607
+  },
+  {
+    "text": "timbangan",
+    "start": 29.607,
+    "end": 30.159
+  },
+  {
+    "text": "tetap",
+    "start": 30.159,
+    "end": 30.507
+  },
+  {
+    "text": "diam.",
+    "start": 30.507,
+    "end": 30.68
+  },
+  {
+    "text": "Di",
+    "start": 30.86,
+    "end": 31.011
+  },
+  {
+    "text": "palung",
+    "start": 31.011,
+    "end": 31.341
+  },
+  {
+    "text": "terbuka",
+    "start": 31.341,
+    "end": 31.832
+  },
+  {
+    "text": "ini,",
+    "start": 31.832,
+    "end": 31.905
+  },
+  {
+    "text": "kapal",
+    "start": 32.34,
+    "end": 32.527
+  },
+  {
+    "text": "menggeser",
+    "start": 32.537,
+    "end": 33.046
+  },
+  {
+    "text": "air",
+    "start": 33.046,
+    "end": 33.197
+  },
+  {
+    "text": "ke",
+    "start": 33.197,
+    "end": 33.348
+  },
+  {
+    "text": "kanal",
+    "start": 33.348,
+    "end": 33.669
+  },
+  {
+    "text": "seberat",
+    "start": 33.669,
+    "end": 34.159
+  },
+  {
+    "text": "bobotnya,",
+    "start": 34.159,
+    "end": 34.505
+  },
+  {
+    "text": "sehingga",
+    "start": 34.881,
+    "end": 35.232
+  },
+  {
+    "text": "beban",
+    "start": 35.242,
+    "end": 35.562
+  },
+  {
+    "text": "pilar",
+    "start": 35.562,
+    "end": 35.883
+  },
+  {
+    "text": "tetap",
+    "start": 35.883,
+    "end": 36.203
+  },
+  {
+    "text": "sama.",
+    "start": 36.203,
+    "end": 36.515
+  },
+  {
+    "text": "Dibangun",
+    "start": 36.775,
+    "end": 37.228
+  },
+  {
+    "text": "dari",
+    "start": 37.228,
+    "end": 37.51
+  },
+  {
+    "text": "dua",
+    "start": 37.51,
+    "end": 37.647
+  },
+  {
+    "text": "puluh",
+    "start": 37.647,
+    "end": 37.937
+  },
+  {
+    "text": "empat",
+    "start": 37.937,
+    "end": 38.228
+  },
+  {
+    "text": "ribu",
+    "start": 38.228,
+    "end": 38.51
+  },
+  {
+    "text": "ton",
+    "start": 38.51,
+    "end": 38.647
+  },
+  {
+    "text": "baja,",
+    "start": 38.647,
+    "end": 38.738
+  },
+  {
+    "text": "jembatan",
+    "start": 39.202,
+    "end": 39.447
+  },
+  {
+    "text": "ini",
+    "start": 39.457,
+    "end": 39.731
+  },
+  {
+    "text": "menyambungkan",
+    "start": 39.731,
+    "end": 40.363
+  },
+  {
+    "text": "dua",
+    "start": 40.363,
+    "end": 40.5
+  },
+  {
+    "text": "kanal",
+    "start": 40.5,
+    "end": 40.791
+  },
+  {
+    "text": "utama",
+    "start": 40.791,
+    "end": 41.218
+  },
+  {
+    "text": "Jerman",
+    "start": 41.218,
+    "end": 41.517
+  },
+  {
+    "text": "hingga",
+    "start": 41.517,
+    "end": 41.816
+  },
+  {
+    "text": "kini.",
+    "start": 41.816,
+    "end": 42.099
+  },
+  {
+    "text": "Sungai",
+    "start": 42.279,
+    "end": 42.568
+  },
+  {
+    "text": "mana",
+    "start": 42.568,
+    "end": 42.841
+  },
+  {
+    "text": "di",
+    "start": 42.841,
+    "end": 42.973
+  },
+  {
+    "text": "Indonesia",
+    "start": 42.973,
+    "end": 43.552
+  },
+  {
+    "text": "yang",
+    "start": 43.552,
+    "end": 43.693
+  },
+  {
+    "text": "butuh",
+    "start": 43.693,
+    "end": 43.974
+  },
+  {
+    "text": "jembatan",
+    "start": 43.974,
+    "end": 44.412
+  },
+  {
+    "text": "air?",
+    "start": 44.412,
+    "end": 44.545
+  }
+]
