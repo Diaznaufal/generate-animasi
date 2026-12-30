@@ -1,0 +1,50 @@
+{
+  "project": "gerbang-laut-maeslantkering",
+  "preset": "faceless-2d-cutout",
+  "staging": "pov-3d",
+  "tokensSource": ".motion/style-tokens.json",
+  "assets": [
+    {
+      "id": "building-shell-basic",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "Architectural shell primitives across S01, S03, S04, S05"
+    },
+    {
+      "id": "room-module-basic",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "Control room plaster walls and canal window opening in S02a and S04a"
+    },
+    {
+      "id": "flow-arrow-connector",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "3D-projected ballast sink weight arrows and ball-joint storm thrust vectors in S01b, S04c, S04d"
+    },
+    {
+      "id": "product-ui-panel",
+      "source": "catalog",
+      "renderer": "html-css",
+      "usage": "BOS autonomous storm-control telemetry screen (+3.0 m NAP) in S04b"
+    },
+    {
+      "id": "maeslantkering-worlds-3d",
+      "source": "src/pov/MaeslantWorlds.tsx",
+      "renderer": "svg",
+      "usage": "Nieuwe Waterweg 360m canal, 22m curved hollow steel gates, 1953 storm dike, permanent dam blockade, BOS balcony, ballast cutaway, 10m ball joint chamber, and Dec 2023 morning harbor"
+    },
+    {
+      "id": "maeslantkering-props-3d",
+      "source": "src/pov/MaeslantProps.tsx",
+      "renderer": "svg",
+      "usage": "affineTo Netherlands-Hoek van Holland map, plaques, BOS console, cargo container ship, aquarium bottle buoyancy demo, 10m/680t ball joint assembly, windsock, wooden crates, and mini citation card"
+    },
+    {
+      "id": "kit:Person",
+      "source": "src/art/Kit.tsx + src/pov/person.tsx",
+      "renderer": "svg",
+      "usage": "Modern faceless port technician (safety vest and hard hat) in S01a, S04d, and S05a"
+    }
+  ]
+}
