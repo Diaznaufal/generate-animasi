@@ -1,0 +1,21 @@
+{
+  "canal-calm-loop": 180,
+  "crack": 12,
+  "ding": 36,
+  "flood-rain-loop": 165,
+  "flood-wave-surge": 54,
+  "gravel-pile-rumble": 48,
+  "minjiang-rush-loop": 165,
+  "ping": 15,
+  "slide": 18,
+  "splash": 18,
+  "tap": 4,
+  "tick": 36,
+  "vortex-gravel-flush": 54,
+  "warm-swell": 54,
+  "water-split-swell": 54,
+  "whoosh": 21,
+  "wood-step-gentle": 36,
+  "zhulong-basket-drop": 42,
+  "bed": 1791
+}

@@ -1,0 +1,44 @@
+{
+  "project": "sistem-irigasi-dujiangyan",
+  "preset": "faceless-2d-cutout",
+  "staging": "pov-3d",
+  "tokensSource": ".motion/style-tokens.json",
+  "assets": [
+    {
+      "id": "building-shell-basic",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "Structural primitives for Yuzui stone levee, Feishayan weir, Baopingkou cliffs, flooded Chengdu village roofs, and clogged conventional dam cutaway across S01, S03, S04, S05"
+    },
+    {
+      "id": "room-module-basic",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "Study room plaster walls, open window to Sichuan hills, wooden table, and cloth runner in S02a and S04a"
+    },
+    {
+      "id": "flow-arrow-connector",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "3D-projected dry-season 60/40 flow arrows in S04c and flood-season bend-flow spillover indicators in S04d"
+    },
+    {
+      "id": "product-ui-panel",
+      "source": "catalog",
+      "renderer": "html-css",
+      "usage": "Safe-zone architectural callout panels and mini academic/UNESCO source card across S01-S05"
+    },
+    {
+      "id": "dujiangyan-worlds-3d",
+      "source": "src/pov/DujiangyanWorlds.tsx",
+      "renderer": "svg",
+      "usage": "Minjiang River valley, Yuzui fish-mouth stone levee, zhulong stone-bamboo cages, Feishayan spillway weir, 20m carved Baopingkou cliff bottleneck, Sichuan map desk (256 SM), Chengdu flood/drought split, silt-clogged conventional dam cutaway, bent-gutter low-lip analogy desk, dry 60/40 flow arrows, flood gravel spillover, and golden-hour Chengdu rice terraces with wooden canal bridge"
+    },
+    {
+      "id": "kit:Person",
+      "source": "src/art/Kit.tsx + src/art/costumes.ts + src/pov/person.tsx",
+      "renderer": "svg",
+      "usage": "Faceless modern visitor (1.72m scale reference) in S01a and S05a; Qin-era levee workers (qin-pekerja-256sm, 1.70m) in S02b and S04b; Li Bing (qin-pejabat-256sm, 1.72m, with world NameTag) in S04b"
+    }
+  ]
+}
