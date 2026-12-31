@@ -1,0 +1,44 @@
+{
+  "project": "jembatan-akar-bayang",
+  "preset": "faceless-2d-cutout",
+  "staging": "pov-3d",
+  "tokensSource": ".motion/style-tokens.json",
+  "assets": [
+    {
+      "id": "building-shell-basic",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "Structural primitives for cliffs, banyan root bridge spans, 1890 bamboo bridge, and distant permanent bridge across S01, S03, S04, S05"
+    },
+    {
+      "id": "room-module-basic",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "Map room and botany study plaster walls and window opening in S02a and S04a"
+    },
+    {
+      "id": "flow-arrow-connector",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "3D-projected flood current arrows in S03a, nutrient flow arrows in S04c, and downward load arrows in S04d"
+    },
+    {
+      "id": "product-ui-panel",
+      "source": "catalog",
+      "renderer": "html-css",
+      "usage": "Comparison indicator in S01b, year/duration badges in S03a and S04b, tensile strength telemetry card and mini source card in S04d"
+    },
+    {
+      "id": "bayang-worlds-3d",
+      "source": "src/pov/BayangWorlds.tsx",
+      "renderer": "svg",
+      "usage": "Sungai Batang Bayang tropical valley, twin Ficus benjamina trees, 25m living root bridge at 10m height, decaying wood vs living root comparison, West Sumatra map desk, 1890 flood breaking bamboo footbridge, living branch rope analogy bench, 1890-1916 root weaving, 3D inosculation cambium cutaway, and golden-hour Titian Aka with safety cables and distant permanent bridge"
+    },
+    {
+      "id": "kit:Person",
+      "source": "src/art/Kit.tsx + src/art/costumes.ts + src/pov/person.tsx",
+      "renderer": "svg",
+      "usage": "Faceless modern visitor (1.72m scale reference) in S01a, S02b, and S05a; 1890 Minangkabau villager and student (minang-harian-1900, 1.70m and 1.28m) in S03b; Pakiah Sokan (minang-ulama-1900, 1.72m, with world NameTag) in S04b"
+    }
+  ]
+}

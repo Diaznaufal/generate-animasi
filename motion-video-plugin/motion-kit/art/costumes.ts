@@ -38,6 +38,11 @@ const NIAS_SELATAN_SOURCES = [
   "Studi etnografi pakaian adat Nias (Repositori USU & dokumentasi budaya Nias Selatan): simbolisme warna merah (keberanian), kuning/emas (kemuliaan), hitam (tanah air/keteguhan)",
 ];
 
+const MINANG_HARIAN_1900_SOURCES = [
+  "Museum Adityawarman (Padang, Sumatera Barat): koleksi diorama dan wastra harian pria Minangkabau (baju longgar katun polos, celana longgar/sarawa, kain sarung harian, dan penutup kepala tradisional)",
+  "Kajian sejarah busana Minangkabau abad ke-19 hingga awal abad ke-20 (Dr. Suryadi, Universiteit Leiden / Minang Saisuak): penggunaan baju katun polos model teluk belanga/longgar, sarawa, sarung, destar (deta), dan peci hitam",
+];
+
 export const COSTUMES: Record<string, Costume> = {
   "buton-adat": {
     id: "buton-adat",
@@ -84,6 +89,34 @@ export const COSTUMES: Record<string, Costume> = {
     trousers: "#232122",
     collar: "#E0A82E",
     sash: "#E0A82E",
+  },
+  "minang-harian-1900": {
+    id: "minang-harian-1900",
+    label: "Pria Minangkabau harian, akhir abad 19 hingga awal abad 20",
+    region: "Minangkabau / Pesisir Selatan (Sumatera Barat)",
+    era: "Sekitar 1890-1916",
+    status: "rekonstruksi",
+    sources: MINANG_HARIAN_1900_SOURCES,
+    note: "Baju katun longgar polos, celana longgar (sarawa), kain sarung harian, dan destar (deta) bersumber dari koleksi Museum Adityawarman dan kajian Dr. Suryadi (Universiteit Leiden). Potongan rig Kit.tsx dan warna kain polos disederhanakan karena tidak ada foto arsip primer kampung Puluik-Puluik tahun 1890; tanpa atribut kebesaran penghulu. Catat 'rekonstruksi' di Fakta & Sumber.",
+    shirt: "#2E3944",
+    trousers: "#232830",
+    collar: "#D6CDB8",
+    head: { kind: "destar", color: "#2D2926", accent: "#B89A5A" },
+    sarung: { color: "#4D3228", stripe: "#C49A52", length: "lutut" },
+  },
+  "minang-ulama-1900": {
+    id: "minang-ulama-1900",
+    label: "Tokoh masyarakat/ulama Minangkabau harian, akhir abad 19 hingga awal abad 20",
+    region: "Minangkabau / Pesisir Selatan (Sumatera Barat)",
+    era: "Sekitar 1890-1916",
+    status: "rekonstruksi",
+    sources: MINANG_HARIAN_1900_SOURCES,
+    note: "Baju katun polos putih gading/terang, sarawa gelap, sarung harian, dan peci hitam bersumber dari koleksi Museum Adityawarman dan kajian sejarah busana Minangkabau era akhir abad ke-19 hingga awal abad ke-20 (Dr. Suryadi, Universiteit Leiden). Potongan rig Kit.tsx dan warna sarung disederhanakan karena tidak ada foto arsip primer Pakiah Sokan; tanpa wajah karikatur. Catat 'rekonstruksi' di Fakta & Sumber.",
+    shirt: "#ECE6D8",
+    trousers: "#272A30",
+    collar: "#D5CCB8",
+    head: { kind: "peci", color: "#262524", accent: "#5C564E" },
+    sarung: { color: "#354944", stripe: "#C5A86A", length: "betis" },
   },
 };
 
