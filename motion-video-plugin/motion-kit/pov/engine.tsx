@@ -3,12 +3,14 @@ import { AbsoluteFill } from "remotion";
 import { CineScene, EASES, wobble, type GlowLight, type LightBeat, type MoodKey, type MoveEase, type RayLight } from "../components/Cinema";
 import { channelAt } from "../components/keyCurve";
 import { TexOver, TextureProvider } from "../components/Texture";
+import { BloomLayer, ToneFilter, type Box2 } from "./fx";
 import { T, frostFilter, mixHex } from "./host";
 import { H, W, add, camSpace, cross, depthOf, dot, facesCam, hullXZ, len, lerpV, norm, polyPts, project, scale, sub, toCam, turnSquash, v, viewOf, type Cam, type CamSpace, type Facing, type V3 } from "./proj";
 
 // The shared 3D POV engine: shot keys and the camera (follow, whip-in, handheld drift, impact shake), lit boxes,
 // flat polygons, cast and contact shadows, billboard figures, and the frame renderer (depth of field grouped in
-// painter order, directional motion blur, frost that kamu escapes, mood grade, world lights and beats).
+// painter order, directional motion blur, frost that kamu escapes, mood grade, world lights and beats, and the two
+// frame-level render effects: bloom and the filmic curve). The other render effects are helpers in ./fx.
 const C = T.c;
 
 // ======================================================================== light environment
@@ -22,8 +24,19 @@ export interface Env {
   warm?: string;
   /** Strength of the warm tint in room mode (rescue stairwell: 0.06). */
   warmAmt?: number;
+  /**
+   * The channel's strength of the three effects that the engine draws itself: noise (box textures), shadow
+   * (castShadow, feetShadow) and fog. 0 = off, 1 = as drawn without it. Give it `fxFrom(file)` from ./fx.
+   */
+  fx?: { noise?: number; shadow?: number; fog?: number };
 }
-export const fogOf = (env: Env, cs: CamSpace, p: V3) => (env.fog ? Math.max(0, Math.min(env.fog.max, (depthOf(cs, p) - env.fog.near) / env.fog.span)) : 0);
+const fxK = (env: Env, key: "noise" | "shadow" | "fog") => Math.max(0, env.fx?.[key] ?? 1);
+export const fogOf = (env: Env, cs: CamSpace, p: V3) => {
+  if (!env.fog) return 0;
+  const a = Math.max(0, Math.min(env.fog.max, (depthOf(cs, p) - env.fog.near) / env.fog.span));
+  const k = fxK(env, "fog");
+  return k === 1 ? a : Math.min(1, a * k);
+};
 /** Stroke thins with distance (no black hatching on far facades). */
 export const strokeAt = (cs: CamSpace, d: number, base = T.strokeEnv) => Math.max(0.7, Math.min(base * 1.25, (0.11 * cs.cam.f) / Math.max(0.5, d)));
 export const lightFace = (col: string, n: V3, env: Env) => {
@@ -322,7 +335,7 @@ export const box = (cs: CamSpace, b: BoxSpec, key: string, env: Env): Node => {
     const lit = b.glow ? b.color : lightFace(b.color, n, env);
     const fill = env.fog ? mixHex(lit, env.fog.color, fog) : lit;
     const shape = <polygon points={pts} fill={fill} stroke={T.outline} strokeWidth={sw} strokeLinejoin="round" />;
-    out.push(b.tex && sw > 1.6 ? <TexOver key={r.name} seed={key.length + r.name.length} shape={shape} layers={["plaster", "slab"]} tf={texTf(cs, world)} /> : <g key={r.name}>{shape}</g>);
+    out.push(b.tex && sw > 1.6 && fxK(env, "noise") > 0.003 ? <TexOver key={r.name} seed={key.length + r.name.length} shape={shape} layers={["plaster", "slab"]} tf={texTf(cs, world)} opacity={env.fx?.noise === undefined ? undefined : Math.min(1, env.fx.noise)} /> : <g key={r.name}>{shape}</g>);
     if (b.win && r.name !== "top" && r.name !== "bot") {
       const { rows, cols, color } = b.win;
       const litW = dot(norm(n), env.light) > 0.02;
@@ -355,7 +368,7 @@ export const flatNode = (cs: CamSpace, pts: V3[], fill: string, key: string, str
 export const castShadow = (cs: CamSpace, env: Env, pts: V3[], key: string, gy = 0, opacity = 0.26) => {
   const L = env.light;
   const onGround = pts.map((p) => (p.y - gy <= 0.01 ? v(p.x, gy + 0.02, p.z) : v(p.x - (L.x * (p.y - gy)) / L.y, gy + 0.02, p.z - (L.z * (p.y - gy)) / L.y)));
-  return flat(cs, hullXZ(onGround).map((p) => v(p.x, gy + 0.02, p.z)), C.groundShadow, key, 0, opacity);
+  return flat(cs, hullXZ(onGround).map((p) => v(p.x, gy + 0.02, p.z)), C.groundShadow, key, 0, Math.min(1, opacity * fxK(env, "shadow")));
 };
 
 // ---- people ----
@@ -440,8 +453,8 @@ export const feetShadow = (cs: CamSpace, env: Env, p: V3, key: string, castLen =
   const rot = Math.atan2(sz, sx);
   return (
     <g key={key}>
-      {L > 0.05 && flat(cs, ring(p.x + Math.cos(rot) * L * 0.5, p.z + Math.sin(rot) * L * 0.5, L * 0.5, 0.22, rot), C.groundShadow, `${key}c`, 0, 0.22)}
-      {flat(cs, ring(p.x, p.z, 0.36, 0.26, 0), C.groundShadow, `${key}o`, 0, 0.38)}
+      {L > 0.05 && flat(cs, ring(p.x + Math.cos(rot) * L * 0.5, p.z + Math.sin(rot) * L * 0.5, L * 0.5, 0.22, rot), C.groundShadow, `${key}c`, 0, Math.min(1, 0.22 * fxK(env, "shadow")))}
+      {flat(cs, ring(p.x, p.z, 0.36, 0.26, 0), C.groundShadow, `${key}o`, 0, Math.min(1, 0.38 * fxK(env, "shadow")))}
     </g>
   );
 };
@@ -471,8 +484,12 @@ export interface PovFrameProps {
   overlay?: React.ReactNode;
   /** Extra <defs> (gradients for this set). */
   defs?: React.ReactNode;
+  /** Effect 10, emissive bloom: plain copies of the bright shapes, blurred and added over the picture. `box` is the screen area the blur works in. */
+  bloom?: { k: number; box: Box2 | null; shapes: React.ReactNode };
+  /** Effect 11, the filmic curve under the mood grade: strength `k` (0..1) and the exposure in front of it. The ids of bloom and tone are fixed: draw one PovFrame with them per frame. */
+  tone?: { k: number; exposure?: number };
 }
-export const PovFrame: React.FC<PovFrameProps> = ({ nodes, ground, background, groundBlur, shot, fz, mb: { mx, my }, mood, lights, rays, beats, overlay, defs }) => {
+export const PovFrame: React.FC<PovFrameProps> = ({ nodes, ground, background, groundBlur, shot, fz, mb: { mx, my }, mood, lights, rays, beats, overlay, defs, bloom, tone }) => {
   // depth of field: consecutive nodes (painter order) with the same blur and frost share one group
   const runs: { blur: number; kamu: boolean; els: React.ReactNode[] }[] = [];
   for (const n of nodes) {
@@ -485,9 +502,9 @@ export const PovFrame: React.FC<PovFrameProps> = ({ nodes, ground, background, g
   }
   const frost = frostFilter(fz);
   const mbOn = mx > 0.3 || my > 0.3;
-  return (
-    <TextureProvider on ink={T.outline}>
-      <CineScene keys={[]} lighting={{ mood, lights, rays, beats }}>
+  const toneK = tone ? Math.min(1, Math.max(0, tone.k)) : 0;
+  const picture = (
+    <>
         <AbsoluteFill>
           <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ position: "absolute" }}>
             <defs>
@@ -523,6 +540,26 @@ export const PovFrame: React.FC<PovFrameProps> = ({ nodes, ground, background, g
             </g>
           </svg>
         </AbsoluteFill>
+        {bloom && (
+          <AbsoluteFill>
+            <BloomLayer ns="pov-" k={bloom.k} box={bloom.box} width={W} height={H}>
+              {bloom.shapes}
+            </BloomLayer>
+          </AbsoluteFill>
+        )}
+    </>
+  );
+  return (
+    <TextureProvider on ink={T.outline}>
+      <CineScene keys={[]} lighting={{ mood, lights, rays, beats }}>
+        {toneK > 0.003 ? (
+          <>
+            <ToneFilter id="pov-tone" k={toneK} exposure={tone?.exposure} />
+            <AbsoluteFill style={{ filter: "url(#pov-tone)" }}>{picture}</AbsoluteFill>
+          </>
+        ) : (
+          picture
+        )}
         {fz > 0.001 && <AbsoluteFill style={{ background: `radial-gradient(90% 70% at 50% 45%, transparent 40%, ${C.freeze} 140%)`, opacity: 0.55 * fz, mixBlendMode: "screen" }} />}
       </CineScene>
       {overlay && (

@@ -6,6 +6,7 @@
 import * as THREE from "three";
 import { FPS, HERO, FLAT, FX, MOODS, add, ball, box, c01, createStage, cyl, disc, glowMat, group, hash, lerp, mat, outExpo, pop, ramp, rbox, smooth, span, spring, sprite, star, v3 } from "./cel.js";
 import WORDS from "../../public/audio/narration-words.json";
+import RFX from "../../.motion/render-fx.json";   // the channel's render effects. Write it: node motion-video-plugin/scripts/render-fx.mjs <channel> cel-3d --write <project>
 
 export const END = 300;
 const SPOON = [0.5, 1.022, 0.14];   // the liquid's centre, in the room
@@ -17,7 +18,7 @@ function camAt(f) { let i = 0; for (let k = 0; k < K.length; k++) if (f >= K[k][
 const CAPS = (() => { const out = [], w = WORDS.map((o) => ({ t: o.text.replace(/[".,!?]/g, ""), a: Math.round(o.start * FPS) })); for (let i = 0; i < w.length; i++) { let t = w[i].t; const a = w[i].a; if (t.length <= 3 && w[i + 1]) { t += " " + w[i + 1].t; i += 1; } out.push({ t, a }); } return out; })();
 
 export function create(root, fontUrl) {
-  const stage = createStage(root, fontUrl, MOODS.night), { scene, cam } = stage;
+  const stage = createStage(root, fontUrl, MOODS.night, { fx: RFX }), { scene, cam } = stage;
 
   // ---- the room
   const WALL = "#e6d8be", wallZ = -1.6;

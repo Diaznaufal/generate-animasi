@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "note": "Katalog efek render untuk staging 3D. Satu sumber untuk nama efek, rentang kekuatan dan tampilan kit hari ini. Saklar dan kekuatan per channel ada di channel-defaults.json, blok renderFx. Efek yang tidak ditulis di sebuah channel memakai `today`: menyala dengan kekuatan 1 bila kit sudah melakukannya hari ini, mati bila belum. Jadi channel tanpa isi memberi gambar yang sama dengan hari ini. Lihat atau ubah dengan scripts/render-fx.mjs.",
+  "stagings": ["pov-3d", "cel-3d"],
+  "strength": { "min": 0, "max": 2, "note": "1 = kekuatan hasil uji. Di atas 1 menguatkan, di bawah 1 melemahkan. Efek yang tidak berubah lagi di atas 1 menulis `max` per staging; kekuatan di atas itu ditolak." },
+  "effects": {
+    "noise": {
+      "name": "Procedural Noise",
+      "does": "Tekstur permukaan set: batu, tanah, kayu.",
+      "today": { "pov-3d": true, "cel-3d": false }
+    },
+    "bump": {
+      "name": "Bump Mapping",
+      "does": "Nat dan sela batu terlihat cekung: garis gelap dan garis terang di sisi cahaya.",
+      "today": { "pov-3d": false, "cel-3d": false },
+      "max": { "pov-3d": 1 }
+    },
+    "wet": {
+      "name": "Roughness Map",
+      "does": "Bercak basah dan kering di lantai. Bercak basah membawa pantulan.",
+      "today": { "pov-3d": false, "cel-3d": false },
+      "max": { "pov-3d": 1, "cel-3d": 1 }
+    },
+    "ao": {
+      "name": "Ambient Occlusion",
+      "does": "Gelap di sudut dan di bawah benda, supaya benda menempel ke tanah.",
+      "today": { "pov-3d": false, "cel-3d": false },
+      "max": { "pov-3d": 1, "cel-3d": 1 }
+    },
+    "shadow": {
+      "name": "Directional Shadow",
+      "does": "Bayangan jatuh searah cahaya utama.",
+      "today": { "pov-3d": true, "cel-3d": true },
+      "max": { "cel-3d": 1 }
+    },
+    "sss": {
+      "name": "Subsurface Scattering",
+      "does": "Daun yang membelakangi cahaya ditembus cahaya.",
+      "today": { "pov-3d": false, "cel-3d": false },
+      "max": { "pov-3d": 1, "cel-3d": 1 }
+    },
+    "refl": {
+      "name": "Planar Reflection",
+      "does": "Dunia bercermin di genangan. Perlu efek wet menyala.",
+      "today": { "pov-3d": false, "cel-3d": false },
+      "max": { "pov-3d": 1, "cel-3d": 1 }
+    },
+    "rim": {
+      "name": "Fresnel Rim",
+      "does": "Tepi benda utama menyala di sisi cahaya.",
+      "today": { "pov-3d": false, "cel-3d": false },
+      "max": { "pov-3d": 1, "cel-3d": 1 }
+    },
+    "fog": {
+      "name": "Distance Fog",
+      "does": "Yang jauh memudar ke warna langit.",
+      "today": { "pov-3d": true, "cel-3d": false }
+    },
+    "bloom": {
+      "name": "Emissive Bloom",
+      "does": "Lampu dan jendela berpendar dan menerangi sekitarnya.",
+      "today": { "pov-3d": false, "cel-3d": false },
+      "max": { "pov-3d": 1 }
+    },
+    "tone": {
+      "name": "ACES Tone Mapping",
+      "does": "Kurva filmic di atas gambar. Di pov-3d grade mood tetap jalan saat efek ini mati.",
+      "today": { "pov-3d": false, "cel-3d": false },
+      "max": { "pov-3d": 1, "cel-3d": 1 },
+      "params": {
+        "exposure": { "min": 0.25, "max": 4, "default": 1, "does": "Terang gambar sebelum kurva. Di atas 1 mengangkat adegan gelap." }
+      }
+    }
+  }
+}

@@ -71,6 +71,21 @@ Use semantic token names, not raw renderer-specific styles. Unknown override key
 
 Remotion remains the timeline and composition engine. A renderer listed in metadata is a capability declaration, not proof that a production adapter or dependency is installed. The initial preview app intentionally uses SVG and HTML/CSS only.
 
+## Render effects per channel
+
+Eleven render effects for the 3D stagings (`pov-3d`, `cel-3d`) each have a switch and a strength per channel.
+
+- **Effect list, range and today's look:** `render-fx.json`.
+- **Switches and strengths of a channel:** `channel-defaults.json`, block `renderFx`, one sub-block per staging. An effect that a channel does not list keeps today's look.
+- **Show or change them:** `node motion-video-plugin/scripts/render-fx.mjs <channel> <staging>`, then `<effect> on|off|<strength>` or `<effect> <setting>=<number>`. Do not type a strength in a video.
+- **Give them to a video:** `node motion-video-plugin/scripts/render-fx.mjs <channel> <staging> --write <project>` writes `<project>/.motion/render-fx.json`. It is a generated copy: change the channel, then write it again.
+- **Check a video's copy:** `node motion-video-plugin/scripts/render-fx.mjs --check <project>` fails when the copy is older than the channel's values.
+- **Highest strength:** `strength.max` in `render-fx.json`, or the effect's own `max` for a staging. The script refuses a higher value.
+
+The shared kits have the effects (ported from the Animation Video repo, 31 Dec 2026): `motion-kit/cel/cel.js` (how to use: `motion-kit/cel/README.md`, "Render effects") and `motion-kit/pov/fx.tsx` with `engine.tsx` (how to use: `motion-kit/README.md`, "3D POV"). A new video uses them when its film reads `.motion/render-fx.json`. Videos made before that date keep their own copy of the kit and do not change.
+
+A switch only allows an effect: each set still has to provide its puddles, joints, rims and light sources.
+
 ## Validation and preview
 
 From repository root:

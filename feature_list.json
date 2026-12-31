@@ -46,6 +46,16 @@
       ],
       "status": "done",
       "evidence": "2026-12-14: ./init.sh npm test 278/278, validate passed, skills in sync, old-skill check passes and fails on a planted .claude/skills/timeforge-2d-short"
+    },
+    {
+      "id": "feat-004",
+      "name": "Render effects: a switch and a strength per channel and 3D staging",
+      "description": "Eleven render effects (noise, bump, wet, ao, shadow, sss, refl, rim, fog, bloom, tone) for pov-3d and cel-3d, ported from the Animation Video repo. A channel that lists no effect keeps today's look",
+      "dependencies": [
+        "feat-001"
+      ],
+      "status": "done",
+      "evidence": "2026-12-31: npm test 310 pass, 0 fail, 19 skipped (294 pass before the port); validate passed. Three stills of jembatan-cirahong (pov-3d) have the same PNG hash with the old and the new engine, and a different hash with noise, shadow and fog at 0. cel-3d was not rendered on this laptop. No video uses the effects yet."
     }
   ]
 }
