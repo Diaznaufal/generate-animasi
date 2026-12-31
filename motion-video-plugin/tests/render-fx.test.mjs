@@ -96,10 +96,10 @@ test("a staging offered with a warning has render effects too", () => {
 const SLUG = Object.keys(channels)[0];
 const lines = (text) => text.split(/\r?\n/);
 
-test("setRenderFx writes the first effect into an empty block and keeps the file's indent", () => {
+test("setRenderFx writes a new effect into the block and keeps the file's indent", () => {
   const out = setRenderFx(defaultsText, catalog, SLUG, "pov-3d", "fog", { on: true, strength: 1 });
   const before = JSON.parse(defaultsText).channels, after = JSON.parse(out).channels;
-  assert.deepEqual(after[SLUG].renderFx["pov-3d"], { fog: { on: true, strength: 1 } });
+  assert.deepEqual(after[SLUG].renderFx["pov-3d"], { ...before[SLUG].renderFx["pov-3d"], fog: { on: true, strength: 1 } }, "the other effects of the staging stay");
   assert.deepEqual({ ...after[SLUG], renderFx: null }, { ...before[SLUG], renderFx: null }, "the rest of the channel stays");
   const old = new Set(lines(defaultsText));
   const added = lines(out).filter((line) => !old.has(line));
