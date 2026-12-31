@@ -1,0 +1,1177 @@
+{
+  "project": "Jembatan Akar Bayang — Jembatan Akar Beringin Hidup yang Makin Tebal Seiring Waktu",
+  "version": "1.0.0",
+  "channel": "the-architales",
+  "format": "kisah-sejarah",
+  "staging": "pov-3d",
+  "fps": 30,
+  "composition": {
+    "id": "JembatanAkarBayang",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "totalDurationFrames": 1347
+  },
+  "cover": {
+    "badge": "THE ARCHITALES",
+    "title": "Jembatan Akar Bayang"
+  },
+  "style": {
+    "selectionPath": ".motion/style-selection.yaml",
+    "directionPath": ".motion/style-direction.md",
+    "tokensPath": ".motion/style-tokens.json",
+    "motionPackage": "explorer-2-5d"
+  },
+  "requiredRemotionSkills": [
+    "remotion-best-practices",
+    "remotion-markup",
+    "remotion-captions",
+    "remotion-render"
+  ],
+  "audio": {
+    "narration": {
+      "file": "public/audio/narration.mp3",
+      "wordTimings": "public/audio/narration-words.json",
+      "manifest": ".motion/audio-manifest.json",
+      "durationSeconds": 44.08,
+      "durationFrames": 1323,
+      "startFrame": 0,
+      "volume": 1,
+      "engine": "edge-tts id-ID-ArdiNeural (rate +0%)",
+      "wordTimingMethod": "edge-tts-word-boundary"
+    },
+    "music": {
+      "file": "public/sfx/bed.mp3",
+      "volume": 0.2
+    },
+    "sfxDir": "public/sfx",
+    "sfxGenerator": "scripts/make-bed.py"
+  },
+  "captions": {
+    "maxWordsPerGroup": 2,
+    "mergeWordsUpToChars": 3,
+    "centerY": 1344,
+    "switchOn": "spoken word start",
+    "stripPunctuation": true,
+    "replacements": [
+      {
+        "words": [
+          "dua",
+          "puluh",
+          "lima",
+          "meter"
+        ],
+        "text": "25 meter"
+      },
+      {
+        "words": [
+          "sepuluh",
+          "meter"
+        ],
+        "text": "10 meter"
+      },
+      {
+        "words": [
+          "delapan",
+          "belas",
+          "sembilan",
+          "puluh"
+        ],
+        "text": "1890"
+      },
+      {
+        "words": [
+          "dua",
+          "puluh",
+          "enam",
+          "tahun"
+        ],
+        "text": "26 tahun"
+      },
+      {
+        "words": [
+          "sembilan",
+          "belas",
+          "enam",
+          "belas"
+        ],
+        "text": "1916"
+      }
+    ]
+  },
+  "jokeBeats": [],
+  "texture": {
+    "kit": "motion-kit/cinema/Texture.tsx",
+    "paper": 0.4,
+    "line": 0.32,
+    "rough": false,
+    "surfaces": [
+      {
+        "target": "map-room-walls-and-river-cliffs",
+        "layers": [
+          "plaster",
+          "stone"
+        ]
+      },
+      {
+        "target": "cliff-paths-and-riverbank-sand",
+        "layers": [
+          "patches",
+          "sand"
+        ]
+      },
+      {
+        "target": "map-desk-planks-and-banyan-bark",
+        "layers": [
+          "wood",
+          "woodV",
+          "bark"
+        ]
+      },
+      {
+        "target": "desk-cloth-and-village-basket-cloth",
+        "layers": [
+          "fabric"
+        ]
+      },
+      {
+        "target": "tropical-banyan-canopy-and-ferns",
+        "layers": [
+          "leaf",
+          "grass"
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S01_Hook_AkarMakinTebal",
+      "startFrame": 0,
+      "durationInFrames": 155,
+      "wordsFrom": 0,
+      "componentPath": "src/scenes/S01HookAkarMakinTebal.tsx",
+      "beat": "Beat 1 — Inversion Hook",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:batang-bayang-root-bridge-3d",
+        "new:wood-rot-vs-living-root-3d",
+        "kit:Person(modern-visitor)"
+      ],
+      "light": "warm",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "puppet-sway",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S01a",
+          "start": 0,
+          "end": 3.57,
+          "drift": 2,
+          "focus": 24,
+          "dof": 0.16,
+          "keys": [
+            {
+              "at": 0,
+              "pos": [
+                -6.4,
+                11.4,
+                -18.5
+              ],
+              "target": [
+                0.5,
+                10.6,
+                6
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 107,
+              "pos": [
+                -4.6,
+                11.6,
+                -14.2
+              ],
+              "target": [
+                0.5,
+                10.8,
+                7.5
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S01b",
+          "start": 3.57,
+          "end": 5.17,
+          "drift": 1.6,
+          "focus": 5.2,
+          "dof": 0.24,
+          "keys": [
+            {
+              "at": 107,
+              "pos": [
+                3.2,
+                12.2,
+                -9.8
+              ],
+              "target": [
+                0,
+                10.8,
+                -5.5
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 155,
+              "pos": [
+                2.4,
+                11.7,
+                -8.6
+              ],
+              "target": [
+                0,
+                10.8,
+                -5.5
+              ],
+              "ease": "settle"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "cut",
+        "reason": "Potong langsung pada ketukan dari perbandingan kayu lapuk vs akar hidup ke meja peta Sumatera Barat di S02."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          },
+          {
+            "at": 107,
+            "mood": "aha"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 230,
+            "radius": 340,
+            "color": "#FFE2A8",
+            "kind": "glow",
+            "source": "sunlight over Sungai Batang Bayang valley"
+          },
+          {
+            "x": 560,
+            "y": 310,
+            "radius": 280,
+            "color": "#9AE66E",
+            "kind": "glow",
+            "source": "living banyan root vitality highlight"
+          }
+        ],
+        "rays": [
+          {
+            "x": 540,
+            "y": 210,
+            "angle": 102,
+            "length": 1360,
+            "spread": 28,
+            "count": 5,
+            "color": "#FFE2A8",
+            "intensity": 0.32,
+            "source": "daylight tropical valley canopy rays"
+          }
+        ],
+        "beats": [
+          {
+            "at": 111,
+            "kind": "sweep",
+            "color": "#BCE6EA",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 2,
+      "impacts": [],
+      "ambient": [
+        "clouds drift over Batang Bayang valley",
+        "river foam flows beneath bridge",
+        "banyan canopy leaves sway"
+      ]
+    },
+    {
+      "id": "S02_Skala_BayangUtara",
+      "startFrame": 155,
+      "durationInFrames": 272,
+      "wordsFrom": 161,
+      "componentPath": "src/scenes/S02SkalaBayangUtara.tsx",
+      "beat": "Beat 2 — Peta Pesisir Selatan & Skala ~25 m × ~10 m",
+      "archetypeId": "close-up-detail",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:sumbar-bayang-map-table-3d",
+        "new:valley-bridge-scale-25m-3d",
+        "kit:Person(modern-visitor)"
+      ],
+      "light": "warm",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "puppet-sway"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S02a",
+          "start": 5.17,
+          "end": 9.73,
+          "drift": 1.5,
+          "focus": 2.9,
+          "dof": 0.28,
+          "keys": [
+            {
+              "at": 155,
+              "pos": [
+                1.1,
+                2.05,
+                -2.5
+              ],
+              "target": [
+                3,
+                0.78,
+                -0.4
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 292,
+              "pos": [
+                1.55,
+                1.82,
+                -2
+              ],
+              "target": [
+                3,
+                0.78,
+                -0.4
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S02b",
+          "start": 9.73,
+          "end": 14.23,
+          "drift": 2,
+          "focus": 28,
+          "dof": 0.14,
+          "keys": [
+            {
+              "at": 292,
+              "pos": [
+                22,
+                12.6,
+                -2.5
+              ],
+              "target": [
+                0,
+                6.2,
+                0.5
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 427,
+              "pos": [
+                17.5,
+                11.8,
+                -1.5
+              ],
+              "target": [
+                0,
+                6.5,
+                0.8
+              ],
+              "ease": "settle"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 12,
+        "reason": "Lompatan mundur waktu dari kondisi modern ke banjir deras era 1890 di Beat 3."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          }
+        ],
+        "lights": [
+          {
+            "x": 480,
+            "y": 310,
+            "radius": 300,
+            "color": "#FFF3C8",
+            "kind": "glow",
+            "source": "map room window light over West Sumatra map"
+          },
+          {
+            "x": 540,
+            "y": 230,
+            "radius": 340,
+            "color": "#FFE2A8",
+            "kind": "glow",
+            "source": "daylight shimmer on Sungai Batang Bayang"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 39,
+            "kind": "pulse",
+            "color": "#F4B62F",
+            "length": 18
+          }
+        ]
+      },
+      "drift": 2,
+      "impacts": [],
+      "ambient": [
+        "map pin pulse on Bayang Utara",
+        "window dust in map room",
+        "valley stream ripple below 25m span"
+      ]
+    },
+    {
+      "id": "S03_Ancaman_Banjir1890",
+      "startFrame": 415,
+      "durationInFrames": 252,
+      "wordsFrom": 421,
+      "componentPath": "src/scenes/S03AncamanBanjir1890.tsx",
+      "beat": "Beat 3 — Banjir Deras 1890 & Kampung Terputus",
+      "archetypeId": "comparison",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "flow-arrow-connector",
+        "new:batang-bayang-flood-1890-3d",
+        "new:broken-bamboo-bridge-3d",
+        "kit:Person(minang-harian-1900)"
+      ],
+      "light": "night",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "pulse-ripple",
+        "kinetic-whip",
+        "spring-pop"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S03a",
+          "start": 13.83,
+          "end": 18.6,
+          "drift": 3.6,
+          "focus": 17,
+          "dof": 0.16,
+          "keys": [
+            {
+              "at": 415,
+              "pos": [
+                -11,
+                5.2,
+                -12
+              ],
+              "target": [
+                0,
+                3.2,
+                1.5
+              ],
+              "roll": -2.4,
+              "ease": "glide"
+            },
+            {
+              "at": 558,
+              "pos": [
+                -8.6,
+                4.7,
+                -9.2
+              ],
+              "target": [
+                0,
+                3,
+                2.2
+              ],
+              "roll": 1.8,
+              "ease": "snap"
+            }
+          ]
+        },
+        {
+          "id": "S03b",
+          "start": 18.6,
+          "end": 22.23,
+          "drift": 3.8,
+          "focus": 8.5,
+          "dof": 0.22,
+          "keys": [
+            {
+              "at": 558,
+              "pos": [
+                4.8,
+                11.3,
+                -19.2
+              ],
+              "target": [
+                -0.8,
+                10.9,
+                -12.2
+              ],
+              "roll": -3,
+              "ease": "glide"
+            },
+            {
+              "at": 667,
+              "pos": [
+                3.6,
+                11.5,
+                -17.2
+              ],
+              "target": [
+                -0.8,
+                10.9,
+                -12.2
+              ],
+              "roll": 2.4,
+              "ease": "snap"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "iris",
+        "origin": [
+          0.5,
+          0.48
+        ],
+        "durationInFrames": 18,
+        "reason": "Bukaan iris dari pangkal pohon beringin di tebing terputus menuju analogi tali ranting hidup dan rahasia teknik di S04."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "tension"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 250,
+            "radius": 320,
+            "color": "#93C5FD",
+            "kind": "glow",
+            "source": "1890 storm valley sky tension glow"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 95,
+            "kind": "flash",
+            "color": "#BAE6FD",
+            "length": 14
+          }
+        ]
+      },
+      "drift": 3.8,
+      "impacts": [
+        95
+      ],
+      "ambient": [
+        "heavy slanted rain streaks",
+        "surging brown flood foam",
+        "broken bamboo poles drifting in current"
+      ]
+    },
+    {
+      "id": "S04_Rahasia_PakiahSokanInosculation",
+      "startFrame": 649,
+      "durationInFrames": 392,
+      "wordsFrom": 656,
+      "componentPath": "src/scenes/S04RahasiaPakiahSokanInosculation.tsx",
+      "beat": "Beat 4 — Analogi Tali Ranting, Perajutan 26 Tahun & Inosculation",
+      "archetypeId": "cutaway",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "flow-arrow-connector",
+        "product-ui-panel",
+        "new:living-branch-rope-analogy-3d",
+        "new:pakiah-sokan-root-weaving-3d",
+        "new:ficus-inosculation-cutaway-3d",
+        "new:living-root-load-check-3d",
+        "kit:Person(minang-ulama-1900)"
+      ],
+      "light": "night",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S04a",
+          "start": 21.63,
+          "end": 24.93,
+          "drift": 1.5,
+          "focus": 2.8,
+          "dof": 0.28,
+          "keys": [
+            {
+              "at": 649,
+              "pos": [
+                1.2,
+                1.85,
+                -2.5
+              ],
+              "target": [
+                3,
+                0.88,
+                -0.4
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 748,
+              "pos": [
+                1.55,
+                1.72,
+                -2
+              ],
+              "target": [
+                3,
+                0.88,
+                -0.4
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S04b",
+          "start": 24.93,
+          "end": 30.13,
+          "drift": 1.8,
+          "focus": 9.5,
+          "dof": 0.22,
+          "keys": [
+            {
+              "at": 748,
+              "pos": [
+                -5.8,
+                11.8,
+                -16.8
+              ],
+              "target": [
+                0.4,
+                10.9,
+                -9.2
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 904,
+              "pos": [
+                -4.2,
+                11.4,
+                -14.2
+              ],
+              "target": [
+                0.4,
+                10.9,
+                -9.2
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S04c",
+          "start": 30.13,
+          "end": 33.2,
+          "drift": 1.5,
+          "focus": 5,
+          "dof": 0.28,
+          "keys": [
+            {
+              "at": 904,
+              "pos": [
+                -3.4,
+                4.3,
+                -3.8
+              ],
+              "target": [
+                0,
+                3.6,
+                0
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 996,
+              "pos": [
+                -2.6,
+                4.1,
+                -3
+              ],
+              "target": [
+                0,
+                3.6,
+                0
+              ],
+              "ease": "snap"
+            }
+          ]
+        },
+        {
+          "id": "S04d",
+          "start": 33.2,
+          "end": 34.7,
+          "drift": 1.6,
+          "focus": 21,
+          "dof": 0.18,
+          "keys": [
+            {
+              "at": 996,
+              "pos": [
+                12,
+                12.2,
+                -16
+              ],
+              "target": [
+                0,
+                9.8,
+                2
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1041,
+              "pos": [
+                9.4,
+                11.8,
+                -13
+              ],
+              "target": [
+                0,
+                9.8,
+                2
+              ],
+              "ease": "snap"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "light-leak",
+        "reason": "Sapuan cahaya sore keemasan membawa penonton menuju warisan Titian Aka masa kini di S05."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "aha"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 240,
+            "radius": 340,
+            "color": "#9AE66E",
+            "kind": "glow",
+            "source": "analytical Ficus inosculation cutaway glow"
+          }
+        ],
+        "rays": [
+          {
+            "x": 540,
+            "y": 220,
+            "angle": 96,
+            "length": 1320,
+            "spread": 26,
+            "count": 4,
+            "color": "#BAE6FD",
+            "intensity": 0.3,
+            "source": "botanical study key rays"
+          }
+        ],
+        "beats": [
+          {
+            "at": 329,
+            "kind": "pulse",
+            "color": "#9AE66E",
+            "length": 18
+          },
+          {
+            "at": 377,
+            "kind": "sweep",
+            "color": "#22C55E",
+            "length": 18
+          }
+        ]
+      },
+      "drift": 1.8,
+      "impacts": [],
+      "ambient": [
+        "living branch shoots sway on desk",
+        "aerial root tendrils wind onto bamboo",
+        "nutrient pulses flow through fused cambium",
+        "green tensile load meter pulse"
+      ]
+    },
+    {
+      "id": "S05_Warisan_TitianAka",
+      "startFrame": 1041,
+      "durationInFrames": 306,
+      "wordsFrom": 1047,
+      "componentPath": "src/scenes/S05WarisanTitianAka.tsx",
+      "beat": "Beat 5 — Titian Aka Sejak 1916, Kawat Pengaman & Jembatan Permanen",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:golden-hour-titian-aka-3d",
+        "new:heritage-and-permanent-bridge-badges-3d",
+        "kit:Person(modern-visitor)"
+      ],
+      "light": "gold",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "staggered-cascade",
+        "spring-pop",
+        "puppet-sway"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S05a",
+          "start": 34.7,
+          "end": 41.57,
+          "drift": 1.5,
+          "focus": 13,
+          "dof": 0.22,
+          "keys": [
+            {
+              "at": 1041,
+              "pos": [
+                -4.6,
+                11.4,
+                -14.8
+              ],
+              "target": [
+                0.6,
+                10.9,
+                -2.5
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1247,
+              "pos": [
+                -3.5,
+                11.6,
+                -12
+              ],
+              "target": [
+                0.6,
+                10.9,
+                -2.5
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S05b",
+          "start": 41.57,
+          "end": 44.9,
+          "drift": 1.5,
+          "focus": 42,
+          "dof": 0.14,
+          "keys": [
+            {
+              "at": 1247,
+              "pos": [
+                18.5,
+                12.2,
+                -4.5
+              ],
+              "target": [
+                -2,
+                8.2,
+                1
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1323,
+              "pos": [
+                25.5,
+                14.2,
+                -6.5
+              ],
+              "target": [
+                -2.5,
+                8.4,
+                1.2
+              ],
+              "ease": "settle"
+            },
+            {
+              "at": 1347,
+              "pos": [
+                26.2,
+                14.5,
+                -6.8
+              ],
+              "target": [
+                -2.6,
+                8.4,
+                1.2
+              ],
+              "ease": "glide"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": null,
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "gold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 230,
+            "radius": 360,
+            "color": "#FFDD8A",
+            "kind": "glow",
+            "source": "warm golden afternoon sun over Titian Aka"
+          }
+        ],
+        "rays": [
+          {
+            "x": 520,
+            "y": 205,
+            "angle": 112,
+            "length": 1420,
+            "spread": 32,
+            "count": 5,
+            "color": "#FFDD8A",
+            "intensity": 0.42,
+            "source": "golden afternoon canopy rays over Batang Bayang"
+          }
+        ],
+        "beats": [
+          {
+            "at": 217,
+            "kind": "pulse",
+            "color": "#FFDD8A",
+            "length": 24
+          }
+        ]
+      },
+      "drift": 1.5,
+      "impacts": [],
+      "ambient": [
+        "golden afternoon dust under banyan canopy",
+        "gentle golden ripples on Sungai Batang Bayang",
+        "distant permanent bridge in warm haze"
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "name": "river-valley-loop",
+      "atFrame": 0,
+      "volume": 0.05
+    },
+    {
+      "name": "canopy-rustle",
+      "atFrame": 44,
+      "volume": 0.15
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 107,
+      "volume": 0.16
+    },
+    {
+      "name": "wood-crack-contrast",
+      "atFrame": 135,
+      "volume": 0.3
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 157,
+      "volume": 0.16
+    },
+    {
+      "name": "ping",
+      "atFrame": 194,
+      "volume": 0.3
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 292,
+      "volume": 0.17
+    },
+    {
+      "name": "slide",
+      "atFrame": 317,
+      "volume": 0.15
+    },
+    {
+      "name": "tick",
+      "atFrame": 371,
+      "volume": 0.29
+    },
+    {
+      "name": "flood-rain-loop",
+      "atFrame": 417,
+      "volume": 0.08
+    },
+    {
+      "name": "tap",
+      "atFrame": 439,
+      "volume": 0.27
+    },
+    {
+      "name": "bamboo-snap-crash",
+      "atFrame": 508,
+      "volume": 0.34
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 558,
+      "volume": 0.17
+    },
+    {
+      "name": "thunder-distant-low",
+      "atFrame": 594,
+      "volume": 0.18
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 653,
+      "volume": 0.16
+    },
+    {
+      "name": "branch-twine-creak",
+      "atFrame": 688,
+      "volume": 0.15
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 748,
+      "volume": 0.17
+    },
+    {
+      "name": "vine-wrap-rustle",
+      "atFrame": 812,
+      "volume": 0.16
+    },
+    {
+      "name": "tick",
+      "atFrame": 887,
+      "volume": 0.28
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 904,
+      "volume": 0.17
+    },
+    {
+      "name": "cambium-fuse-glow",
+      "atFrame": 976,
+      "volume": 0.33
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 996,
+      "volume": 0.16
+    },
+    {
+      "name": "ding",
+      "atFrame": 1022,
+      "volume": 0.34
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1044,
+      "volume": 0.17
+    },
+    {
+      "name": "valley-calm-loop",
+      "atFrame": 1069,
+      "volume": 0.04
+    },
+    {
+      "name": "wood-step-gentle",
+      "atFrame": 1106,
+      "volume": 0.14
+    },
+    {
+      "name": "ding",
+      "atFrame": 1178,
+      "volume": 0.3
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1258,
+      "volume": 0.17
+    }
+  ]
+}
