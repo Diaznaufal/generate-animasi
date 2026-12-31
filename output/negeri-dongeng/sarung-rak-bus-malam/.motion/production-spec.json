@@ -1,0 +1,1213 @@
+{
+  "project": "Sarung Rak Bus Malam — Empat Kain Sarung di Rak Atas Pak Tarno",
+  "version": "1.0.0",
+  "channel": "negeri-dongeng",
+  "format": "kisah-hidup",
+  "staging": "stage-2d",
+  "composition": {
+    "id": "SarungRakBusMalam",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "totalDurationFrames": 1665
+  },
+  "cover": {
+    "badge": "NEGERI DONGENG",
+    "title": "Sarung Rak Bus Malam"
+  },
+  "style": {
+    "selectionPath": ".motion/style-selection.yaml",
+    "directionPath": ".motion/style-direction.md",
+    "tokensPath": ".motion/style-tokens.json",
+    "motionPackage": "explorer-2-5d"
+  },
+  "requiredRemotionSkills": [
+    "remotion-best-practices",
+    "remotion-markup",
+    "remotion-captions",
+    "remotion-render"
+  ],
+  "audio": {
+    "narration": {
+      "file": "public/audio/narration.mp3",
+      "wordTimings": "public/audio/narration-words.json",
+      "manifest": ".motion/audio-manifest.json",
+      "durationSeconds": 54.83,
+      "durationFrames": 1645,
+      "startFrame": 0,
+      "volume": 1,
+      "engine": "edge-tts id-ID-ArdiNeural (rate +0%)",
+      "wordTimingMethod": "edge-tts-word-boundary"
+    },
+    "music": {
+      "file": "public/sfx/bed.mp3",
+      "volume": 0.2
+    },
+    "sfxDir": "public/sfx",
+    "sfxGenerator": "scripts/make-bed.py"
+  },
+  "captions": {
+    "maxWordsPerGroup": 2,
+    "mergeWordsUpToChars": 3,
+    "centerY": 1344,
+    "switchOn": "spoken word start",
+    "stripPunctuation": true,
+    "replacements": [
+      {
+        "words": [
+          "lima",
+          "belas",
+          "tahun"
+        ],
+        "text": "15 tahun"
+      },
+      {
+        "words": [
+          "jam",
+          "sepuluh"
+        ],
+        "text": "22.00"
+      },
+      {
+        "words": [
+          "empat",
+          "sarung"
+        ],
+        "text": "4 sarung"
+      },
+      {
+        "words": [
+          "dua",
+          "kursi"
+        ],
+        "text": "2 kursi"
+      },
+      {
+        "words": [
+          "satu",
+          "sarungnya"
+        ],
+        "text": "1 sarungnya"
+      }
+    ]
+  },
+  "jokeBeats": [],
+  "texture": {
+    "kit": "motion-kit/cinema/Texture.tsx",
+    "paper": 0.4,
+    "line": 0.32,
+    "rough": false,
+    "surfaces": [
+      {
+        "target": "terminal-pillars-canopy-and-bus-interior-walls",
+        "layers": [
+          "plaster",
+          "stucco"
+        ]
+      },
+      {
+        "target": "terminal-asphalt-curb-and-bus-cabin-floor",
+        "layers": [
+          "patches",
+          "stone"
+        ]
+      },
+      {
+        "target": "terminal-bench-overhead-rack-slats-and-dash-trim",
+        "layers": [
+          "wood",
+          "woodV"
+        ]
+      },
+      {
+        "target": "bus-window-curtains-and-plaid-sarungs",
+        "layers": [
+          "fabric"
+        ]
+      },
+      {
+        "target": "terminal-and-roadside-trees",
+        "layers": [
+          "leaf",
+          "grass"
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S01_Hook_DuaBus",
+      "startFrame": 0,
+      "durationInFrames": 395,
+      "wordsFrom": 3,
+      "componentPath": "src/scenes/S01HookDuaBus.tsx",
+      "beat": "Babak 1 — Kontras Bus Penuh Lorong vs Empat Sarung di Rak & Dua Kursi Pak Tarno",
+      "archetypeId": "comparison",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:terminal-bus-one-packed",
+        "new:terminal-bus-tarno-sarung-rack",
+        "kit:Figure(pak-tarno)"
+      ],
+      "light": "night",
+      "anchor": {
+        "x": 540,
+        "y": 850
+      },
+      "cameraPreset": "parallax-2-5d",
+      "objectMotionPresets": [
+        "puppet-sway",
+        "spring-pop",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 385,
+          "cy": 855,
+          "zoom": 1.14,
+          "ease": "glide"
+        },
+        {
+          "at": 75,
+          "cx": 400,
+          "cy": 842,
+          "zoom": 1.36,
+          "ease": "settle"
+        },
+        {
+          "at": 158,
+          "cx": 685,
+          "cy": 830,
+          "zoom": 1.32,
+          "ease": "settle"
+        },
+        {
+          "at": 192,
+          "cx": 650,
+          "cy": 818,
+          "zoom": 1.44,
+          "ease": "snap"
+        },
+        {
+          "at": 251,
+          "cx": 600,
+          "cy": 835,
+          "zoom": 1.36,
+          "ease": "glide"
+        },
+        {
+          "at": 335,
+          "cx": 540,
+          "cy": 855,
+          "zoom": 1,
+          "ease": "settle"
+        },
+        {
+          "at": 395,
+          "cx": 540,
+          "cy": 850,
+          "zoom": 1.02,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 14,
+        "reason": "Masuk dari perbandingan dua bus malam di terminal ke dalam kabin Pak Tarno pukul 22.00."
+      },
+      "lighting": {
+        "mood": "night",
+        "lights": [
+          {
+            "x": 740,
+            "y": 540,
+            "radius": 280,
+            "color": "#FFE08A",
+            "kind": "glow",
+            "source": "warm yellow cabin light shining from Pak Tarno bus windows and door"
+          },
+          {
+            "x": 260,
+            "y": 560,
+            "radius": 260,
+            "color": "#9CC4EB",
+            "kind": "glow",
+            "source": "cool terminal canopy lamp over crowded Bus 1"
+          }
+        ],
+        "rays": [
+          {
+            "x": 740,
+            "y": 470,
+            "angle": 92,
+            "length": 920,
+            "spread": 38,
+            "count": 4,
+            "color": "#FFE08A",
+            "intensity": 0.34,
+            "source": "warm cabin light illuminating four folded sarungs on upper rack and two door seats"
+          }
+        ],
+        "beats": [
+          {
+            "at": 158,
+            "kind": "sweep",
+            "color": "#FFE3A0",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 3,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "outside-night-sky",
+          "k": 40
+        },
+        {
+          "id": "terminal-canopy-far",
+          "k": 5
+        },
+        {
+          "id": "terminal-pillars-wall",
+          "k": 2
+        },
+        {
+          "id": "two-buses-body",
+          "k": 1.25
+        },
+        {
+          "id": "actors-terminal",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.62
+        }
+      ],
+      "ambient": [
+        "soft bus turn signals blink slowly",
+        "tiny night moths circle terminal lamps",
+        "terminal edge trees sway in night breeze",
+        "thin exhaust wisp drifts across tarmac"
+      ],
+      "namedMoves": [
+        {
+          "move": "pull-back",
+          "at": 251,
+          "seconds": 2.8,
+          "beat": "membuka keseluruhan pelataran terminal malam saat narasi melompat lima belas tahun"
+        }
+      ]
+    },
+    {
+      "id": "S02_Rutinitas_JamSepuluh",
+      "startFrame": 381,
+      "durationInFrames": 452,
+      "wordsFrom": 388,
+      "componentPath": "src/scenes/S02RutinitasJamSepuluh.tsx",
+      "beat": "Babak 2 — Jam 22.00 Melipat Sarung, Menyelimuti Ibu & Anak di Hujan Malam, Berdiri di Tangga Pintu",
+      "archetypeId": "split-screen",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:terminal-clock-2200",
+        "new:overhead-rack-folded-sarungs",
+        "new:bus-door-stairs-rain-tickets",
+        "kit:Figure(pak-tarno)"
+      ],
+      "light": "warm",
+      "anchor": {
+        "x": 540,
+        "y": 840
+      },
+      "cameraPreset": "slow-push-in",
+      "objectMotionPresets": [
+        "puppet-sway",
+        "spring-pop",
+        "staggered-cascade"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 520,
+          "cy": 848,
+          "zoom": 1.12,
+          "ease": "glide"
+        },
+        {
+          "at": 90,
+          "cx": 495,
+          "cy": 810,
+          "zoom": 1.36,
+          "ease": "settle"
+        },
+        {
+          "at": 130,
+          "cx": 560,
+          "cy": 820,
+          "zoom": 1.24,
+          "ease": "glide"
+        },
+        {
+          "at": 203,
+          "cx": 410,
+          "cy": 824,
+          "zoom": 1.22,
+          "ease": "whip"
+        },
+        {
+          "at": 268,
+          "cx": 420,
+          "cy": 834,
+          "zoom": 1.42,
+          "ease": "settle"
+        },
+        {
+          "at": 340,
+          "cx": 680,
+          "cy": 838,
+          "zoom": 1.26,
+          "ease": "settle"
+        },
+        {
+          "at": 365,
+          "cx": 605,
+          "cy": 840,
+          "zoom": 1.34,
+          "ease": "settle"
+        },
+        {
+          "at": 394,
+          "cx": 535,
+          "cy": 852,
+          "zoom": 1.08,
+          "ease": "settle"
+        },
+        {
+          "at": 452,
+          "cx": 540,
+          "cy": 855,
+          "zoom": 1.04,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 14,
+        "reason": "Peralihan dari kabin bus malam melaju menembus hujan menuju keheningan kabin kosong saat subuh sepi."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "night"
+          },
+          {
+            "at": 132,
+            "mood": "aha"
+          },
+          {
+            "at": 340,
+            "mood": "cold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 520,
+            "y": 430,
+            "radius": 280,
+            "color": "#FFE099",
+            "kind": "glow",
+            "source": "warm overhead cabin bulb above sarung rack and door seats"
+          },
+          {
+            "x": 430,
+            "y": 620,
+            "radius": 240,
+            "color": "#FFD76A",
+            "kind": "glow",
+            "source": "warm highlight as Pak Tarno hands sarung to mother and small child",
+            "on": [
+              80,
+              320
+            ]
+          }
+        ],
+        "rays": [
+          {
+            "x": 500,
+            "y": 420,
+            "angle": 86,
+            "length": 900,
+            "spread": 38,
+            "count": 4,
+            "color": "#FFE6A8",
+            "intensity": 0.34,
+            "source": "warm cabin light spilling onto door seats and rain-streaked doorway"
+          }
+        ],
+        "beats": [
+          {
+            "at": 132,
+            "kind": "pulse",
+            "color": "#FFE296",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 3,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "outside-road-night",
+          "k": 40
+        },
+        {
+          "id": "roadside-trees-lamps",
+          "k": 4.5
+        },
+        {
+          "id": "bus-cabin-shell",
+          "k": 1.3
+        },
+        {
+          "id": "actors-cabin",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.6
+        }
+      ],
+      "ambient": [
+        "terminal clock 22.00 ticks before departure",
+        "diagonal night rain streaks pass bus windows",
+        "fabric window curtains sway gently from door breeze",
+        "roadside streetlamps glide past outside"
+      ],
+      "namedMoves": [
+        {
+          "move": "truck",
+          "at": 268,
+          "seconds": 2.4,
+          "beat": "kamera menyamping dari ibu dan anak berselimut sarung menuju Pak Tarno yang berdiri di tangga pintu berangin memegang karcis tipis"
+        }
+      ]
+    },
+    {
+      "id": "S03_Keraguan_SubuhSepi",
+      "startFrame": 819,
+      "durationInFrames": 273,
+      "wordsFrom": 825,
+      "componentPath": "src/scenes/S03KeraguanSubuhSepi.tsx",
+      "beat": "Babak 3 — Subuh Sepi, Kemeja Basah, Satu Sarung Robek & Memijat Lutut di Bangku Kosong",
+      "archetypeId": "close-up-detail",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:torn-sarung-wet-shirt-bench",
+        "new:empty-cabin-dawn-drizzle",
+        "kit:Figure(pak-tarno)"
+      ],
+      "light": "night",
+      "anchor": {
+        "x": 540,
+        "y": 830
+      },
+      "cameraPreset": "focus-dive",
+      "objectMotionPresets": [
+        "puppet-sway",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 540,
+          "cy": 790,
+          "zoom": 1.06,
+          "ease": "glide",
+          "lens": 1,
+          "roll": 0
+        },
+        {
+          "at": 93,
+          "cx": 540,
+          "cy": 826,
+          "zoom": 1.28,
+          "ease": "glide",
+          "lens": 1,
+          "roll": -1
+        },
+        {
+          "at": 145,
+          "cx": 515,
+          "cy": 840,
+          "zoom": 1.36,
+          "ease": "settle",
+          "lens": 1,
+          "roll": -2
+        },
+        {
+          "at": 199,
+          "cx": 515,
+          "cy": 840,
+          "zoom": 1.36,
+          "ease": "glide",
+          "lens": 1.44,
+          "roll": -3
+        },
+        {
+          "at": 213,
+          "cx": 548,
+          "cy": 846,
+          "zoom": 1.22,
+          "ease": "settle",
+          "lens": 1.2,
+          "roll": 0
+        },
+        {
+          "at": 273,
+          "cx": 540,
+          "cy": 846,
+          "zoom": 1.26,
+          "ease": "glide",
+          "lens": 1.18,
+          "roll": 0
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "iris",
+        "origin": [
+          0.5,
+          0.52
+        ],
+        "durationInFrames": 18,
+        "move": "lingkaran menutup tepat pada Pak Tarno dan sarung robek di bangku bus kosong lalu membuka ke lompatan 15 tahun"
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "night"
+          },
+          {
+            "at": 191,
+            "mood": "tension"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 420,
+            "radius": 220,
+            "color": "#E6B87A",
+            "kind": "glow",
+            "flicker": 0.08,
+            "source": "dim yellow ceiling bulb inside empty bus cabin over bench"
+          },
+          {
+            "x": 290,
+            "y": 610,
+            "radius": 250,
+            "color": "#7AA4D6",
+            "kind": "glow",
+            "source": "cold pre-dawn drizzle glow through rain-streaked bus windows"
+          }
+        ],
+        "rays": [
+          {
+            "x": 290,
+            "y": 580,
+            "angle": 34,
+            "length": 920,
+            "spread": 26,
+            "count": 3,
+            "color": "#8FB6E0",
+            "intensity": 0.28,
+            "source": "cool pre-dawn glare across wet cabin glass"
+          }
+        ],
+        "beats": [
+          {
+            "at": 191,
+            "kind": "pulse",
+            "color": "#8FB6E0",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 5,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "outside-road-night",
+          "k": 40
+        },
+        {
+          "id": "roadside-trees-lamps",
+          "k": 4.5
+        },
+        {
+          "id": "bus-cabin-shell",
+          "k": 1.3
+        },
+        {
+          "id": "actors-cabin",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.6
+        }
+      ],
+      "ambient": [
+        "fine pre-dawn rain streaks fall outside bus window",
+        "water droplets slide down cabin glass",
+        "dim ceiling bulb subtly flickers"
+      ],
+      "namedMoves": [
+        {
+          "move": "dolly-zoom",
+          "at": 145,
+          "seconds": 1.8,
+          "beat": "Pak Tarno tetap ukuran sementara lorong bangku kosong dan jendela gerimis di belakang membesar menekan"
+        }
+      ]
+    },
+    {
+      "id": "S04_Lompatan_NaikBus",
+      "startFrame": 1074,
+      "durationInFrames": 219,
+      "wordsFrom": 1080,
+      "componentPath": "src/scenes/S04LompatanNaikBus.tsx",
+      "beat": "Babak 4 — Kartu 15 Tahun & Pak Tarno Berambut Putih Naik Bus sebagai Penumpang Biasa",
+      "archetypeId": "cutaway",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:time-leap-card-15y",
+        "new:morning-bus-door-stairs",
+        "kit:Figure(pak-tarno-old)"
+      ],
+      "light": "night",
+      "anchor": {
+        "x": 540,
+        "y": 820
+      },
+      "cameraPreset": "parallax-2-5d",
+      "objectMotionPresets": [
+        "spring-pop",
+        "pulse-ripple",
+        "puppet-sway"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 540,
+          "cy": 675,
+          "zoom": 1.1,
+          "ease": "snap"
+        },
+        {
+          "at": 34,
+          "cx": 540,
+          "cy": 685,
+          "zoom": 1.24,
+          "ease": "settle"
+        },
+        {
+          "at": 95,
+          "cx": 505,
+          "cy": 695,
+          "zoom": 1.18,
+          "ease": "glide"
+        },
+        {
+          "at": 175,
+          "cx": 540,
+          "cy": 895,
+          "zoom": 1.32,
+          "ease": "settle"
+        },
+        {
+          "at": 219,
+          "cx": 540,
+          "cy": 890,
+          "zoom": 1.28,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "light-leak",
+        "move": "sapuan cahaya pagi keemasan membawa langkah Pak Tarno di pintu bus menuju sambutan hangat kondektur muda"
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "cold"
+          },
+          {
+            "at": 137,
+            "mood": "day"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 500,
+            "radius": 260,
+            "color": "#E6EFEF",
+            "kind": "glow",
+            "source": "clean calm morning daylight across bus terminal doorway"
+          },
+          {
+            "x": 240,
+            "y": 720,
+            "radius": 220,
+            "color": "#9CC4EB",
+            "kind": "glow",
+            "source": "cool early morning sunlight over bus boarding steps"
+          }
+        ],
+        "rays": [
+          {
+            "x": 240,
+            "y": 700,
+            "angle": 30,
+            "length": 900,
+            "spread": 26,
+            "count": 3,
+            "color": "#D6E8F8",
+            "intensity": 0.28,
+            "source": "clean morning light entering wide bus doorway and windshield"
+          }
+        ],
+        "beats": [
+          {
+            "at": 171,
+            "kind": "flash",
+            "color": "#D8EEFF",
+            "length": 12
+          }
+        ]
+      },
+      "drift": 4,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "outside-morning-sky",
+          "k": 40
+        },
+        {
+          "id": "outside-terminal-trees",
+          "k": 5.2
+        },
+        {
+          "id": "new-bus-interior-wall",
+          "k": 1.8
+        },
+        {
+          "id": "front-seat-sarung",
+          "k": 1.25
+        },
+        {
+          "id": "actors-morning-bus",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.64
+        }
+      ],
+      "ambient": [
+        "bus window curtain sways gently in morning breeze",
+        "terminal trees sway softly outside"
+      ],
+      "namedMoves": [
+        {
+          "move": "crane",
+          "at": 95,
+          "seconds": 2.67,
+          "beat": "kamera turun vertikal dari kartu 15 tahun menuju Pak Tarno berambut putih yang melangkah naik tangga bus"
+        }
+      ]
+    },
+    {
+      "id": "S05_Payoff_KursiDepan",
+      "startFrame": 1293,
+      "durationInFrames": 372,
+      "wordsFrom": 1299,
+      "componentPath": "src/scenes/S05PayoffKursiDepan.tsx",
+      "beat": "Babak 5 — Kondektur Muda Menahan di Pintu, Kilas Anak Kecil & Kursi Depan Bersarung Bersih",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:front-seat-clean-folded-sarung",
+        "new:memory-vignette-child-sarung",
+        "kit:Figure(pak-tarno-old)"
+      ],
+      "light": "gold",
+      "anchor": {
+        "x": 540,
+        "y": 850
+      },
+      "cameraPreset": "parallax-2-5d",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "puppet-sway",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 470,
+          "cy": 845,
+          "zoom": 1.18,
+          "ease": "glide"
+        },
+        {
+          "at": 48,
+          "cx": 520,
+          "cy": 822,
+          "zoom": 1.4,
+          "ease": "settle"
+        },
+        {
+          "at": 109,
+          "cx": 620,
+          "cy": 830,
+          "zoom": 1.26,
+          "ease": "settle"
+        },
+        {
+          "at": 159,
+          "cx": 555,
+          "cy": 828,
+          "zoom": 1.36,
+          "ease": "settle"
+        },
+        {
+          "at": 244,
+          "cx": 550,
+          "cy": 845,
+          "zoom": 1.24,
+          "ease": "glide"
+        },
+        {
+          "at": 310,
+          "cx": 540,
+          "cy": 855,
+          "zoom": 1,
+          "ease": "settle"
+        },
+        {
+          "at": 372,
+          "cx": 540,
+          "cy": 855,
+          "zoom": 0.99,
+          "ease": "glide"
+        }
+      ],
+      "focusPulls": [],
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          },
+          {
+            "at": 246,
+            "mood": "gold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 240,
+            "y": 470,
+            "radius": 380,
+            "color": "#FFDD8A",
+            "kind": "glow",
+            "source": "golden morning sun pouring through wide bus windshield"
+          },
+          {
+            "x": 540,
+            "y": 740,
+            "radius": 280,
+            "color": "#FFF2C8",
+            "kind": "glow",
+            "source": "warm sunlit glow over front bus seat and neatly folded clean sarung",
+            "on": [
+              32,
+              420
+            ]
+          }
+        ],
+        "rays": [
+          {
+            "x": 240,
+            "y": 470,
+            "angle": 28,
+            "length": 1360,
+            "spread": 38,
+            "count": 6,
+            "color": "#FFDD8A",
+            "intensity": 0.42,
+            "source": "golden morning rays sweeping across front seat, Pak Tarno, and young conductor"
+          }
+        ],
+        "beats": [
+          {
+            "at": 46,
+            "kind": "sweep",
+            "color": "#FFEAB0",
+            "length": 18
+          },
+          {
+            "at": 246,
+            "kind": "pulse",
+            "color": "#FFDD8A",
+            "length": 20
+          }
+        ]
+      },
+      "drift": 3,
+      "impacts": [],
+      "planes": [
+        {
+          "id": "outside-morning-sky",
+          "k": 40
+        },
+        {
+          "id": "outside-terminal-trees",
+          "k": 5.2
+        },
+        {
+          "id": "new-bus-interior-wall",
+          "k": 1.8
+        },
+        {
+          "id": "front-seat-sarung",
+          "k": 1.25
+        },
+        {
+          "id": "actors-payoff",
+          "k": 1
+        },
+        {
+          "id": "foreground",
+          "k": 0.64
+        }
+      ],
+      "ambient": [
+        "golden morning dust sparkles across front cabin",
+        "cream window curtain drifts gently",
+        "lush terminal trees sway softly outside windshield"
+      ],
+      "namedMoves": [
+        {
+          "move": "land",
+          "at": 244,
+          "seconds": 2.2,
+          "beat": "mendarat lebar membuka kabin depan bus terang keemasan saat Pak Tarno duduk di kursi paling depan dengan kain sarung bersih terlipat rapi"
+        }
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "name": "terminal-night-loop",
+      "atFrame": 8,
+      "volume": 0.05
+    },
+    {
+      "name": "air-brake-hiss",
+      "atFrame": 73,
+      "volume": 0.16
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 113,
+      "volume": 0.15
+    },
+    {
+      "name": "cloth",
+      "atFrame": 138,
+      "volume": 0.27
+    },
+    {
+      "name": "tap",
+      "atFrame": 184,
+      "volume": 0.26
+    },
+    {
+      "name": "ping",
+      "atFrame": 228,
+      "volume": 0.26
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 290,
+      "volume": 0.15
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 383,
+      "volume": 0.15
+    },
+    {
+      "name": "bus-rain-loop",
+      "atFrame": 391,
+      "volume": 0.06
+    },
+    {
+      "name": "tick",
+      "atFrame": 398,
+      "volume": 0.27
+    },
+    {
+      "name": "cloth",
+      "atFrame": 436,
+      "volume": 0.26
+    },
+    {
+      "name": "tap",
+      "atFrame": 511,
+      "volume": 0.27
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 584,
+      "volume": 0.17
+    },
+    {
+      "name": "rain",
+      "atFrame": 647,
+      "volume": 0.16
+    },
+    {
+      "name": "clunk",
+      "atFrame": 719,
+      "volume": 0.26
+    },
+    {
+      "name": "slide",
+      "atFrame": 746,
+      "volume": 0.26
+    },
+    {
+      "name": "dawn-drizzle-loop",
+      "atFrame": 825,
+      "volume": 0.05
+    },
+    {
+      "name": "rain",
+      "atFrame": 873,
+      "volume": 0.15
+    },
+    {
+      "name": "crack",
+      "atFrame": 910,
+      "volume": 0.26
+    },
+    {
+      "name": "pulse",
+      "atFrame": 1010,
+      "volume": 0.25
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 1068,
+      "volume": 0.16
+    },
+    {
+      "name": "tick",
+      "atFrame": 1082,
+      "volume": 0.26
+    },
+    {
+      "name": "ding",
+      "atFrame": 1102,
+      "volume": 0.31
+    },
+    {
+      "name": "morning-terminal-loop",
+      "atFrame": 1153,
+      "volume": 0.05
+    },
+    {
+      "name": "tap",
+      "atFrame": 1209,
+      "volume": 0.27
+    },
+    {
+      "name": "cloth",
+      "atFrame": 1241,
+      "volume": 0.25
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1295,
+      "volume": 0.17
+    },
+    {
+      "name": "golden-cabin-loop",
+      "atFrame": 1307,
+      "volume": 0.05
+    },
+    {
+      "name": "tap",
+      "atFrame": 1337,
+      "volume": 0.27
+    },
+    {
+      "name": "pop",
+      "atFrame": 1398,
+      "volume": 0.26
+    },
+    {
+      "name": "ping",
+      "atFrame": 1411,
+      "volume": 0.28
+    },
+    {
+      "name": "cloth",
+      "atFrame": 1511,
+      "volume": 0.27
+    },
+    {
+      "name": "ding",
+      "atFrame": 1576,
+      "volume": 0.3
+    },
+    {
+      "name": "sparkle",
+      "atFrame": 1599,
+      "volume": 0.29
+    }
+  ]
+}
