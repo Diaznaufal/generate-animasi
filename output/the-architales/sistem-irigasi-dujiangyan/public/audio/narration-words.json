@@ -1,0 +1,612 @@
+[
+  {
+    "text": "Di",
+    "start": 0.113,
+    "end": 0.237
+  },
+  {
+    "text": "Sungai",
+    "start": 0.237,
+    "end": 0.525
+  },
+  {
+    "text": "Min,",
+    "start": 0.525,
+    "end": 0.875
+  },
+  {
+    "text": "sistem",
+    "start": 1.175,
+    "end": 1.538
+  },
+  {
+    "text": "pengendali",
+    "start": 1.538,
+    "end": 1.863
+  },
+  {
+    "text": "banjir",
+    "start": 1.863,
+    "end": 2.2
+  },
+  {
+    "text": "kuno",
+    "start": 2.2,
+    "end": 2.475
+  },
+  {
+    "text": "masih",
+    "start": 2.475,
+    "end": 2.737
+  },
+  {
+    "text": "mengairi",
+    "start": 2.737,
+    "end": 3.087
+  },
+  {
+    "text": "ratusan",
+    "start": 3.087,
+    "end": 3.475
+  },
+  {
+    "text": "ribu",
+    "start": 3.475,
+    "end": 3.7
+  },
+  {
+    "text": "hektar",
+    "start": 3.7,
+    "end": 4.025
+  },
+  {
+    "text": "sawah",
+    "start": 4.025,
+    "end": 4.388
+  },
+  {
+    "text": "tanpa",
+    "start": 4.388,
+    "end": 4.7
+  },
+  {
+    "text": "tembok",
+    "start": 4.7,
+    "end": 5.037
+  },
+  {
+    "text": "bendungan.",
+    "start": 5.037,
+    "end": 5.65
+  },
+  {
+    "text": "Inilah",
+    "start": 6.837,
+    "end": 7.187
+  },
+  {
+    "text": "Dujiangyan",
+    "start": 7.187,
+    "end": 7.724
+  },
+  {
+    "text": "di",
+    "start": 7.724,
+    "end": 7.799
+  },
+  {
+    "text": "Sichuan,",
+    "start": 7.799,
+    "end": 8.424
+  },
+  {
+    "text": "Tiongkok,",
+    "start": 8.687,
+    "end": 9.287
+  },
+  {
+    "text": "dibangun",
+    "start": 9.549,
+    "end": 9.974
+  },
+  {
+    "text": "tahun",
+    "start": 9.974,
+    "end": 10.249
+  },
+  {
+    "text": "dua",
+    "start": 10.249,
+    "end": 10.374
+  },
+  {
+    "text": "ratus",
+    "start": 10.374,
+    "end": 10.624
+  },
+  {
+    "text": "lima",
+    "start": 10.624,
+    "end": 10.787
+  },
+  {
+    "text": "puluh",
+    "start": 10.787,
+    "end": 10.962
+  },
+  {
+    "text": "enam",
+    "start": 10.962,
+    "end": 11.212
+  },
+  {
+    "text": "sebelum",
+    "start": 11.212,
+    "end": 11.537
+  },
+  {
+    "text": "Masehi.",
+    "start": 11.537,
+    "end": 12.124
+  },
+  {
+    "text": "Tanggul",
+    "start": 13.204,
+    "end": 13.529
+  },
+  {
+    "text": "batunya",
+    "start": 13.529,
+    "end": 13.942
+  },
+  {
+    "text": "membelah",
+    "start": 13.942,
+    "end": 14.217
+  },
+  {
+    "text": "sungai",
+    "start": 14.217,
+    "end": 14.554
+  },
+  {
+    "text": "menuju",
+    "start": 14.554,
+    "end": 14.967
+  },
+  {
+    "text": "celah",
+    "start": 14.967,
+    "end": 15.204
+  },
+  {
+    "text": "tebing",
+    "start": 15.204,
+    "end": 15.442
+  },
+  {
+    "text": "selebar",
+    "start": 15.442,
+    "end": 15.854
+  },
+  {
+    "text": "dua",
+    "start": 15.854,
+    "end": 16.054
+  },
+  {
+    "text": "puluh",
+    "start": 16.054,
+    "end": 16.254
+  },
+  {
+    "text": "meter.",
+    "start": 16.254,
+    "end": 16.754
+  },
+  {
+    "text": "Dulu,",
+    "start": 17.925,
+    "end": 18.462
+  },
+  {
+    "text": "luapan",
+    "start": 18.762,
+    "end": 19.112
+  },
+  {
+    "text": "Sungai",
+    "start": 19.112,
+    "end": 19.412
+  },
+  {
+    "text": "Min",
+    "start": 19.412,
+    "end": 19.587
+  },
+  {
+    "text": "kerap",
+    "start": 19.587,
+    "end": 19.812
+  },
+  {
+    "text": "menenggelamkan",
+    "start": 19.812,
+    "end": 20.362
+  },
+  {
+    "text": "Dataran",
+    "start": 20.362,
+    "end": 20.7
+  },
+  {
+    "text": "Chengdu,",
+    "start": 20.7,
+    "end": 21.225
+  },
+  {
+    "text": "sementara",
+    "start": 21.512,
+    "end": 21.975
+  },
+  {
+    "text": "kemarau",
+    "start": 21.975,
+    "end": 22.362
+  },
+  {
+    "text": "mengeringkan",
+    "start": 22.362,
+    "end": 22.825
+  },
+  {
+    "text": "sawah.",
+    "start": 22.825,
+    "end": 23.362
+  },
+  {
+    "text": "Menutup",
+    "start": 24.46,
+    "end": 24.81
+  },
+  {
+    "text": "sungai",
+    "start": 24.81,
+    "end": 25.148
+  },
+  {
+    "text": "dengan",
+    "start": 25.148,
+    "end": 25.385
+  },
+  {
+    "text": "tembok",
+    "start": 25.385,
+    "end": 25.785
+  },
+  {
+    "text": "membuat",
+    "start": 25.785,
+    "end": 26.123
+  },
+  {
+    "text": "lumpur",
+    "start": 26.123,
+    "end": 26.423
+  },
+  {
+    "text": "menumpuk.",
+    "start": 26.423,
+    "end": 27.023
+  },
+  {
+    "text": "Rahasianya",
+    "start": 28.184,
+    "end": 28.909
+  },
+  {
+    "text": "seperti",
+    "start": 28.909,
+    "end": 29.247
+  },
+  {
+    "text": "selokan",
+    "start": 29.247,
+    "end": 29.659
+  },
+  {
+    "text": "berbelok",
+    "start": 29.659,
+    "end": 30.109
+  },
+  {
+    "text": "berbibir",
+    "start": 30.109,
+    "end": 30.609
+  },
+  {
+    "text": "rendah.",
+    "start": 30.609,
+    "end": 31.159
+  },
+  {
+    "text": "Insinyur",
+    "start": 32.236,
+    "end": 32.711
+  },
+  {
+    "text": "Li",
+    "start": 32.711,
+    "end": 32.849
+  },
+  {
+    "text": "Bing",
+    "start": 32.849,
+    "end": 33.099
+  },
+  {
+    "text": "memecah",
+    "start": 33.099,
+    "end": 33.424
+  },
+  {
+    "text": "sungai",
+    "start": 33.424,
+    "end": 33.786
+  },
+  {
+    "text": "lewat",
+    "start": 33.786,
+    "end": 34.049
+  },
+  {
+    "text": "tanggul",
+    "start": 34.049,
+    "end": 34.349
+  },
+  {
+    "text": "moncong",
+    "start": 34.349,
+    "end": 34.649
+  },
+  {
+    "text": "ikan.",
+    "start": 34.649,
+    "end": 35.149
+  },
+  {
+    "text": "Saat",
+    "start": 36.24,
+    "end": 36.553
+  },
+  {
+    "text": "kemarau,",
+    "start": 36.553,
+    "end": 37.153
+  },
+  {
+    "text": "enam",
+    "start": 37.428,
+    "end": 37.653
+  },
+  {
+    "text": "puluh",
+    "start": 37.653,
+    "end": 37.815
+  },
+  {
+    "text": "persen",
+    "start": 37.815,
+    "end": 38.103
+  },
+  {
+    "text": "air",
+    "start": 38.103,
+    "end": 38.415
+  },
+  {
+    "text": "mengalir",
+    "start": 38.415,
+    "end": 38.778
+  },
+  {
+    "text": "ke",
+    "start": 38.778,
+    "end": 38.853
+  },
+  {
+    "text": "sawah.",
+    "start": 38.853,
+    "end": 39.403
+  },
+  {
+    "text": "Saat",
+    "start": 40.484,
+    "end": 40.809
+  },
+  {
+    "text": "banjir,",
+    "start": 40.809,
+    "end": 41.384
+  },
+  {
+    "text": "pusaran",
+    "start": 41.647,
+    "end": 41.984
+  },
+  {
+    "text": "belokan",
+    "start": 41.984,
+    "end": 42.322
+  },
+  {
+    "text": "membalik",
+    "start": 42.322,
+    "end": 42.647
+  },
+  {
+    "text": "aliran",
+    "start": 42.647,
+    "end": 43.047
+  },
+  {
+    "text": "dan",
+    "start": 43.047,
+    "end": 43.197
+  },
+  {
+    "text": "melempar",
+    "start": 43.197,
+    "end": 43.497
+  },
+  {
+    "text": "kerikil",
+    "start": 43.497,
+    "end": 43.884
+  },
+  {
+    "text": "lewat",
+    "start": 43.884,
+    "end": 44.147
+  },
+  {
+    "text": "ambang",
+    "start": 44.147,
+    "end": 44.459
+  },
+  {
+    "text": "pelimpah.",
+    "start": 44.459,
+    "end": 45.072
+  },
+  {
+    "text": "Tetap",
+    "start": 46.261,
+    "end": 46.523
+  },
+  {
+    "text": "dirawat",
+    "start": 46.523,
+    "end": 46.823
+  },
+  {
+    "text": "berkala,",
+    "start": 46.823,
+    "end": 47.448
+  },
+  {
+    "text": "sistem",
+    "start": 47.748,
+    "end": 48.123
+  },
+  {
+    "text": "tanpa",
+    "start": 48.123,
+    "end": 48.386
+  },
+  {
+    "text": "bendungan",
+    "start": 48.386,
+    "end": 48.723
+  },
+  {
+    "text": "ini",
+    "start": 48.723,
+    "end": 48.961
+  },
+  {
+    "text": "mengairi",
+    "start": 48.961,
+    "end": 49.298
+  },
+  {
+    "text": "lebih",
+    "start": 49.298,
+    "end": 49.573
+  },
+  {
+    "text": "dari",
+    "start": 49.573,
+    "end": 49.761
+  },
+  {
+    "text": "enam",
+    "start": 49.761,
+    "end": 49.948
+  },
+  {
+    "text": "ratus",
+    "start": 49.948,
+    "end": 50.211
+  },
+  {
+    "text": "ribu",
+    "start": 50.211,
+    "end": 50.398
+  },
+  {
+    "text": "hektar",
+    "start": 50.398,
+    "end": 50.686
+  },
+  {
+    "text": "lahan",
+    "start": 50.686,
+    "end": 51.073
+  },
+  {
+    "text": "dan",
+    "start": 51.073,
+    "end": 51.236
+  },
+  {
+    "text": "masuk",
+    "start": 51.236,
+    "end": 51.523
+  },
+  {
+    "text": "Warisan",
+    "start": 51.523,
+    "end": 51.861
+  },
+  {
+    "text": "Dunia",
+    "start": 51.861,
+    "end": 52.123
+  },
+  {
+    "text": "UNESCO.",
+    "start": 52.123,
+    "end": 52.773
+  },
+  {
+    "text": "Sungai",
+    "start": 53.852,
+    "end": 54.227
+  },
+  {
+    "text": "Indonesia",
+    "start": 54.227,
+    "end": 54.665
+  },
+  {
+    "text": "mana",
+    "start": 54.665,
+    "end": 54.927
+  },
+  {
+    "text": "yang",
+    "start": 54.927,
+    "end": 55.065
+  },
+  {
+    "text": "cocok",
+    "start": 55.065,
+    "end": 55.377
+  },
+  {
+    "text": "menirunya?",
+    "start": 55.377,
+    "end": 56.015
+  }
+]

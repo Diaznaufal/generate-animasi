@@ -1,0 +1,1188 @@
+{
+  "project": "Sistem Irigasi Dujiangyan — Pengendali Banjir Tanpa Tembok Bendungan Sejak 256 SM",
+  "version": "1.0.0",
+  "channel": "the-architales",
+  "format": "kisah-sejarah",
+  "staging": "pov-3d",
+  "fps": 30,
+  "composition": {
+    "id": "SistemIrigasiDujiangyan",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "totalDurationFrames": 1731
+  },
+  "cover": {
+    "badge": "THE ARCHITALES",
+    "title": "Sistem Irigasi Dujiangyan"
+  },
+  "style": {
+    "selectionPath": ".motion/style-selection.yaml",
+    "directionPath": ".motion/style-direction.md",
+    "tokensPath": ".motion/style-tokens.json",
+    "motionPackage": "explorer-2-5d"
+  },
+  "requiredRemotionSkills": [
+    "remotion-best-practices",
+    "remotion-markup",
+    "remotion-captions",
+    "remotion-render"
+  ],
+  "audio": {
+    "narration": {
+      "file": "public/audio/narration.mp3",
+      "wordTimings": "public/audio/narration-words.json",
+      "manifest": ".motion/audio-manifest.json",
+      "durationSeconds": 56.87,
+      "durationFrames": 1707,
+      "startFrame": 0,
+      "volume": 1,
+      "engine": "edge-tts id-ID-ArdiNeural (rate +0%)",
+      "wordTimingMethod": "edge-tts-word-boundary"
+    },
+    "music": {
+      "file": "public/sfx/bed.mp3",
+      "volume": 0.2
+    },
+    "sfxDir": "public/sfx",
+    "sfxGenerator": "scripts/make-bed.py"
+  },
+  "captions": {
+    "maxWordsPerGroup": 2,
+    "mergeWordsUpToChars": 3,
+    "centerY": 1344,
+    "switchOn": "spoken word start",
+    "stripPunctuation": true,
+    "replacements": [
+      {
+        "words": [
+          "dua",
+          "ratus",
+          "lima",
+          "puluh",
+          "enam",
+          "sebelum",
+          "Masehi"
+        ],
+        "text": "256 SM"
+      },
+      {
+        "words": [
+          "dua",
+          "puluh",
+          "meter"
+        ],
+        "text": "20 meter"
+      },
+      {
+        "words": [
+          "enam",
+          "puluh",
+          "persen"
+        ],
+        "text": "60%"
+      },
+      {
+        "words": [
+          "enam",
+          "ratus",
+          "ribu",
+          "hektar"
+        ],
+        "text": "600.000 hektar"
+      }
+    ]
+  },
+  "jokeBeats": [],
+  "texture": {
+    "kit": "motion-kit/cinema/Texture.tsx",
+    "paper": 0.4,
+    "line": 0.32,
+    "rough": false,
+    "surfaces": [
+      {
+        "target": "map-room-walls-and-baopingkou-cliffs",
+        "layers": [
+          "plaster",
+          "stone"
+        ]
+      },
+      {
+        "target": "levee-paths-dry-soil-and-river-gravel",
+        "layers": [
+          "patches",
+          "sand"
+        ]
+      },
+      {
+        "target": "map-desk-canal-bridge-and-bamboo-stakes",
+        "layers": [
+          "wood",
+          "woodV"
+        ]
+      },
+      {
+        "target": "desk-cloth-and-levee-work-cloth",
+        "layers": [
+          "fabric"
+        ]
+      },
+      {
+        "target": "lidui-hill-foliage-and-bank-grass",
+        "layers": [
+          "leaf",
+          "grass"
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S01_Hook_SungaiTanpaBendungan",
+      "startFrame": 0,
+      "durationInFrames": 199,
+      "wordsFrom": 3,
+      "componentPath": "src/scenes/S01HookSungaiTanpaBendungan.tsx",
+      "beat": "Beat 1 — Inversion Hook",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:minjiang-yuzui-valley-3d",
+        "new:open-river-no-dam-callout-3d",
+        "kit:Person(modern-visitor)"
+      ],
+      "light": "warm",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "puppet-sway",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S01a",
+          "start": 0,
+          "end": 2.6,
+          "drift": 2,
+          "focus": 24,
+          "dof": 0.16,
+          "keys": [
+            {
+              "at": 0,
+              "pos": [
+                -4.2,
+                4.7,
+                -20
+              ],
+              "target": [
+                1.2,
+                2.8,
+                4
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 78,
+              "pos": [
+                -2.8,
+                4.9,
+                -15.6
+              ],
+              "target": [
+                1.2,
+                2.9,
+                5.5
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S01b",
+          "start": 2.6,
+          "end": 6.63,
+          "drift": 1.6,
+          "focus": 25,
+          "dof": 0.16,
+          "keys": [
+            {
+              "at": 78,
+              "pos": [
+                12.5,
+                9.2,
+                -12
+              ],
+              "target": [
+                0,
+                2.2,
+                10
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 199,
+              "pos": [
+                9.6,
+                8.6,
+                -8.8
+              ],
+              "target": [
+                0,
+                2.4,
+                11.5
+              ],
+              "ease": "settle"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "cut",
+        "reason": "Potong langsung pada ketukan dari paradoks sungai tanpa bendungan ke meja peta Sichuan 256 SM di S02."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          },
+          {
+            "at": 78,
+            "mood": "aha"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 230,
+            "radius": 340,
+            "color": "#FFE2A8",
+            "kind": "glow",
+            "source": "sunlight over Sungai Min and Yuzui levee"
+          },
+          {
+            "x": 560,
+            "y": 310,
+            "radius": 280,
+            "color": "#BCE6EA",
+            "kind": "glow",
+            "source": "split river shimmer at Yuzui nose"
+          }
+        ],
+        "rays": [
+          {
+            "x": 540,
+            "y": 210,
+            "angle": 102,
+            "length": 1360,
+            "spread": 28,
+            "count": 5,
+            "color": "#FFE2A8",
+            "intensity": 0.32,
+            "source": "daylight Sichuan valley sun rays"
+          }
+        ],
+        "beats": [
+          {
+            "at": 82,
+            "kind": "sweep",
+            "color": "#BCE6EA",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 2,
+      "impacts": [],
+      "ambient": [
+        "clouds drift over Sichuan mountains",
+        "Min River current splits cleanly around Yuzui",
+        "bank grass sways in valley breeze"
+      ]
+    },
+    {
+      "id": "S02_Skala_Dujiangyan256SM",
+      "startFrame": 199,
+      "durationInFrames": 344,
+      "wordsFrom": 205,
+      "componentPath": "src/scenes/S02SkalaDujiangyan256SM.tsx",
+      "beat": "Beat 2 — Peta Sichuan 256 SM & Skala Celah Baopingkou 20 m",
+      "archetypeId": "close-up-detail",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:sichuan-dujiangyan-map-table-3d",
+        "new:baopingkou-cliff-scale-20m-3d",
+        "kit:Person(qin-pekerja-256sm)"
+      ],
+      "light": "warm",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "puppet-sway"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S02a",
+          "start": 6.63,
+          "end": 13.07,
+          "drift": 1.5,
+          "focus": 2.9,
+          "dof": 0.28,
+          "keys": [
+            {
+              "at": 199,
+              "pos": [
+                1.1,
+                2.05,
+                -2.5
+              ],
+              "target": [
+                3,
+                0.78,
+                -0.4
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 392,
+              "pos": [
+                1.55,
+                1.82,
+                -2
+              ],
+              "target": [
+                3,
+                0.78,
+                -0.4
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S02b",
+          "start": 13.07,
+          "end": 18.1,
+          "drift": 1.9,
+          "focus": 26,
+          "dof": 0.14,
+          "keys": [
+            {
+              "at": 392,
+              "pos": [
+                -8.5,
+                6.4,
+                10
+              ],
+              "target": [
+                11.5,
+                4.6,
+                30
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 543,
+              "pos": [
+                -5.2,
+                6.9,
+                13.8
+              ],
+              "target": [
+                11.5,
+                4.8,
+                30.5
+              ],
+              "ease": "settle"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 12,
+        "reason": "Peralihan suasana dari skala celah tebing 20 m ke ancaman banjir dan kemarau Dataran Chengdu di S03."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          }
+        ],
+        "lights": [
+          {
+            "x": 480,
+            "y": 310,
+            "radius": 300,
+            "color": "#FFF3C8",
+            "kind": "glow",
+            "source": "map room window light over Sichuan map"
+          },
+          {
+            "x": 540,
+            "y": 230,
+            "radius": 340,
+            "color": "#FFE2A8",
+            "kind": "glow",
+            "source": "daylight sun on carved Baopingkou rock cliff"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 35,
+            "kind": "pulse",
+            "color": "#F4B62F",
+            "length": 18
+          }
+        ]
+      },
+      "drift": 1.9,
+      "impacts": [],
+      "ambient": [
+        "map pin pulse on Dujiangyan Sichuan",
+        "window dust in map room",
+        "river current flowing through 20m Baopingkou throat"
+      ]
+    },
+    {
+      "id": "S03_Ancaman_BanjirLumpur",
+      "startFrame": 531,
+      "durationInFrames": 326,
+      "wordsFrom": 538,
+      "componentPath": "src/scenes/S03AncamanBanjirLumpur.tsx",
+      "beat": "Beat 3 — Banjir-Kemarau Dataran Chengdu & Tembok Tersumbat Lumpur",
+      "archetypeId": "comparison",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "flow-arrow-connector",
+        "new:chengdu-flood-and-drought-3d",
+        "new:silt-clogged-dam-cutaway-3d"
+      ],
+      "light": "night",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "pulse-ripple",
+        "kinetic-whip",
+        "spring-pop"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S03a",
+          "start": 17.7,
+          "end": 24.33,
+          "drift": 3.4,
+          "focus": 17,
+          "dof": 0.16,
+          "keys": [
+            {
+              "at": 531,
+              "pos": [
+                15.5,
+                4.8,
+                18
+              ],
+              "target": [
+                0,
+                2,
+                28
+              ],
+              "roll": -2.4,
+              "ease": "glide"
+            },
+            {
+              "at": 730,
+              "pos": [
+                12,
+                4.4,
+                21
+              ],
+              "target": [
+                0,
+                2,
+                28.5
+              ],
+              "roll": 1.8,
+              "ease": "snap"
+            }
+          ]
+        },
+        {
+          "id": "S03b",
+          "start": 24.33,
+          "end": 28.57,
+          "drift": 3.6,
+          "focus": 7.2,
+          "dof": 0.24,
+          "keys": [
+            {
+              "at": 730,
+              "pos": [
+                -4.6,
+                4.9,
+                -5.8
+              ],
+              "target": [
+                0,
+                3.2,
+                0
+              ],
+              "roll": -2.8,
+              "ease": "glide"
+            },
+            {
+              "at": 857,
+              "pos": [
+                -3.6,
+                4.5,
+                -4.4
+              ],
+              "target": [
+                0,
+                3.2,
+                0
+              ],
+              "roll": 2.2,
+              "ease": "snap"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "iris",
+        "origin": [
+          0.5,
+          0.48
+        ],
+        "durationInFrames": 18,
+        "reason": "Bukaan iris dari tumpukan lumpur di tembok buntu menuju meja peraga selokan berbelok berbibir rendah di S04."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "tension"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 250,
+            "radius": 320,
+            "color": "#93C5FD",
+            "kind": "glow",
+            "source": "monsoon storm tension sky over Chengdu Plain"
+          },
+          {
+            "x": 520,
+            "y": 420,
+            "radius": 260,
+            "color": "#F59E0B",
+            "kind": "glow",
+            "source": "warning amber accent on silt buildup behind dam wall"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 262,
+            "kind": "flash",
+            "color": "#BAE6FD",
+            "length": 14
+          }
+        ]
+      },
+      "drift": 3.6,
+      "impacts": [
+        262
+      ],
+      "ambient": [
+        "heavy slanted monsoon rain",
+        "surging brown floodwater against plain",
+        "silt and gravel rising rapidly behind solid wall"
+      ]
+    },
+    {
+      "id": "S04_Rahasia_LiBingYuzuiFeishayan",
+      "startFrame": 839,
+      "durationInFrames": 542,
+      "wordsFrom": 846,
+      "componentPath": "src/scenes/S04RahasiaLiBingYuzuiFeishayan.tsx",
+      "beat": "Beat 4 — Analogi Selokan Berbelok, Li Bing, Kemarau 60% & Banjir Feishayan",
+      "archetypeId": "cutaway",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "flow-arrow-connector",
+        "product-ui-panel",
+        "new:bent-gutter-analogy-desk-3d",
+        "new:li-bing-yuzui-zhulong-3d",
+        "new:dujiangyan-dry-60-40-flow-3d",
+        "new:feishayan-flood-sediment-spill-3d",
+        "kit:Person(qin-pejabat-256sm)",
+        "kit:Person(qin-pekerja-256sm)"
+      ],
+      "light": "night",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S04a",
+          "start": 27.97,
+          "end": 32.1,
+          "drift": 1.5,
+          "focus": 2.8,
+          "dof": 0.28,
+          "keys": [
+            {
+              "at": 839,
+              "pos": [
+                1.2,
+                1.88,
+                -2.5
+              ],
+              "target": [
+                3,
+                0.86,
+                -0.4
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 963,
+              "pos": [
+                1.55,
+                1.72,
+                -2
+              ],
+              "target": [
+                3,
+                0.86,
+                -0.4
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S04b",
+          "start": 32.1,
+          "end": 36.1,
+          "drift": 1.8,
+          "focus": 10.5,
+          "dof": 0.22,
+          "keys": [
+            {
+              "at": 963,
+              "pos": [
+                -6.4,
+                4.9,
+                -15.5
+              ],
+              "target": [
+                0.6,
+                3.9,
+                -6.5
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1083,
+              "pos": [
+                -4.8,
+                4.7,
+                -13.2
+              ],
+              "target": [
+                0.6,
+                3.9,
+                -6.5
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S04c",
+          "start": 36.1,
+          "end": 40.53,
+          "drift": 1.5,
+          "focus": 24,
+          "dof": 0.16,
+          "keys": [
+            {
+              "at": 1083,
+              "pos": [
+                14,
+                13.5,
+                -16
+              ],
+              "target": [
+                1.5,
+                1.5,
+                4
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1216,
+              "pos": [
+                11.2,
+                12.6,
+                -12.5
+              ],
+              "target": [
+                1.5,
+                1.5,
+                5
+              ],
+              "ease": "snap"
+            }
+          ]
+        },
+        {
+          "id": "S04d",
+          "start": 40.53,
+          "end": 46.03,
+          "drift": 1.6,
+          "focus": 14.5,
+          "dof": 0.2,
+          "keys": [
+            {
+              "at": 1216,
+              "pos": [
+                -9.2,
+                7.6,
+                6
+              ],
+              "target": [
+                1,
+                2.2,
+                16.5
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1381,
+              "pos": [
+                -6.8,
+                6.9,
+                8.8
+              ],
+              "target": [
+                1,
+                2.2,
+                16.5
+              ],
+              "ease": "snap"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "light-leak",
+        "reason": "Sapuan cahaya sore keemasan membawa penonton menuju saluran sawah Dataran Chengdu masa kini di S05."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "aha"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 240,
+            "radius": 340,
+            "color": "#38BDF8",
+            "kind": "glow",
+            "source": "analytical hydraulics bend-flow highlight"
+          }
+        ],
+        "rays": [
+          {
+            "x": 540,
+            "y": 220,
+            "angle": 96,
+            "length": 1320,
+            "spread": 26,
+            "count": 4,
+            "color": "#BAE6FD",
+            "intensity": 0.3,
+            "source": "analytical hydraulic cutaway rays"
+          }
+        ],
+        "beats": [
+          {
+            "at": 284,
+            "kind": "pulse",
+            "color": "#38BDF8",
+            "length": 18
+          },
+          {
+            "at": 495,
+            "kind": "sweep",
+            "color": "#22C55E",
+            "length": 18
+          }
+        ]
+      },
+      "drift": 1.8,
+      "impacts": [],
+      "ambient": [
+        "miniature gutter water spills over low lip",
+        "workers lower stone-filled zhulong baskets",
+        "60/40 flow arrows glide around Yuzui bend",
+        "gravel pebbles arc cleanly over Feishayan spillway"
+      ]
+    },
+    {
+      "id": "S05_Warisan_ChengduUNESCO",
+      "startFrame": 1381,
+      "durationInFrames": 350,
+      "wordsFrom": 1388,
+      "componentPath": "src/scenes/S05WarisanChengduUNESCO.tsx",
+      "beat": "Beat 5 — >2.250 Tahun Dirawat Berkala, 668.700 ha & UNESCO 2000",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:golden-hour-chengdu-canal-3d",
+        "new:unesco-heritage-badges-3d",
+        "kit:Person(modern-visitor)"
+      ],
+      "light": "gold",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "staggered-cascade",
+        "spring-pop",
+        "puppet-sway"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S05a",
+          "start": 46.03,
+          "end": 53.73,
+          "drift": 1.5,
+          "focus": 10.5,
+          "dof": 0.22,
+          "keys": [
+            {
+              "at": 1381,
+              "pos": [
+                6.8,
+                4.9,
+                32
+              ],
+              "target": [
+                11.5,
+                4.2,
+                41
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1612,
+              "pos": [
+                8.2,
+                5.1,
+                34.4
+              ],
+              "target": [
+                11.5,
+                4.2,
+                41.5
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S05b",
+          "start": 53.73,
+          "end": 57.7,
+          "drift": 1.5,
+          "focus": 24,
+          "dof": 0.14,
+          "keys": [
+            {
+              "at": 1612,
+              "pos": [
+                -8,
+                10.6,
+                54
+              ],
+              "target": [
+                10,
+                3.6,
+                36
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1707,
+              "pos": [
+                -14,
+                13.4,
+                62
+              ],
+              "target": [
+                10,
+                4,
+                35
+              ],
+              "ease": "settle"
+            },
+            {
+              "at": 1731,
+              "pos": [
+                -14.8,
+                13.7,
+                63
+              ],
+              "target": [
+                10,
+                4,
+                34.8
+              ],
+              "ease": "glide"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": null,
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "gold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 230,
+            "radius": 360,
+            "color": "#FFDD8A",
+            "kind": "glow",
+            "source": "warm golden afternoon sun over Chengdu Plain"
+          }
+        ],
+        "rays": [
+          {
+            "x": 520,
+            "y": 205,
+            "angle": 112,
+            "length": 1420,
+            "spread": 32,
+            "count": 5,
+            "color": "#FFDD8A",
+            "intensity": 0.42,
+            "source": "golden afternoon rays over Baopingkou and rice terraces"
+          }
+        ],
+        "beats": [
+          {
+            "at": 246,
+            "kind": "pulse",
+            "color": "#FFDD8A",
+            "length": 24
+          }
+        ]
+      },
+      "drift": 1.5,
+      "impacts": [],
+      "ambient": [
+        "golden afternoon dust over canal bridge",
+        "calm irrigation water gliding out of Baopingkou",
+        "lush Chengdu rice terraces rippling in warm breeze"
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "name": "minjiang-rush-loop",
+      "atFrame": 0,
+      "volume": 0.06
+    },
+    {
+      "name": "water-split-swell",
+      "atFrame": 52,
+      "volume": 0.16
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 78,
+      "volume": 0.16
+    },
+    {
+      "name": "ding",
+      "atFrame": 145,
+      "volume": 0.3
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 201,
+      "volume": 0.16
+    },
+    {
+      "name": "ping",
+      "atFrame": 234,
+      "volume": 0.3
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 392,
+      "volume": 0.17
+    },
+    {
+      "name": "water-split-swell",
+      "atFrame": 425,
+      "volume": 0.15
+    },
+    {
+      "name": "slide",
+      "atFrame": 447,
+      "volume": 0.15
+    },
+    {
+      "name": "tap",
+      "atFrame": 484,
+      "volume": 0.29
+    },
+    {
+      "name": "flood-rain-loop",
+      "atFrame": 533,
+      "volume": 0.08
+    },
+    {
+      "name": "flood-wave-surge",
+      "atFrame": 592,
+      "volume": 0.17
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 730,
+      "volume": 0.17
+    },
+    {
+      "name": "gravel-pile-rumble",
+      "atFrame": 760,
+      "volume": 0.16
+    },
+    {
+      "name": "crack",
+      "atFrame": 789,
+      "volume": 0.34
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 843,
+      "volume": 0.16
+    },
+    {
+      "name": "splash",
+      "atFrame": 901,
+      "volume": 0.15
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 963,
+      "volume": 0.17
+    },
+    {
+      "name": "tap",
+      "atFrame": 981,
+      "volume": 0.27
+    },
+    {
+      "name": "zhulong-basket-drop",
+      "atFrame": 1019,
+      "volume": 0.31
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 1083,
+      "volume": 0.16
+    },
+    {
+      "name": "tick",
+      "atFrame": 1121,
+      "volume": 0.3
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 1216,
+      "volume": 0.17
+    },
+    {
+      "name": "vortex-gravel-flush",
+      "atFrame": 1247,
+      "volume": 0.18
+    },
+    {
+      "name": "ding",
+      "atFrame": 1330,
+      "volume": 0.34
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1384,
+      "volume": 0.17
+    },
+    {
+      "name": "canal-calm-loop",
+      "atFrame": 1409,
+      "volume": 0.04
+    },
+    {
+      "name": "wood-step-gentle",
+      "atFrame": 1467,
+      "volume": 0.14
+    },
+    {
+      "name": "ding",
+      "atFrame": 1562,
+      "volume": 0.31
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1627,
+      "volume": 0.17
+    }
+  ]
+}

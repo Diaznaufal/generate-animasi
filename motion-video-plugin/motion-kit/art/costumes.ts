@@ -43,6 +43,11 @@ const MINANG_HARIAN_1900_SOURCES = [
   "Kajian sejarah busana Minangkabau abad ke-19 hingga awal abad ke-20 (Dr. Suryadi, Universiteit Leiden / Minang Saisuak): penggunaan baju katun polos model teluk belanga/longgar, sarawa, sarung, destar (deta), dan peci hitam",
 ];
 
+const QIN_256SM_SOURCES = [
+  "Emperor Qin Shi Huang's Mausoleum Site Museum (Xi'an) & National Museum of China (Beijing): koleksi arkeologi busana era Negara Qin dan Zaman Negara Berperang abad ke-3 SM (jubah panjang shenyi berkerah silang dan ikat pinggang kain untuk pejabat, tunik pendek ru dan celana ku untuk pekerja)",
+  "Kajian manuskrip bambu Qin Universitas Peking (Zhiyi / Making Clothes): aturan potongan baju luar, tunik pendek, celana kerja, dan sabuk kain pada masa Negara Qin",
+];
+
 export const COSTUMES: Record<string, Costume> = {
   "buton-adat": {
     id: "buton-adat",
@@ -117,6 +122,33 @@ export const COSTUMES: Record<string, Costume> = {
     collar: "#D5CCB8",
     head: { kind: "peci", color: "#262524", accent: "#5C564E" },
     sarung: { color: "#354944", stripe: "#C5A86A", length: "betis" },
+  },
+  "qin-pejabat-256sm": {
+    id: "qin-pejabat-256sm",
+    label: "Pejabat/insinyur Negara Qin, abad ke-3 SM (jubah shenyi sederhana)",
+    region: "Sichuan / Negara Qin (Tiongkok)",
+    era: "Sekitar 256 SM (akhir Zaman Negara Berperang)",
+    status: "rekonstruksi",
+    sources: QIN_256SM_SOURCES,
+    note: "Jubah panjang berkerah silang (shenyi) dan sabuk kain bersumber dari arkeologi Qin (Mausoleum Site Museum Xi'an, National Museum of China, dan manuskrip bambu Zhiyi). Siluet rig Kit.tsx (lapisan bawah panjang menyamai jubah dan kerah V) serta warna gelap polos disederhanakan tanpa potret primer Li Bing dan tanpa topi guan terpisah; tanpa wajah karikatur. Catat 'rekonstruksi' di Fakta & Sumber.",
+    shirt: "#2C353D",
+    trousers: "#232930",
+    collar: "#C49A52",
+    sarung: { color: "#2C353D", stripe: "#9F7A3E", length: "betis" },
+    sash: "#8C3B2B",
+  },
+  "qin-pekerja-256sm": {
+    id: "qin-pekerja-256sm",
+    label: "Pekerja tanggul Negara Qin, abad ke-3 SM (tunik ru dan celana ku)",
+    region: "Sichuan / Negara Qin (Tiongkok)",
+    era: "Sekitar 256 SM (akhir Zaman Negara Berperang)",
+    status: "rekonstruksi",
+    sources: QIN_256SM_SOURCES,
+    note: "Tunik kerja pendek (ru), celana kerja (ku), dan sabuk kain bersumber dari arkeologi Qin dan manuskrip bambu Zhiyi. Potongan rig Kit.tsx dan warna serat rami alami polos disederhanakan tanpa motif tambahan. Catat 'rekonstruksi' di Fakta & Sumber.",
+    shirt: "#A89476",
+    trousers: "#473F37",
+    collar: "#C7B89E",
+    sash: "#5E4938",
   },
 };
 
