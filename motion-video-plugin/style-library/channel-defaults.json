@@ -365,7 +365,15 @@
    },
    "renderFx": {
     "rule": "Saklar dan kekuatan tiap efek render, per staging 3D. Daftar efek dan rentangnya ada di katalog. Efek yang tidak ditulis di sini memakai tampilan kit hari ini, jadi blok kosong tidak mengubah gambar. Ubah dengan scripts/render-fx.mjs, jangan ketik angka di video.",
-    "catalog": "motion-video-plugin/style-library/render-fx.json"
+    "catalog": "motion-video-plugin/style-library/render-fx.json",
+    "pov-3d": {
+     "bloom": {
+      "on": true
+     },
+     "tone": {
+      "on": true
+     }
+    }
    }
   },
   "negeri-dongeng": {
@@ -716,7 +724,15 @@
    },
    "renderFx": {
     "rule": "Saklar dan kekuatan tiap efek render, per staging 3D. Daftar efek dan rentangnya ada di katalog. Efek yang tidak ditulis di sini memakai tampilan kit hari ini, jadi blok kosong tidak mengubah gambar. Ubah dengan scripts/render-fx.mjs, jangan ketik angka di video.",
-    "catalog": "motion-video-plugin/style-library/render-fx.json"
+    "catalog": "motion-video-plugin/style-library/render-fx.json",
+    "pov-3d": {
+     "bloom": {
+      "on": true
+     },
+     "tone": {
+      "on": true
+     }
+    }
    }
   }
  }
