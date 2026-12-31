@@ -1,0 +1,38 @@
+{
+  "project": "sarung-rak-bus-malam",
+  "styleTokensPath": ".motion/style-tokens.json",
+  "renderer": ["svg", "html-css"],
+  "assets": [
+    {
+      "id": "kit:Figure",
+      "source": "src/art/Kit.tsx",
+      "kind": "character-rig",
+      "tokenDependencies": ["color.character.outline", "color.character.skin", "stroke.width.character"]
+    },
+    {
+      "id": "custom:BusProps",
+      "source": "src/art/BusProps.tsx",
+      "kind": "procedural-svg-props",
+      "exports": [
+        "PlaidSarungFolded",
+        "TornSarung",
+        "OverheadRack",
+        "BusSeat",
+        "TicketPouchPin",
+        "GrayHairOverlay",
+        "TicketBundle",
+        "ClothBag",
+        "TerminalClock",
+        "RainStreaks",
+        "TimeLeapCard15Y"
+      ],
+      "tokenDependencies": [
+        "color.character.outline",
+        "color.accent.primary",
+        "color.surface.panel",
+        "color.text.primary",
+        "type.family.display"
+      ]
+    }
+  ]
+}

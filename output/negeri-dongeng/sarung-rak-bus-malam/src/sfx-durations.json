@@ -1,0 +1,23 @@
+{
+  "air-brake-hiss": 26,
+  "bus-rain-loop": 180,
+  "cloth": 11,
+  "clunk": 18,
+  "crack": 12,
+  "dawn-drizzle-loop": 180,
+  "ding": 36,
+  "golden-cabin-loop": 180,
+  "morning-terminal-loop": 180,
+  "ping": 15,
+  "pop": 8,
+  "pulse": 21,
+  "rain": 72,
+  "slide": 18,
+  "sparkle": 21,
+  "tap": 4,
+  "terminal-night-loop": 180,
+  "tick": 36,
+  "warm-swell": 54,
+  "whoosh": 21,
+  "bed": 1800
+}
