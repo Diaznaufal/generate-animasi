@@ -362,6 +362,10 @@
      "cast": "person() dan head() di motion-kit/clay/clay.h: kepala bulat, hidung bola, mata titik.",
      "renderHost": "PC desktop dengan compiler C++ (Zig, clang++ atau g++); sekitar 4 jam untuk 63 detik di 1080x1920. Runner server tidak memakainya."
     }
+   },
+   "renderFx": {
+    "rule": "Saklar dan kekuatan tiap efek render, per staging 3D. Daftar efek dan rentangnya ada di katalog. Efek yang tidak ditulis di sini memakai tampilan kit hari ini, jadi blok kosong tidak mengubah gambar. Ubah dengan scripts/render-fx.mjs, jangan ketik angka di video.",
+    "catalog": "motion-video-plugin/style-library/render-fx.json"
    }
   },
   "negeri-dongeng": {
@@ -709,6 +713,10 @@
      "cast": "Dimodel per video dari bagian bulat sederhana (add, ball, cyl, rbox di motion-kit/cel/cel.js); tanpa wajah.",
      "renderHost": "PC Windows dengan GPU, --gl=angle; 21 detik untuk 10 detik di 1080x1920 (GTX 1060). Runner server belum pernah memakainya."
     }
+   },
+   "renderFx": {
+    "rule": "Saklar dan kekuatan tiap efek render, per staging 3D. Daftar efek dan rentangnya ada di katalog. Efek yang tidak ditulis di sini memakai tampilan kit hari ini, jadi blok kosong tidak mengubah gambar. Ubah dengan scripts/render-fx.mjs, jangan ketik angka di video.",
+    "catalog": "motion-video-plugin/style-library/render-fx.json"
    }
   }
  }
