@@ -1,0 +1,597 @@
+[
+  {
+    "text": "Di",
+    "start": 0.113,
+    "end": 0.25
+  },
+  {
+    "text": "trotoar",
+    "start": 0.25,
+    "end": 0.588
+  },
+  {
+    "text": "stasiun",
+    "start": 0.588,
+    "end": 0.963
+  },
+  {
+    "text": "itu",
+    "start": 0.963,
+    "end": 1.45
+  },
+  {
+    "text": "lapak",
+    "start": 1.762,
+    "end": 2.062
+  },
+  {
+    "text": "pertama",
+    "start": 2.062,
+    "end": 2.413
+  },
+  {
+    "text": "memasang",
+    "start": 2.413,
+    "end": 2.812
+  },
+  {
+    "text": "papan",
+    "start": 2.812,
+    "end": 3.087
+  },
+  {
+    "text": "tarif",
+    "start": 3.087,
+    "end": 3.625
+  },
+  {
+    "text": "Pak",
+    "start": 4.463,
+    "end": 4.675
+  },
+  {
+    "text": "Maman",
+    "start": 4.675,
+    "end": 4.975
+  },
+  {
+    "text": "menjahit",
+    "start": 4.975,
+    "end": 5.35
+  },
+  {
+    "text": "gratis",
+    "start": 5.35,
+    "end": 5.725
+  },
+  {
+    "text": "sepatu",
+    "start": 5.725,
+    "end": 5.987
+  },
+  {
+    "text": "sobek",
+    "start": 5.987,
+    "end": 6.388
+  },
+  {
+    "text": "dari",
+    "start": 6.388,
+    "end": 6.575
+  },
+  {
+    "text": "satu",
+    "start": 6.575,
+    "end": 6.85
+  },
+  {
+    "text": "kaleng",
+    "start": 6.85,
+    "end": 7.1
+  },
+  {
+    "text": "cadangannya",
+    "start": 7.1,
+    "end": 7.837
+  },
+  {
+    "text": "Sepuluh",
+    "start": 8.675,
+    "end": 9.05
+  },
+  {
+    "text": "tahun",
+    "start": 9.05,
+    "end": 9.275
+  },
+  {
+    "text": "kemudian",
+    "start": 9.275,
+    "end": 9.9
+  },
+  {
+    "text": "kunci",
+    "start": 10.213,
+    "end": 10.488
+  },
+  {
+    "text": "kios",
+    "start": 10.488,
+    "end": 10.75
+  },
+  {
+    "text": "baru",
+    "start": 10.75,
+    "end": 10.988
+  },
+  {
+    "text": "berpindah",
+    "start": 10.988,
+    "end": 11.425
+  },
+  {
+    "text": "ke",
+    "start": 11.425,
+    "end": 11.488
+  },
+  {
+    "text": "tangannya",
+    "start": 11.488,
+    "end": 12.138
+  },
+  {
+    "text": "Tiap",
+    "start": 13.377,
+    "end": 13.576
+  },
+  {
+    "text": "jam",
+    "start": 13.576,
+    "end": 13.776
+  },
+  {
+    "text": "enam",
+    "start": 13.776,
+    "end": 13.964
+  },
+  {
+    "text": "pagi",
+    "start": 13.964,
+    "end": 14.502
+  },
+  {
+    "text": "ia",
+    "start": 14.801,
+    "end": 14.976
+  },
+  {
+    "text": "membuka",
+    "start": 14.976,
+    "end": 15.289
+  },
+  {
+    "text": "kotak",
+    "start": 15.289,
+    "end": 15.514
+  },
+  {
+    "text": "kayunya",
+    "start": 15.514,
+    "end": 15.914
+  },
+  {
+    "text": "di",
+    "start": 15.914,
+    "end": 16.014
+  },
+  {
+    "text": "bawah",
+    "start": 16.014,
+    "end": 16.264
+  },
+  {
+    "text": "terpal",
+    "start": 16.264,
+    "end": 16.814
+  },
+  {
+    "text": "Duduk",
+    "start": 17.651,
+    "end": 18.026
+  },
+  {
+    "text": "dulu",
+    "start": 18.026,
+    "end": 18.539
+  },
+  {
+    "text": "Nak",
+    "start": 18.789,
+    "end": 19.326
+  },
+  {
+    "text": "Ia",
+    "start": 20.176,
+    "end": 20.351
+  },
+  {
+    "text": "menjahit",
+    "start": 20.352,
+    "end": 20.701
+  },
+  {
+    "text": "cepat",
+    "start": 20.701,
+    "end": 20.989
+  },
+  {
+    "text": "sepatu",
+    "start": 20.989,
+    "end": 21.289
+  },
+  {
+    "text": "pelamar",
+    "start": 21.289,
+    "end": 21.564
+  },
+  {
+    "text": "kerja",
+    "start": 21.564,
+    "end": 22.102
+  },
+  {
+    "text": "lalu",
+    "start": 22.401,
+    "end": 22.651
+  },
+  {
+    "text": "menolak",
+    "start": 22.651,
+    "end": 23.002
+  },
+  {
+    "text": "halus",
+    "start": 23.002,
+    "end": 23.252
+  },
+  {
+    "text": "uang",
+    "start": 23.252,
+    "end": 23.427
+  },
+  {
+    "text": "ongkosnya",
+    "start": 23.426,
+    "end": 24.102
+  },
+  {
+    "text": "Jarinya",
+    "start": 24.939,
+    "end": 25.364
+  },
+  {
+    "text": "berplester",
+    "start": 25.364,
+    "end": 26.114
+  },
+  {
+    "text": "dan",
+    "start": 26.377,
+    "end": 26.614
+  },
+  {
+    "text": "kotak",
+    "start": 26.614,
+    "end": 26.852
+  },
+  {
+    "text": "recehnya",
+    "start": 26.852,
+    "end": 27.264
+  },
+  {
+    "text": "selalu",
+    "start": 27.264,
+    "end": 27.539
+  },
+  {
+    "text": "tipis",
+    "start": 27.539,
+    "end": 28.089
+  },
+  {
+    "text": "Suatu",
+    "start": 29.316,
+    "end": 29.678
+  },
+  {
+    "text": "sore",
+    "start": 29.678,
+    "end": 29.879
+  },
+  {
+    "text": "hujan",
+    "start": 29.879,
+    "end": 30.441
+  },
+  {
+    "text": "terpalnya",
+    "start": 30.729,
+    "end": 31.141
+  },
+  {
+    "text": "bocor",
+    "start": 31.141,
+    "end": 31.529
+  },
+  {
+    "text": "dan",
+    "start": 31.529,
+    "end": 31.704
+  },
+  {
+    "text": "satu",
+    "start": 31.704,
+    "end": 31.954
+  },
+  {
+    "text": "jarumnya",
+    "start": 31.954,
+    "end": 32.341
+  },
+  {
+    "text": "patah",
+    "start": 32.341,
+    "end": 32.891
+  },
+  {
+    "text": "Ia",
+    "start": 33.741,
+    "end": 33.928
+  },
+  {
+    "text": "mengurut",
+    "start": 33.928,
+    "end": 34.254
+  },
+  {
+    "text": "jarinya",
+    "start": 34.254,
+    "end": 34.603
+  },
+  {
+    "text": "yang",
+    "start": 34.604,
+    "end": 34.754
+  },
+  {
+    "text": "kaku",
+    "start": 34.754,
+    "end": 35.266
+  },
+  {
+    "text": "ragu",
+    "start": 35.516,
+    "end": 35.854
+  },
+  {
+    "text": "meneruskan",
+    "start": 35.854,
+    "end": 36.604
+  },
+  {
+    "text": "Sepuluh",
+    "start": 37.848,
+    "end": 38.298
+  },
+  {
+    "text": "tahun",
+    "start": 38.298,
+    "end": 38.61
+  },
+  {
+    "text": "berlalu",
+    "start": 38.61,
+    "end": 39.235
+  },
+  {
+    "text": "Rambut",
+    "start": 40.073,
+    "end": 40.448
+  },
+  {
+    "text": "Pak",
+    "start": 40.448,
+    "end": 40.585
+  },
+  {
+    "text": "Maman",
+    "start": 40.585,
+    "end": 40.798
+  },
+  {
+    "text": "memutih",
+    "start": 40.798,
+    "end": 41.423
+  },
+  {
+    "text": "dan",
+    "start": 41.71,
+    "end": 41.91
+  },
+  {
+    "text": "ia",
+    "start": 41.91,
+    "end": 42.085
+  },
+  {
+    "text": "mengemasi",
+    "start": 42.085,
+    "end": 42.473
+  },
+  {
+    "text": "kotak",
+    "start": 42.473,
+    "end": 42.71
+  },
+  {
+    "text": "kayunya",
+    "start": 42.71,
+    "end": 43.111
+  },
+  {
+    "text": "saat",
+    "start": 43.11,
+    "end": 43.36
+  },
+  {
+    "text": "gerimis",
+    "start": 43.36,
+    "end": 43.973
+  },
+  {
+    "text": "Seorang",
+    "start": 45.228,
+    "end": 45.603
+  },
+  {
+    "text": "pria",
+    "start": 45.603,
+    "end": 45.853
+  },
+  {
+    "text": "berkemeja",
+    "start": 45.853,
+    "end": 46.315
+  },
+  {
+    "text": "rapi",
+    "start": 46.315,
+    "end": 46.603
+  },
+  {
+    "text": "datang",
+    "start": 46.603,
+    "end": 46.94
+  },
+  {
+    "text": "membawa",
+    "start": 46.94,
+    "end": 47.253
+  },
+  {
+    "text": "payung",
+    "start": 47.253,
+    "end": 47.803
+  },
+  {
+    "text": "Dulu",
+    "start": 48.64,
+    "end": 48.915
+  },
+  {
+    "text": "sepatunya",
+    "start": 48.915,
+    "end": 49.453
+  },
+  {
+    "text": "dijahit",
+    "start": 49.453,
+    "end": 49.853
+  },
+  {
+    "text": "lima",
+    "start": 49.853,
+    "end": 50.053
+  },
+  {
+    "text": "menit",
+    "start": 50.053,
+    "end": 50.328
+  },
+  {
+    "text": "sebelum",
+    "start": 50.328,
+    "end": 50.678
+  },
+  {
+    "text": "wawancara",
+    "start": 50.678,
+    "end": 51.39
+  },
+  {
+    "text": "Ia",
+    "start": 52.764,
+    "end": 52.914
+  },
+  {
+    "text": "menuntunnya",
+    "start": 52.914,
+    "end": 53.414
+  },
+  {
+    "text": "ke",
+    "start": 53.414,
+    "end": 53.502
+  },
+  {
+    "text": "samping",
+    "start": 53.502,
+    "end": 53.814
+  },
+  {
+    "text": "stasiun",
+    "start": 53.814,
+    "end": 54.239
+  },
+  {
+    "text": "bersama",
+    "start": 54.239,
+    "end": 54.577
+  },
+  {
+    "text": "pelanggan",
+    "start": 54.577,
+    "end": 54.914
+  },
+  {
+    "text": "lama",
+    "start": 54.914,
+    "end": 55.414
+  },
+  {
+    "text": "lalu",
+    "start": 55.752,
+    "end": 55.989
+  },
+  {
+    "text": "kunci",
+    "start": 55.989,
+    "end": 56.277
+  },
+  {
+    "text": "kios",
+    "start": 56.277,
+    "end": 56.564
+  },
+  {
+    "text": "baru",
+    "start": 56.564,
+    "end": 56.814
+  },
+  {
+    "text": "berpindah",
+    "start": 56.814,
+    "end": 57.239
+  },
+  {
+    "text": "ke",
+    "start": 57.239,
+    "end": 57.302
+  },
+  {
+    "text": "tangannya",
+    "start": 57.302,
+    "end": 57.939
+  }
+]
