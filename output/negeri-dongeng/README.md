@@ -13,6 +13,7 @@ Centang platform setelah video diunggah. File MP4 hanya ada di komputer ini, tid
 | [Kacamata Loket Kelurahan](kacamata-loket-kelurahan/) | `kacamata-loket-kelurahan/out/kacamata-loket-kelurahan.mp4` | [UPLOAD.md](kacamata-loket-kelurahan/UPLOAD.md) | [ ] | [ ] | [ ] |
 | [Kursi Plastik Parkir IGD](kursi-plastik-parkir-igd/) | `kursi-plastik-parkir-igd/out/kursi-plastik-parkir-igd.mp4` | [UPLOAD.md](kursi-plastik-parkir-igd/UPLOAD.md) | [ ] | [ ] | [ ] |
 | [Sarung Rak Bus Malam](sarung-rak-bus-malam/) | `sarung-rak-bus-malam/out/sarung-rak-bus-malam.mp4` | [UPLOAD.md](sarung-rak-bus-malam/UPLOAD.md) | [ ] | [ ] | [ ] |
+| [Kotak Sol Sepatu Stasiun](kotak-sol-sepatu-stasiun/) | `kotak-sol-sepatu-stasiun/out/kotak-sol-sepatu-stasiun.mp4` | [UPLOAD.md](kotak-sol-sepatu-stasiun/UPLOAD.md) | [ ] | [ ] | [ ] |
 
 ## Video lama (`_legacy/`, 83 komposisi)
 
