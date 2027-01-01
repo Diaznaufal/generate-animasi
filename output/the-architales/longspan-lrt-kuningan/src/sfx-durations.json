@@ -1,0 +1,20 @@
+{
+  "cantilever-join-chime": 48,
+  "city-toll-traffic-loop": 165,
+  "concrete-weight-swell": 66,
+  "golden-lrt-loop": 180,
+  "heavy-traffic-hum-loop": 165,
+  "lrt-glide-whoosh": 54,
+  "pier-tendon-lock": 54,
+  "ping": 15,
+  "pulse": 21,
+  "rattle": 15,
+  "sparkle": 21,
+  "tap": 4,
+  "tendon-pull-zing": 51,
+  "tick": 36,
+  "torsion-creak-snap": 48,
+  "warm-swell": 54,
+  "whoosh": 21,
+  "bed": 1346
+}

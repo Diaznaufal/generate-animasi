@@ -1,0 +1,50 @@
+{
+  "project": "longspan-lrt-kuningan",
+  "preset": "faceless-2d-cutout",
+  "staging": "pov-3d",
+  "tokensSource": ".motion/style-tokens.json",
+  "assets": [
+    {
+      "id": "building-shell-basic",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "Architectural shell primitives for Kuningan office towers, viaduct piers, and overpass decks across S01, S03, S04, S05"
+    },
+    {
+      "id": "room-module-basic",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "Engineering drafting room walls and window opening in S02a and mechanics demonstration room in S04a"
+    },
+    {
+      "id": "flow-arrow-connector",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "3D-projected torsion twisting arrows, balanced cantilever symmetry vectors, and prestressing cable force arrows in S03 and S04"
+    },
+    {
+      "id": "product-ui-panel",
+      "source": "catalog",
+      "renderer": "html-css",
+      "usage": "Technical specification card for prestressed concrete box girder and pier tendons in S04c and S04d"
+    },
+    {
+      "id": "kuningan-worlds-3d",
+      "source": "src/pov/KuninganWorlds.tsx",
+      "renderer": "svg",
+      "usage": "Simpang Kuningan 4-level intersection (underpass, arterial road, Inner Ring Road toll flyover, level-4 curved concrete box girder viaduct 148 m / radius 115 m), Kuningan skyline towers, engineering drafting room, pikulan demo room, and hollow concrete box girder cutaway bay"
+    },
+    {
+      "id": "kuningan-props-3d",
+      "source": "src/pov/KuninganProps.tsx",
+      "renderer": "svg",
+      "usage": "LRT Jabodebek white-and-red trainsets, toll cars, affineTo South Jakarta intersection map with Ir. Arvilla Delitriana (ITB) and 11 November 2019 cards, 148 m / 9.688,8 Ton / Radius 115 m markers, crossed-out center pier and red torsion arrows, bamboo pikulan with twin water buckets, balanced cantilever form travelers on 20 m and 16 m piers, horizontal and vertical prestressing steel tendons, 2 Rekor MURI 2019 and Uji Pondasi 4.400 Ton plaques, and mini citation card"
+    },
+    {
+      "id": "kit:Person",
+      "source": "src/art/Kit.tsx + src/pov/person.tsx",
+      "renderer": "svg",
+      "usage": "Modern faceless project engineer (hard hat, safety vest, navy shirt) in S01a and S05a, and modern demonstrator balancing twin water buckets on a shoulder pikulan in S04a"
+    }
+  ]
+}
