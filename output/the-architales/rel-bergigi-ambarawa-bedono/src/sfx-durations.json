@@ -1,0 +1,22 @@
+{
+  "clunk": 18,
+  "heritage-train-loop": 180,
+  "mech-brake-hold": 54,
+  "mountain-fog-wind-loop": 165,
+  "ping": 15,
+  "piston-steam-drive": 66,
+  "pulse": 21,
+  "rattle": 15,
+  "slide": 18,
+  "slope-wind-rise": 72,
+  "sparkle": 21,
+  "steam-chug-loop": 165,
+  "steam-hiss-climb": 54,
+  "tap": 4,
+  "tick": 36,
+  "warm-swell": 54,
+  "wheel-spin-screech": 54,
+  "whistle-warm-chime": 48,
+  "whoosh": 21,
+  "bed": 1290
+}
