@@ -1,0 +1,1184 @@
+{
+  "project": "Rel Kereta Bergigi Ambarawa–Bedono — Kereta Uap Pendaki Tanjakan Curam Lewat Rel Ketiga",
+  "version": "1.0.0",
+  "channel": "the-architales",
+  "format": "kisah-sejarah",
+  "staging": "pov-3d",
+  "fps": 30,
+  "composition": {
+    "id": "RelBergigiAmbarawaBedono",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "totalDurationFrames": 1247
+  },
+  "cover": {
+    "badge": "THE ARCHITALES",
+    "title": "Rel Bergigi Ambarawa"
+  },
+  "style": {
+    "selectionPath": ".motion/style-selection.yaml",
+    "directionPath": ".motion/style-direction.md",
+    "tokensPath": ".motion/style-tokens.json",
+    "motionPackage": "explorer-2-5d"
+  },
+  "requiredRemotionSkills": [
+    "remotion-best-practices",
+    "remotion-markup",
+    "remotion-captions",
+    "remotion-render"
+  ],
+  "audio": {
+    "narration": {
+      "file": "public/audio/narration.mp3",
+      "wordTimings": "public/audio/narration-words.json",
+      "manifest": ".motion/audio-manifest.json",
+      "durationSeconds": 40.77,
+      "durationFrames": 1223,
+      "startFrame": 0,
+      "volume": 1,
+      "engine": "edge-tts id-ID-ArdiNeural (rate +0%)",
+      "wordTimingMethod": "edge-tts-sentence-boundary-pause-aligned"
+    },
+    "music": {
+      "file": "public/sfx/bed.mp3",
+      "volume": 0.2
+    },
+    "sfxDir": "public/sfx",
+    "sfxGenerator": "scripts/make-bed.py"
+  },
+  "captions": {
+    "maxWordsPerGroup": 2,
+    "mergeWordsUpToChars": 3,
+    "centerY": 1344,
+    "switchOn": "spoken word start",
+    "stripPunctuation": true,
+    "replacements": [
+      {
+        "words": [
+          "tiga",
+          "puluh",
+          "satu",
+          "ton"
+        ],
+        "text": "31 ton"
+      },
+      {
+        "words": [
+          "sembilan",
+          "belas",
+          "nol",
+          "lima"
+        ],
+        "text": "1905"
+      },
+      {
+        "words": [
+          "dua",
+          "ratus",
+          "meter"
+        ],
+        "text": "200 meter"
+      },
+      {
+        "words": [
+          "enam",
+          "koma",
+          "lima",
+          "persen"
+        ],
+        "text": "6,5%"
+      },
+      {
+        "words": [
+          "Dua",
+          "silinder"
+        ],
+        "text": "2 silinder"
+      },
+      {
+        "words": [
+          "seratus",
+          "dua",
+          "puluh",
+          "tahun"
+        ],
+        "text": "120 tahun"
+      },
+      {
+        "words": [
+          "dua",
+          "lokomotif"
+        ],
+        "text": "2 lokomotif"
+      }
+    ]
+  },
+  "jokeBeats": [],
+  "texture": {
+    "kit": "motion-kit/cinema/Texture.tsx",
+    "paper": 0.4,
+    "line": 0.32,
+    "rough": false,
+    "surfaces": [
+      {
+        "target": "station-walls-and-mountain-cliff",
+        "layers": [
+          "plaster",
+          "stone"
+        ]
+      },
+      {
+        "target": "rail-ballast-and-station-platform",
+        "layers": [
+          "patches",
+          "sand"
+        ]
+      },
+      {
+        "target": "rail-sleepers-map-desk-and-coach-wood",
+        "layers": [
+          "wood",
+          "woodV"
+        ]
+      },
+      {
+        "target": "station-desk-cloth-and-signal-flag",
+        "layers": [
+          "fabric"
+        ]
+      },
+      {
+        "target": "mountain-slope-grass-and-foliage",
+        "layers": [
+          "grass",
+          "leaf"
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S01_Hook_LokomotifMendaki",
+      "startFrame": 0,
+      "durationInFrames": 145,
+      "wordsFrom": 0,
+      "componentPath": "src/scenes/S01HookLokomotifMendaki.tsx",
+      "beat": "Beat 1 — Inversion Hook",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:b25-steam-loco-climbing-slope-3d",
+        "new:riggenbach-center-rack-detail-3d",
+        "kit:Person(modern-rail-inspector)"
+      ],
+      "light": "warm",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "puppet-sway",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S01a",
+          "start": 0,
+          "end": 2.67,
+          "drift": 2.2,
+          "focus": 24,
+          "dof": 0.16,
+          "keys": [
+            {
+              "at": 0,
+              "pos": [
+                -4.6,
+                1.9,
+                -15.5
+              ],
+              "target": [
+                0.8,
+                3.8,
+                9
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 80,
+              "pos": [
+                -3.4,
+                2.3,
+                -12
+              ],
+              "target": [
+                0.8,
+                4.4,
+                11
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S01b",
+          "start": 2.67,
+          "end": 4.83,
+          "drift": 1.8,
+          "focus": 5.2,
+          "dof": 0.24,
+          "keys": [
+            {
+              "at": 80,
+              "pos": [
+                2.8,
+                1.15,
+                -3.2
+              ],
+              "target": [
+                0,
+                0.35,
+                1.8
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 145,
+              "pos": [
+                2.1,
+                1.05,
+                -2.2
+              ],
+              "target": [
+                0,
+                0.35,
+                2.4
+              ],
+              "ease": "settle"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "cut",
+        "reason": "Potong langsung pada ketukan dari detail rel ketiga bergigi ke meja peta Jawa Tengah di ruang stasiun S02."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 240,
+            "radius": 340,
+            "color": "#FFE2A8",
+            "kind": "glow",
+            "source": "sunlight over Ambarawa-Bedono mountain slope"
+          },
+          {
+            "x": 560,
+            "y": 260,
+            "radius": 280,
+            "color": "#FFD166",
+            "kind": "glow",
+            "source": "glint along central Riggenbach steel rack"
+          }
+        ],
+        "rays": [
+          {
+            "x": 540,
+            "y": 210,
+            "angle": 102,
+            "length": 1360,
+            "spread": 28,
+            "count": 5,
+            "color": "#FFE2A8",
+            "intensity": 0.32,
+            "source": "mountain morning sun rays"
+          }
+        ],
+        "beats": [
+          {
+            "at": 84,
+            "kind": "sweep",
+            "color": "#FFD166",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 2.2,
+      "impacts": [],
+      "ambient": [
+        "clouds drift over Central Java mountain ridge",
+        "B25 chimney steam puffs",
+        "signal flag gentle sway"
+      ]
+    },
+    {
+      "id": "S02_Lokasi_AmbarawaBedono1905",
+      "startFrame": 145,
+      "durationInFrames": 317,
+      "wordsFrom": 151,
+      "componentPath": "src/scenes/S02LokasiAmbarawaBedono1905.tsx",
+      "beat": "Beat 2 — Peta Jawa Tengah & Profil Tanjakan 6,5%",
+      "archetypeId": "close-up-detail",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:central-java-rail-map-table-3d",
+        "new:ambarawa-bedono-elevation-slope-3d"
+      ],
+      "light": "warm",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "puppet-sway"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S02a",
+          "start": 4.83,
+          "end": 11.17,
+          "drift": 1.5,
+          "focus": 2.8,
+          "dof": 0.28,
+          "keys": [
+            {
+              "at": 145,
+              "pos": [
+                1.1,
+                2.15,
+                -2.6
+              ],
+              "target": [
+                3,
+                0.78,
+                -0.4
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 335,
+              "pos": [
+                1.55,
+                1.9,
+                -2.05
+              ],
+              "target": [
+                3,
+                0.78,
+                -0.4
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S02b",
+          "start": 11.17,
+          "end": 15.4,
+          "drift": 2,
+          "focus": 42,
+          "dof": 0.14,
+          "keys": [
+            {
+              "at": 335,
+              "pos": [
+                16.5,
+                8.6,
+                -28
+              ],
+              "target": [
+                -1.5,
+                5.2,
+                12
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 462,
+              "pos": [
+                11.5,
+                9.4,
+                -20.5
+              ],
+              "target": [
+                -1,
+                6.2,
+                15
+              ],
+              "ease": "settle"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 12,
+        "reason": "Peralihan suasana dari profil tanjakan 6,5% ke ancaman roda besi selip di lereng berkabut Beat 3."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          }
+        ],
+        "lights": [
+          {
+            "x": 480,
+            "y": 310,
+            "radius": 300,
+            "color": "#FFF3C8",
+            "kind": "glow",
+            "source": "colonial station map desk lamp"
+          },
+          {
+            "x": 540,
+            "y": 230,
+            "radius": 340,
+            "color": "#FFE2A8",
+            "kind": "glow",
+            "source": "daylight sun over Jambu-Bedono ridge"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 25,
+            "kind": "pulse",
+            "color": "#F4B62F",
+            "length": 18
+          }
+        ]
+      },
+      "drift": 2,
+      "impacts": [],
+      "ambient": [
+        "map route pulse between Ambarawa and Bedono",
+        "station window dust motes",
+        "valley mist drift across +711 mdpl ridge"
+      ]
+    },
+    {
+      "id": "S03_Ancaman_RodaSelipLereng",
+      "startFrame": 450,
+      "durationInFrames": 228,
+      "wordsFrom": 457,
+      "componentPath": "src/scenes/S03AncamanRodaSelipLereng.tsx",
+      "beat": "Beat 3 — Gesekan Rel Licin, Roda Selip & Ancaman Merosot",
+      "archetypeId": "comparison",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "flow-arrow-connector",
+        "new:adhesion-wheel-slip-sparks-3d",
+        "new:gravity-slide-back-slope-3d"
+      ],
+      "light": "night",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "pulse-ripple",
+        "kinetic-whip",
+        "spring-pop"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S03a",
+          "start": 15,
+          "end": 17.6,
+          "drift": 3.6,
+          "focus": 11.5,
+          "dof": 0.2,
+          "keys": [
+            {
+              "at": 450,
+              "pos": [
+                -5.8,
+                1.6,
+                -8.5
+              ],
+              "target": [
+                0.2,
+                1.4,
+                2.5
+              ],
+              "roll": -2.5,
+              "ease": "glide"
+            },
+            {
+              "at": 528,
+              "pos": [
+                -4.2,
+                1.5,
+                -6.2
+              ],
+              "target": [
+                0.2,
+                1.5,
+                3
+              ],
+              "roll": 2,
+              "ease": "snap"
+            }
+          ]
+        },
+        {
+          "id": "S03b",
+          "start": 17.6,
+          "end": 22.6,
+          "drift": 4,
+          "focus": 18,
+          "dof": 0.18,
+          "keys": [
+            {
+              "at": 528,
+              "pos": [
+                8.8,
+                4.4,
+                -14
+              ],
+              "target": [
+                -0.8,
+                2.4,
+                4.5
+              ],
+              "roll": -3.5,
+              "ease": "glide"
+            },
+            {
+              "at": 678,
+              "pos": [
+                6.6,
+                3.6,
+                -10.5
+              ],
+              "target": [
+                -0.8,
+                2.1,
+                3
+              ],
+              "roll": 3,
+              "ease": "snap"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "iris",
+        "origin": [
+          0.5,
+          0.5
+        ],
+        "durationInFrames": 18,
+        "reason": "Bukaan iris dari pusat roda selip menuju peraga gir dan rantai sepeda di S04."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "tension"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 250,
+            "radius": 320,
+            "color": "#93C5FD",
+            "kind": "glow",
+            "source": "overcast mountain fog sky glow"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 159,
+            "kind": "flash",
+            "color": "#EF4444",
+            "length": 14
+          }
+        ]
+      },
+      "drift": 4,
+      "impacts": [
+        159
+      ],
+      "ambient": [
+        "metallic sparks erupting from slipping iron wheel",
+        "drifting mountain fog",
+        "red gravity arrow pulse"
+      ]
+    },
+    {
+      "id": "S04_Rahasia_RelTanggaRiggenbach",
+      "startFrame": 660,
+      "durationInFrames": 314,
+      "wordsFrom": 667,
+      "componentPath": "src/scenes/S04RahasiaRelTanggaRiggenbach.tsx",
+      "beat": "Beat 4 — Analogi Gir Sepeda, Rel Tangga Riggenbach & Roda Gigi Kolong B25",
+      "archetypeId": "cutaway",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "flow-arrow-connector",
+        "product-ui-panel",
+        "new:bicycle-chain-gear-analogy-3d",
+        "new:riggenbach-ladder-track-3d",
+        "new:b25-underbody-pinion-cutaway-3d",
+        "new:rack-braking-descent-3d"
+      ],
+      "light": "night",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S04a",
+          "start": 22,
+          "end": 23.93,
+          "drift": 1.5,
+          "focus": 2.8,
+          "dof": 0.28,
+          "keys": [
+            {
+              "at": 660,
+              "pos": [
+                1.2,
+                1.95,
+                -2.5
+              ],
+              "target": [
+                3,
+                0.9,
+                -0.4
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 718,
+              "pos": [
+                1.55,
+                1.8,
+                -2
+              ],
+              "target": [
+                3,
+                0.9,
+                -0.4
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S04b",
+          "start": 23.93,
+          "end": 27.33,
+          "drift": 1.8,
+          "focus": 13,
+          "dof": 0.18,
+          "keys": [
+            {
+              "at": 718,
+              "pos": [
+                -4.6,
+                3.1,
+                -9.8
+              ],
+              "target": [
+                0.2,
+                0.7,
+                3.5
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 820,
+              "pos": [
+                -3.4,
+                2.7,
+                -7.2
+              ],
+              "target": [
+                0.2,
+                0.7,
+                4.5
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S04c",
+          "start": 27.33,
+          "end": 31.07,
+          "drift": 1.8,
+          "focus": 5.5,
+          "dof": 0.24,
+          "keys": [
+            {
+              "at": 820,
+              "pos": [
+                4.2,
+                1.75,
+                -4.6
+              ],
+              "target": [
+                0,
+                1.05,
+                0
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 932,
+              "pos": [
+                3.1,
+                1.65,
+                -3.5
+              ],
+              "target": [
+                0,
+                1.05,
+                0
+              ],
+              "ease": "snap"
+            }
+          ]
+        },
+        {
+          "id": "S04d",
+          "start": 31.07,
+          "end": 32.47,
+          "drift": 1.6,
+          "focus": 21,
+          "dof": 0.18,
+          "keys": [
+            {
+              "at": 932,
+              "pos": [
+                -9.8,
+                5.4,
+                -15.5
+              ],
+              "target": [
+                0.6,
+                2.2,
+                4.5
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 974,
+              "pos": [
+                -7.6,
+                4.8,
+                -12
+              ],
+              "target": [
+                0.6,
+                2.4,
+                5.5
+              ],
+              "ease": "snap"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "light-leak",
+        "reason": "Sapuan cahaya sore keemasan membawa penonton menuju warisan kereta wisata Ambarawa di S05."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "aha"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 240,
+            "radius": 340,
+            "color": "#38BDF8",
+            "kind": "glow",
+            "source": "analytical B25 pinion cutaway key light"
+          }
+        ],
+        "rays": [
+          {
+            "x": 540,
+            "y": 220,
+            "angle": 96,
+            "length": 1320,
+            "spread": 26,
+            "count": 4,
+            "color": "#BAE6FD",
+            "intensity": 0.3,
+            "source": "underbody cutaway inspection rays"
+          }
+        ],
+        "beats": [
+          {
+            "at": 244,
+            "kind": "pulse",
+            "color": "#FFD166",
+            "length": 18
+          },
+          {
+            "at": 280,
+            "kind": "sweep",
+            "color": "#38BDF8",
+            "length": 18
+          }
+        ]
+      },
+      "drift": 1.8,
+      "impacts": [],
+      "ambient": [
+        "bicycle chain links engaging sprocket teeth",
+        "B25 twin steam cylinder rod motion",
+        "golden tooth-lock highlight along Riggenbach rack",
+        "steady 10 km/h braking steam vent"
+      ]
+    },
+    {
+      "id": "S05_Warisan_KeretaWisataAmbarawa",
+      "startFrame": 974,
+      "durationInFrames": 273,
+      "wordsFrom": 980,
+      "componentPath": "src/scenes/S05WarisanKeretaWisataAmbarawa.tsx",
+      "beat": "Beat 5 — Warisan >120 Tahun, B25 02 & B25 03 & Payoff",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:ambarawa-heritage-station-platform-3d",
+        "new:b25-tourist-train-golden-climb-3d",
+        "kit:Person(modern-tourist)"
+      ],
+      "light": "gold",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "staggered-cascade",
+        "spring-pop",
+        "puppet-sway"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S05a",
+          "start": 32.47,
+          "end": 38.97,
+          "drift": 1.5,
+          "focus": 15.5,
+          "dof": 0.22,
+          "keys": [
+            {
+              "at": 974,
+              "pos": [
+                5.2,
+                2.1,
+                -11.2
+              ],
+              "target": [
+                -1.2,
+                2.5,
+                2.2
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1169,
+              "pos": [
+                4.2,
+                2.25,
+                -10.5
+              ],
+              "target": [
+                -1,
+                2.6,
+                4
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S05b",
+          "start": 38.97,
+          "end": 41.57,
+          "drift": 1.5,
+          "focus": 45,
+          "dof": 0.14,
+          "keys": [
+            {
+              "at": 1169,
+              "pos": [
+                -13.5,
+                7.6,
+                -24
+              ],
+              "target": [
+                1.5,
+                4.2,
+                12
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1223,
+              "pos": [
+                -19.5,
+                9.8,
+                -33.5
+              ],
+              "target": [
+                1.5,
+                4.6,
+                15
+              ],
+              "ease": "settle"
+            },
+            {
+              "at": 1247,
+              "pos": [
+                -20.1,
+                10,
+                -34.4
+              ],
+              "target": [
+                1.5,
+                4.6,
+                15.3
+              ],
+              "ease": "glide"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": null,
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "gold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 230,
+            "radius": 360,
+            "color": "#FFDD8A",
+            "kind": "glow",
+            "source": "warm golden afternoon sun over Ambarawa hills"
+          }
+        ],
+        "rays": [
+          {
+            "x": 520,
+            "y": 205,
+            "angle": 112,
+            "length": 1420,
+            "spread": 32,
+            "count": 5,
+            "color": "#FFDD8A",
+            "intensity": 0.42,
+            "source": "golden twilight mountain rays"
+          }
+        ],
+        "beats": [
+          {
+            "at": 235,
+            "kind": "pulse",
+            "color": "#FFDD8A",
+            "length": 24
+          }
+        ]
+      },
+      "drift": 1.5,
+      "impacts": [],
+      "ambient": [
+        "warm golden steam clouds rising from B25",
+        "station pennant gentle sway",
+        "golden twilight dust over mountain track"
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "name": "steam-chug-loop",
+      "atFrame": 0,
+      "volume": 0.06
+    },
+    {
+      "name": "steam-hiss-climb",
+      "atFrame": 43,
+      "volume": 0.17
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 80,
+      "volume": 0.16
+    },
+    {
+      "name": "sparkle",
+      "atFrame": 108,
+      "volume": 0.3
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 147,
+      "volume": 0.16
+    },
+    {
+      "name": "ping",
+      "atFrame": 170,
+      "volume": 0.3
+    },
+    {
+      "name": "tap",
+      "atFrame": 287,
+      "volume": 0.26
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 335,
+      "volume": 0.17
+    },
+    {
+      "name": "slope-wind-rise",
+      "atFrame": 341,
+      "volume": 0.15
+    },
+    {
+      "name": "tick",
+      "atFrame": 421,
+      "volume": 0.28
+    },
+    {
+      "name": "mountain-fog-wind-loop",
+      "atFrame": 452,
+      "volume": 0.07
+    },
+    {
+      "name": "wheel-spin-screech",
+      "atFrame": 500,
+      "volume": 0.18
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 528,
+      "volume": 0.16
+    },
+    {
+      "name": "pulse",
+      "atFrame": 607,
+      "volume": 0.31
+    },
+    {
+      "name": "slide",
+      "atFrame": 628,
+      "volume": 0.28
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 664,
+      "volume": 0.16
+    },
+    {
+      "name": "rattle",
+      "atFrame": 700,
+      "volume": 0.27
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 718,
+      "volume": 0.16
+    },
+    {
+      "name": "tap",
+      "atFrame": 786,
+      "volume": 0.27
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 820,
+      "volume": 0.17
+    },
+    {
+      "name": "piston-steam-drive",
+      "atFrame": 824,
+      "volume": 0.18
+    },
+    {
+      "name": "clunk",
+      "atFrame": 904,
+      "volume": 0.34
+    },
+    {
+      "name": "mech-brake-hold",
+      "atFrame": 940,
+      "volume": 0.3
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 977,
+      "volume": 0.17
+    },
+    {
+      "name": "heritage-train-loop",
+      "atFrame": 1002,
+      "volume": 0.05
+    },
+    {
+      "name": "whistle-warm-chime",
+      "atFrame": 1068,
+      "volume": 0.3
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 1169,
+      "volume": 0.15
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1209,
+      "volume": 0.17
+    }
+  ]
+}

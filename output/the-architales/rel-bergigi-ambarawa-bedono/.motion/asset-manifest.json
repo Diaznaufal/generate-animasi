@@ -1,0 +1,50 @@
+{
+  "project": "rel-bergigi-ambarawa-bedono",
+  "preset": "faceless-2d-cutout",
+  "staging": "pov-3d",
+  "tokensSource": ".motion/style-tokens.json",
+  "assets": [
+    {
+      "id": "building-shell-basic",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "Architectural shell primitives for mountain station buildings and track structures across S01, S03, S04, S05"
+    },
+    {
+      "id": "room-module-basic",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "Colonial wooden station drafting room walls and window opening in S02a and S04a"
+    },
+    {
+      "id": "flow-arrow-connector",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "3D-projected gravity slide arrows, climb thrust arrows, and mechanical braking indicators in S03 and S04"
+    },
+    {
+      "id": "product-ui-panel",
+      "source": "catalog",
+      "renderer": "html-css",
+      "usage": "Technical specification card for B25 Esslingen 1902 (4 Silinder / 2 Khusus Roda Gigi) and speed readout in S04c and S04d"
+    },
+    {
+      "id": "ambarawa-worlds-3d",
+      "source": "src/pov/AmbarawaWorlds.tsx",
+      "renderer": "svg",
+      "usage": "Ambarawa-Bedono mountain railway 6.5% slope, Riggenbach central ladder rack, ballast and teak sleepers, mountain ridges, colonial station platform, foggy slip slope, and B25 underbody cutaway bay"
+    },
+    {
+      "id": "ambarawa-props-3d",
+      "source": "src/pov/AmbarawaProps.tsx",
+      "renderer": "svg",
+      "usage": "B25 steam locomotive and teak tourist coach, affineTo Central Java route map and 1905 plaque, elevation markers (+474 to +711 mdpl, 6.5%), spinning wheel sparks, bicycle chain-and-gear analogy rig, 4-cylinder pinion-and-rack mechanism, heritage plaques, signal flag, and mini citation card"
+    },
+    {
+      "id": "kit:Person",
+      "source": "src/art/Kit.tsx + src/pov/person.tsx",
+      "renderer": "svg",
+      "usage": "Modern faceless rail inspector (safety vest and navy work shirt) in S01a and modern tourist at the mountain station platform in S05a"
+    }
+  ]
+}
