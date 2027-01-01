@@ -14,6 +14,7 @@ Centang platform setelah video diunggah. File MP4 hanya ada di komputer ini, tid
 | [Kursi Plastik Parkir IGD](kursi-plastik-parkir-igd/) | `kursi-plastik-parkir-igd/out/kursi-plastik-parkir-igd.mp4` | [UPLOAD.md](kursi-plastik-parkir-igd/UPLOAD.md) | [ ] | [ ] | [ ] |
 | [Sarung Rak Bus Malam](sarung-rak-bus-malam/) | `sarung-rak-bus-malam/out/sarung-rak-bus-malam.mp4` | [UPLOAD.md](sarung-rak-bus-malam/UPLOAD.md) | [ ] | [ ] | [ ] |
 | [Kotak Sol Sepatu Stasiun](kotak-sol-sepatu-stasiun/) | `kotak-sol-sepatu-stasiun/out/kotak-sol-sepatu-stasiun.mp4` | [UPLOAD.md](kotak-sol-sepatu-stasiun/UPLOAD.md) | [ ] | [ ] | [ ] |
+| [Peti Perca Bu Lastri](peti-perca-bu-lastri/) | `peti-perca-bu-lastri/out/peti-perca-bu-lastri.mp4` | [UPLOAD.md](peti-perca-bu-lastri/UPLOAD.md) | [ ] | [ ] | [ ] |
 
 ## Video lama (`_legacy/`, 83 komposisi)
 
