@@ -1,0 +1,622 @@
+[
+  {
+    "text": "Jembatan",
+    "start": 0.0,
+    "end": 0.412
+  },
+  {
+    "text": "kereta",
+    "start": 0.412,
+    "end": 0.791
+  },
+  {
+    "text": "beton",
+    "start": 0.791,
+    "end": 1.061
+  },
+  {
+    "text": "seratus",
+    "start": 1.061,
+    "end": 1.456
+  },
+  {
+    "text": "empat",
+    "start": 1.456,
+    "end": 1.726
+  },
+  {
+    "text": "puluh",
+    "start": 1.726,
+    "end": 1.995
+  },
+  {
+    "text": "delapan",
+    "start": 1.995,
+    "end": 2.39
+  },
+  {
+    "text": "meter",
+    "start": 2.39,
+    "end": 2.66
+  },
+  {
+    "text": "ini",
+    "start": 2.66,
+    "end": 2.896
+  },
+  {
+    "text": "menikung",
+    "start": 2.896,
+    "end": 3.308
+  },
+  {
+    "text": "tajam",
+    "start": 3.308,
+    "end": 3.577
+  },
+  {
+    "text": "di",
+    "start": 3.577,
+    "end": 3.704
+  },
+  {
+    "text": "atas",
+    "start": 3.704,
+    "end": 3.956
+  },
+  {
+    "text": "tol",
+    "start": 3.956,
+    "end": 4.099
+  },
+  {
+    "text": "Jakarta",
+    "start": 4.099,
+    "end": 4.495
+  },
+  {
+    "text": "tanpa",
+    "start": 4.495,
+    "end": 4.764
+  },
+  {
+    "text": "tiang",
+    "start": 4.764,
+    "end": 4.941
+  },
+  {
+    "text": "tengah.",
+    "start": 4.941,
+    "end": 5.227
+  },
+  {
+    "text": "Inilah",
+    "start": 5.367,
+    "end": 5.832
+  },
+  {
+    "text": "jembatan",
+    "start": 5.832,
+    "end": 6.338
+  },
+  {
+    "text": "LRT",
+    "start": 6.338,
+    "end": 6.844
+  },
+  {
+    "text": "Simpang",
+    "start": 6.844,
+    "end": 7.216
+  },
+  {
+    "text": "Kuningan,",
+    "start": 7.216,
+    "end": 7.819
+  },
+  {
+    "text": "Jakarta",
+    "start": 7.819,
+    "end": 8.305
+  },
+  {
+    "text": "Selatan,",
+    "start": 8.305,
+    "end": 8.887
+  },
+  {
+    "text": "rancangan",
+    "start": 8.887,
+    "end": 9.414
+  },
+  {
+    "text": "Insinyur",
+    "start": 9.414,
+    "end": 9.92
+  },
+  {
+    "text": "Arvilla",
+    "start": 9.92,
+    "end": 10.406
+  },
+  {
+    "text": "Delitriana.",
+    "start": 10.406,
+    "end": 11.067
+  },
+  {
+    "text": "Tersambung",
+    "start": 11.207,
+    "end": 11.665
+  },
+  {
+    "text": "tahun",
+    "start": 11.665,
+    "end": 11.941
+  },
+  {
+    "text": "dua",
+    "start": 11.941,
+    "end": 12.088
+  },
+  {
+    "text": "ribu",
+    "start": 12.088,
+    "end": 12.348
+  },
+  {
+    "text": "sembilan",
+    "start": 12.348,
+    "end": 12.772
+  },
+  {
+    "text": "belas,",
+    "start": 12.772,
+    "end": 13.129
+  },
+  {
+    "text": "bobotnya",
+    "start": 13.129,
+    "end": 13.553
+  },
+  {
+    "text": "hampir",
+    "start": 13.553,
+    "end": 13.847
+  },
+  {
+    "text": "sembilan",
+    "start": 13.847,
+    "end": 14.27
+  },
+  {
+    "text": "ribu",
+    "start": 14.27,
+    "end": 14.53
+  },
+  {
+    "text": "tujuh",
+    "start": 14.53,
+    "end": 14.807
+  },
+  {
+    "text": "ratus",
+    "start": 14.807,
+    "end": 15.083
+  },
+  {
+    "text": "ton",
+    "start": 15.083,
+    "end": 15.23
+  },
+  {
+    "text": "dengan",
+    "start": 15.23,
+    "end": 15.524
+  },
+  {
+    "text": "radius",
+    "start": 15.524,
+    "end": 15.818
+  },
+  {
+    "text": "seratus",
+    "start": 15.818,
+    "end": 16.225
+  },
+  {
+    "text": "lima",
+    "start": 16.225,
+    "end": 16.484
+  },
+  {
+    "text": "belas",
+    "start": 16.484,
+    "end": 16.761
+  },
+  {
+    "text": "meter.",
+    "start": 16.761,
+    "end": 17.037
+  },
+  {
+    "text": "Persimpangan",
+    "start": 17.177,
+    "end": 17.785
+  },
+  {
+    "text": "bertingkat",
+    "start": 17.785,
+    "end": 18.259
+  },
+  {
+    "text": "di",
+    "start": 18.259,
+    "end": 18.393
+  },
+  {
+    "text": "bawahnya",
+    "start": 18.393,
+    "end": 18.831
+  },
+  {
+    "text": "terlalu",
+    "start": 18.831,
+    "end": 19.252
+  },
+  {
+    "text": "padat",
+    "start": 19.252,
+    "end": 19.538
+  },
+  {
+    "text": "untuk",
+    "start": 19.538,
+    "end": 19.824
+  },
+  {
+    "text": "tiang",
+    "start": 19.824,
+    "end": 20.012
+  },
+  {
+    "text": "baru.",
+    "start": 20.012,
+    "end": 20.28
+  },
+  {
+    "text": "Tikungan",
+    "start": 20.42,
+    "end": 20.843
+  },
+  {
+    "text": "tajamnya",
+    "start": 20.843,
+    "end": 21.265
+  },
+  {
+    "text": "juga",
+    "start": 21.265,
+    "end": 21.524
+  },
+  {
+    "text": "memicu",
+    "start": 21.524,
+    "end": 21.912
+  },
+  {
+    "text": "gaya",
+    "start": 21.912,
+    "end": 22.171
+  },
+  {
+    "text": "puntir",
+    "start": 22.171,
+    "end": 22.464
+  },
+  {
+    "text": "yang",
+    "start": 22.464,
+    "end": 22.628
+  },
+  {
+    "text": "bisa",
+    "start": 22.628,
+    "end": 22.886
+  },
+  {
+    "text": "memelintir",
+    "start": 22.886,
+    "end": 23.438
+  },
+  {
+    "text": "beton.",
+    "start": 23.438,
+    "end": 23.714
+  },
+  {
+    "text": "Rahasianya",
+    "start": 23.854,
+    "end": 24.433
+  },
+  {
+    "text": "seperti",
+    "start": 24.433,
+    "end": 24.858
+  },
+  {
+    "text": "pikulan",
+    "start": 24.858,
+    "end": 25.283
+  },
+  {
+    "text": "dua",
+    "start": 25.283,
+    "end": 25.436
+  },
+  {
+    "text": "ember",
+    "start": 25.436,
+    "end": 25.726
+  },
+  {
+    "text": "sama",
+    "start": 25.726,
+    "end": 25.997
+  },
+  {
+    "text": "berat",
+    "start": 25.997,
+    "end": 26.286
+  },
+  {
+    "text": "agar",
+    "start": 26.286,
+    "end": 26.558
+  },
+  {
+    "text": "seimbang.",
+    "start": 26.558,
+    "end": 26.901
+  },
+  {
+    "text": "Segmen",
+    "start": 27.041,
+    "end": 27.336
+  },
+  {
+    "text": "beton",
+    "start": 27.336,
+    "end": 27.614
+  },
+  {
+    "text": "dicor",
+    "start": 27.614,
+    "end": 27.892
+  },
+  {
+    "text": "berimbang",
+    "start": 27.892,
+    "end": 28.335
+  },
+  {
+    "text": "kiri",
+    "start": 28.335,
+    "end": 28.596
+  },
+  {
+    "text": "kanan",
+    "start": 28.596,
+    "end": 28.874
+  },
+  {
+    "text": "dari",
+    "start": 28.874,
+    "end": 29.134
+  },
+  {
+    "text": "pilar",
+    "start": 29.134,
+    "end": 29.412
+  },
+  {
+    "text": "hingga",
+    "start": 29.412,
+    "end": 29.708
+  },
+  {
+    "text": "bertemu",
+    "start": 29.708,
+    "end": 30.116
+  },
+  {
+    "text": "di",
+    "start": 30.116,
+    "end": 30.246
+  },
+  {
+    "text": "atas",
+    "start": 30.246,
+    "end": 30.507
+  },
+  {
+    "text": "tol.",
+    "start": 30.507,
+    "end": 30.655
+  },
+  {
+    "text": "Kabel",
+    "start": 30.795,
+    "end": 31.107
+  },
+  {
+    "text": "baja",
+    "start": 31.107,
+    "end": 31.399
+  },
+  {
+    "text": "prategang",
+    "start": 31.399,
+    "end": 31.896
+  },
+  {
+    "text": "di",
+    "start": 31.896,
+    "end": 32.043
+  },
+  {
+    "text": "dalam",
+    "start": 32.043,
+    "end": 32.355
+  },
+  {
+    "text": "boks",
+    "start": 32.355,
+    "end": 32.54
+  },
+  {
+    "text": "dan",
+    "start": 32.54,
+    "end": 32.705
+  },
+  {
+    "text": "pilar",
+    "start": 32.705,
+    "end": 33.017
+  },
+  {
+    "text": "mengunci",
+    "start": 33.017,
+    "end": 33.495
+  },
+  {
+    "text": "gaya",
+    "start": 33.495,
+    "end": 33.788
+  },
+  {
+    "text": "puntirnya.",
+    "start": 33.788,
+    "end": 34.285
+  },
+  {
+    "text": "Jembatan",
+    "start": 34.425,
+    "end": 34.898
+  },
+  {
+    "text": "ini",
+    "start": 34.898,
+    "end": 35.169
+  },
+  {
+    "text": "meraih",
+    "start": 35.169,
+    "end": 35.498
+  },
+  {
+    "text": "dua",
+    "start": 35.498,
+    "end": 35.662
+  },
+  {
+    "text": "rekor",
+    "start": 35.662,
+    "end": 35.972
+  },
+  {
+    "text": "MURI,",
+    "start": 35.972,
+    "end": 36.352
+  },
+  {
+    "text": "termasuk",
+    "start": 36.352,
+    "end": 36.826
+  },
+  {
+    "text": "uji",
+    "start": 36.826,
+    "end": 37.097
+  },
+  {
+    "text": "pondasi",
+    "start": 37.097,
+    "end": 37.551
+  },
+  {
+    "text": "empat",
+    "start": 37.551,
+    "end": 37.861
+  },
+  {
+    "text": "ribu",
+    "start": 37.861,
+    "end": 38.151
+  },
+  {
+    "text": "empat",
+    "start": 38.151,
+    "end": 38.46
+  },
+  {
+    "text": "ratus",
+    "start": 38.46,
+    "end": 38.77
+  },
+  {
+    "text": "ton,",
+    "start": 38.77,
+    "end": 39.024
+  },
+  {
+    "text": "dan",
+    "start": 39.024,
+    "end": 39.189
+  },
+  {
+    "text": "kini",
+    "start": 39.189,
+    "end": 39.479
+  },
+  {
+    "text": "dilewati",
+    "start": 39.479,
+    "end": 40.059
+  },
+  {
+    "text": "LRT",
+    "start": 40.059,
+    "end": 40.533
+  },
+  {
+    "text": "tiap",
+    "start": 40.533,
+    "end": 40.716
+  },
+  {
+    "text": "hari.",
+    "start": 40.716,
+    "end": 41.006
+  },
+  {
+    "text": "Pernah",
+    "start": 41.146,
+    "end": 41.464
+  },
+  {
+    "text": "lewat",
+    "start": 41.464,
+    "end": 41.762
+  },
+  {
+    "text": "di",
+    "start": 41.762,
+    "end": 41.902
+  },
+  {
+    "text": "bawahnya?",
+    "start": 41.902,
+    "end": 42.359
+  }
+]

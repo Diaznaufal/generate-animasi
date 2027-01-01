@@ -4,6 +4,7 @@ Centang platform setelah video diunggah. File MP4 hanya ada di komputer ini, tid
 
 | Video | MP4 | Teks unggah | IG | TikTok | YouTube |
 |---|---|---|---|---|---|
+| Longspan LRT Kuningan, Jakarta Selatan — Jembatan Kereta Beton Lengkung 148 Meter Tanpa Tiang Tengah (`pov-3d`) | [MP4](longspan-lrt-kuningan/out/longspan-lrt-kuningan.mp4) | [UPLOAD.md](longspan-lrt-kuningan/UPLOAD.md) | [ ] | [ ] | [ ] |
 | Rel Kereta Bergigi Ambarawa–Bedono, Kab. Semarang — Lokomotif Uap 31 Ton Mendaki Tanjakan 6,5% Lewat Rel Ketiga (`pov-3d`) | [MP4](rel-bergigi-ambarawa-bedono/out/rel-bergigi-ambarawa-bedono.mp4) | [UPLOAD.md](rel-bergigi-ambarawa-bedono/UPLOAD.md) | [ ] | [ ] | [ ] |
 | Sistem Irigasi Dujiangyan, Sichuan — Pengendali Banjir Tanpa Tembok Bendungan Sejak 256 SM (`pov-3d`) | [MP4](sistem-irigasi-dujiangyan/out/sistem-irigasi-dujiangyan.mp4) | [UPLOAD.md](sistem-irigasi-dujiangyan/UPLOAD.md) | [ ] | [ ] | [ ] |
 | Jembatan Akar Bayang, Pesisir Selatan — Jembatan Akar Beringin Hidup yang Makin Tebal Seiring Waktu (`pov-3d`) | [MP4](jembatan-akar-bayang/out/jembatan-akar-bayang.mp4) | [UPLOAD.md](jembatan-akar-bayang/UPLOAD.md) | [ ] | [ ] | [ ] |

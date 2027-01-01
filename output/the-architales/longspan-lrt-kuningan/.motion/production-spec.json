@@ -1,0 +1,1188 @@
+{
+  "project": "Longspan LRT Kuningan — Jembatan Kereta Beton Lengkung 148 Meter Tanpa Tiang Tengah",
+  "version": "1.0.0",
+  "channel": "the-architales",
+  "format": "kisah-sejarah",
+  "staging": "pov-3d",
+  "fps": 30,
+  "composition": {
+    "id": "LongspanLrtKuningan",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "totalDurationFrames": 1295
+  },
+  "cover": {
+    "badge": "THE ARCHITALES",
+    "title": "Longspan LRT Kuningan"
+  },
+  "style": {
+    "selectionPath": ".motion/style-selection.yaml",
+    "directionPath": ".motion/style-direction.md",
+    "tokensPath": ".motion/style-tokens.json",
+    "motionPackage": "explorer-2-5d"
+  },
+  "requiredRemotionSkills": [
+    "remotion-best-practices",
+    "remotion-markup",
+    "remotion-captions",
+    "remotion-render"
+  ],
+  "audio": {
+    "narration": {
+      "file": "public/audio/narration.mp3",
+      "wordTimings": "public/audio/narration-words.json",
+      "manifest": ".motion/audio-manifest.json",
+      "durationSeconds": 42.36,
+      "durationFrames": 1271,
+      "startFrame": 0,
+      "volume": 1,
+      "engine": "edge-tts id-ID-ArdiNeural (rate +0%)",
+      "wordTimingMethod": "edge-tts-sentence-boundary-pause-aligned"
+    },
+    "music": {
+      "file": "public/sfx/bed.mp3",
+      "volume": 0.2
+    },
+    "sfxDir": "public/sfx",
+    "sfxGenerator": "scripts/make-bed.py"
+  },
+  "captions": {
+    "maxWordsPerGroup": 2,
+    "mergeWordsUpToChars": 3,
+    "centerY": 1344,
+    "switchOn": "spoken word start",
+    "stripPunctuation": true,
+    "replacements": [
+      {
+        "words": [
+          "seratus",
+          "empat",
+          "puluh",
+          "delapan",
+          "meter"
+        ],
+        "text": "148 meter"
+      },
+      {
+        "words": [
+          "dua",
+          "ribu",
+          "sembilan",
+          "belas"
+        ],
+        "text": "2019"
+      },
+      {
+        "words": [
+          "sembilan",
+          "ribu",
+          "tujuh",
+          "ratus",
+          "ton"
+        ],
+        "text": "9.700 ton"
+      },
+      {
+        "words": [
+          "seratus",
+          "lima",
+          "belas",
+          "meter"
+        ],
+        "text": "115 meter"
+      },
+      {
+        "words": [
+          "dua",
+          "ember"
+        ],
+        "text": "2 ember"
+      },
+      {
+        "words": [
+          "dua",
+          "rekor",
+          "MURI"
+        ],
+        "text": "2 rekor MURI"
+      },
+      {
+        "words": [
+          "empat",
+          "ribu",
+          "empat",
+          "ratus",
+          "ton"
+        ],
+        "text": "4.400 ton"
+      }
+    ]
+  },
+  "jokeBeats": [],
+  "texture": {
+    "kit": "motion-kit/cinema/Texture.tsx",
+    "paper": 0.4,
+    "line": 0.32,
+    "rough": false,
+    "surfaces": [
+      {
+        "target": "office-walls-and-concrete-viaduct",
+        "layers": [
+          "plaster",
+          "stone"
+        ]
+      },
+      {
+        "target": "toll-asphalt-and-work-floor",
+        "layers": [
+          "patches",
+          "sand"
+        ]
+      },
+      {
+        "target": "drafting-desk-pikulan-and-barriers",
+        "layers": [
+          "wood",
+          "woodV"
+        ]
+      },
+      {
+        "target": "blueprint-cloth-and-project-banners",
+        "layers": [
+          "fabric"
+        ]
+      },
+      {
+        "target": "median-greenery-and-city-foliage",
+        "layers": [
+          "grass",
+          "leaf"
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S01_Hook_JembatanLengkungTol",
+      "startFrame": 0,
+      "durationInFrames": 155,
+      "wordsFrom": 0,
+      "componentPath": "src/scenes/S01HookJembatanLengkungTol.tsx",
+      "beat": "Beat 1 — Inversion Hook",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:kuningan-curved-longspan-3d",
+        "new:lrt-jabodebek-train-3d",
+        "kit:Person(modern-project-engineer)"
+      ],
+      "light": "warm",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "puppet-sway",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S01a",
+          "start": 0,
+          "end": 3.43,
+          "drift": 2.2,
+          "focus": 36,
+          "dof": 0.16,
+          "keys": [
+            {
+              "at": 0,
+              "pos": [
+                -5.8,
+                2,
+                -22.5
+              ],
+              "target": [
+                1.5,
+                13.5,
+                12
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 103,
+              "pos": [
+                -4.6,
+                2.5,
+                -18.5
+              ],
+              "target": [
+                2,
+                14.5,
+                14
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S01b",
+          "start": 3.43,
+          "end": 5.17,
+          "drift": 1.8,
+          "focus": 45,
+          "dof": 0.15,
+          "keys": [
+            {
+              "at": 103,
+              "pos": [
+                24,
+                8.2,
+                -32
+              ],
+              "target": [
+                -2,
+                11.5,
+                8
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 155,
+              "pos": [
+                21,
+                9,
+                -28
+              ],
+              "target": [
+                -2,
+                12,
+                9
+              ],
+              "ease": "settle"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "cut",
+        "reason": "Potong langsung pada ketukan dari bentang kosong 148 m tanpa tiang tengah ke meja peta Simpang Kuningan S02."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 240,
+            "radius": 340,
+            "color": "#FFE2A8",
+            "kind": "glow",
+            "source": "sunlight over Simpang Kuningan intersection"
+          },
+          {
+            "x": 560,
+            "y": 260,
+            "radius": 280,
+            "color": "#F4B62F",
+            "kind": "glow",
+            "source": "sunlight glint along level-4 curved concrete viaduct"
+          }
+        ],
+        "rays": [
+          {
+            "x": 540,
+            "y": 210,
+            "angle": 102,
+            "length": 1360,
+            "spread": 28,
+            "count": 5,
+            "color": "#FFE2A8",
+            "intensity": 0.32,
+            "source": "Jakarta midday sunlight rays"
+          }
+        ],
+        "beats": [
+          {
+            "at": 107,
+            "kind": "sweep",
+            "color": "#F4B62F",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 2.2,
+      "impacts": [],
+      "ambient": [
+        "clouds drift over Kuningan towers",
+        "toll traffic flows beneath viaduct",
+        "LRT Jabodebek glides along curve"
+      ]
+    },
+    {
+      "id": "S02_Lokasi_SimpangKuningan2019",
+      "startFrame": 155,
+      "durationInFrames": 366,
+      "wordsFrom": 161,
+      "componentPath": "src/scenes/S02LokasiSimpangKuningan2019.tsx",
+      "beat": "Beat 2 — Peta Simpang Kuningan, Arvilla Delitriana & Skala 9.688,8 Ton",
+      "archetypeId": "close-up-detail",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:kuningan-map-drafting-table-3d",
+        "new:longspan-curve-scale-panorama-3d"
+      ],
+      "light": "warm",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "puppet-sway"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S02a",
+          "start": 5.17,
+          "end": 13,
+          "drift": 1.5,
+          "focus": 2.8,
+          "dof": 0.28,
+          "keys": [
+            {
+              "at": 155,
+              "pos": [
+                1.1,
+                2.15,
+                -2.5
+              ],
+              "target": [
+                3,
+                0.78,
+                -0.4
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 390,
+              "pos": [
+                1.55,
+                1.9,
+                -1.95
+              ],
+              "target": [
+                3,
+                0.78,
+                -0.4
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S02b",
+          "start": 13,
+          "end": 17.37,
+          "drift": 2,
+          "focus": 56,
+          "dof": 0.14,
+          "keys": [
+            {
+              "at": 390,
+              "pos": [
+                -26,
+                26,
+                -40
+              ],
+              "target": [
+                2,
+                14,
+                10
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 521,
+              "pos": [
+                -20,
+                27.5,
+                -34
+              ],
+              "target": [
+                2,
+                14.5,
+                11
+              ],
+              "ease": "settle"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 12,
+        "reason": "Peralihan suasana dari skala 9.688,8 ton dan radius 115 m menuju ancaman kepadatan 4 lapis jalan dan gaya puntir Beat 3."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          }
+        ],
+        "lights": [
+          {
+            "x": 480,
+            "y": 310,
+            "radius": 300,
+            "color": "#FFF3C8",
+            "kind": "glow",
+            "source": "engineering drafting room desk lamp"
+          },
+          {
+            "x": 540,
+            "y": 230,
+            "radius": 340,
+            "color": "#FFE2A8",
+            "kind": "glow",
+            "source": "midday sun over Kuningan skyline"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 50,
+            "kind": "pulse",
+            "color": "#F4B62F",
+            "length": 18
+          }
+        ]
+      },
+      "drift": 2,
+      "impacts": [],
+      "ambient": [
+        "map pin pulse at Simpang Kuningan",
+        "drafting room window dust motes",
+        "city toll cars moving beneath curve"
+      ]
+    },
+    {
+      "id": "S03_Ancaman_EmpatLapisTorsi",
+      "startFrame": 509,
+      "durationInFrames": 218,
+      "wordsFrom": 515,
+      "componentPath": "src/scenes/S03AncamanEmpatLapisTorsi.tsx",
+      "beat": "Beat 3 — Persimpangan 4 Lapis Padat & Gaya Puntir (Torsi)",
+      "archetypeId": "comparison",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "flow-arrow-connector",
+        "new:four-level-intersection-stack-3d",
+        "new:curved-box-torsion-arrows-3d"
+      ],
+      "light": "night",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "pulse-ripple",
+        "kinetic-whip",
+        "spring-pop"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S03a",
+          "start": 16.97,
+          "end": 20.3,
+          "drift": 3.4,
+          "focus": 31,
+          "dof": 0.18,
+          "keys": [
+            {
+              "at": 509,
+              "pos": [
+                18,
+                14.5,
+                -24
+              ],
+              "target": [
+                -1,
+                7.5,
+                4
+              ],
+              "roll": -2,
+              "ease": "glide"
+            },
+            {
+              "at": 609,
+              "pos": [
+                15.5,
+                13.2,
+                -20
+              ],
+              "target": [
+                -1,
+                7,
+                4.5
+              ],
+              "roll": 1.5,
+              "ease": "snap"
+            }
+          ]
+        },
+        {
+          "id": "S03b",
+          "start": 20.3,
+          "end": 24.23,
+          "drift": 3.8,
+          "focus": 13,
+          "dof": 0.22,
+          "keys": [
+            {
+              "at": 609,
+              "pos": [
+                -9.5,
+                17.5,
+                -8
+              ],
+              "target": [
+                1,
+                16.5,
+                2.5
+              ],
+              "roll": -3.2,
+              "ease": "glide"
+            },
+            {
+              "at": 727,
+              "pos": [
+                -7.8,
+                16.8,
+                -5.8
+              ],
+              "target": [
+                1,
+                16.2,
+                3
+              ],
+              "roll": 2.8,
+              "ease": "snap"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "iris",
+        "origin": [
+          0.5,
+          0.5
+        ],
+        "durationInFrames": 18,
+        "reason": "Bukaan iris dari pusat boks beton terpuntir menuju ruang peraga pikulan dua ember S04."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "tension"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 250,
+            "radius": 320,
+            "color": "#93C5FD",
+            "kind": "glow",
+            "source": "overcast dark Jakarta sky over congested intersection"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 156,
+            "kind": "flash",
+            "color": "#EF4444",
+            "length": 14
+          }
+        ]
+      },
+      "drift": 3.8,
+      "impacts": [
+        156
+      ],
+      "ambient": [
+        "dense toll headlights streaming across 4 levels",
+        "red circular torsion arrows pulsing",
+        "crossed-out center pier warning"
+      ]
+    },
+    {
+      "id": "S04_Rahasia_BalancedCantileverPrategang",
+      "startFrame": 709,
+      "durationInFrames": 317,
+      "wordsFrom": 716,
+      "componentPath": "src/scenes/S04RahasiaBalancedCantileverPrategang.tsx",
+      "beat": "Beat 4 — Analogi Pikulan, Balanced Cantilever & Kabel Baja Prategang",
+      "archetypeId": "cutaway",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "flow-arrow-connector",
+        "product-ui-panel",
+        "new:pikulan-two-buckets-analogy-3d",
+        "new:balanced-cantilever-casting-3d",
+        "new:box-girder-prestress-tendons-cutaway-3d",
+        "new:pier-vertical-tendons-lock-3d"
+      ],
+      "light": "night",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S04a",
+          "start": 23.63,
+          "end": 26.9,
+          "drift": 1.5,
+          "focus": 4.8,
+          "dof": 0.24,
+          "keys": [
+            {
+              "at": 709,
+              "pos": [
+                2.8,
+                1.75,
+                -4.6
+              ],
+              "target": [
+                0,
+                1.25,
+                0
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 807,
+              "pos": [
+                2.2,
+                1.65,
+                -3.8
+              ],
+              "target": [
+                0,
+                1.25,
+                0
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S04b",
+          "start": 26.9,
+          "end": 30.67,
+          "drift": 1.8,
+          "focus": 44,
+          "dof": 0.16,
+          "keys": [
+            {
+              "at": 807,
+              "pos": [
+                -22,
+                18.5,
+                -34
+              ],
+              "target": [
+                2,
+                14,
+                8
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 920,
+              "pos": [
+                -17.5,
+                17.8,
+                -28
+              ],
+              "target": [
+                2,
+                14.5,
+                9
+              ],
+              "ease": "snap"
+            }
+          ]
+        },
+        {
+          "id": "S04c",
+          "start": 30.67,
+          "end": 32.4,
+          "drift": 1.6,
+          "focus": 6.2,
+          "dof": 0.24,
+          "keys": [
+            {
+              "at": 920,
+              "pos": [
+                4.6,
+                2.45,
+                -5.2
+              ],
+              "target": [
+                0,
+                1.6,
+                0
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 972,
+              "pos": [
+                3.6,
+                2.25,
+                -4
+              ],
+              "target": [
+                0,
+                1.6,
+                0
+              ],
+              "ease": "snap"
+            }
+          ]
+        },
+        {
+          "id": "S04d",
+          "start": 32.4,
+          "end": 34.2,
+          "drift": 1.6,
+          "focus": 24,
+          "dof": 0.18,
+          "keys": [
+            {
+              "at": 972,
+              "pos": [
+                -14,
+                10.5,
+                -18
+              ],
+              "target": [
+                1.5,
+                14,
+                3
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1026,
+              "pos": [
+                -11.5,
+                11.2,
+                -15
+              ],
+              "target": [
+                1.5,
+                14.2,
+                3.5
+              ],
+              "ease": "settle"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "light-leak",
+        "reason": "Sapuan cahaya senja keemasan membawa penonton menuju prestasi dua Rekor MURI dan LRT aktif di S05."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "aha"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 240,
+            "radius": 340,
+            "color": "#38BDF8",
+            "kind": "glow",
+            "source": "analytical cutaway key light on prestressing cables"
+          }
+        ],
+        "rays": [
+          {
+            "x": 540,
+            "y": 220,
+            "angle": 96,
+            "length": 1320,
+            "spread": 26,
+            "count": 4,
+            "color": "#BAE6FD",
+            "intensity": 0.3,
+            "source": "engineering cutaway inspection rays"
+          }
+        ],
+        "beats": [
+          {
+            "at": 182,
+            "kind": "pulse",
+            "color": "#22C55E",
+            "length": 18
+          },
+          {
+            "at": 282,
+            "kind": "sweep",
+            "color": "#F4B62F",
+            "length": 18
+          }
+        ]
+      },
+      "drift": 1.8,
+      "impacts": [],
+      "ambient": [
+        "twin water buckets gently balancing on pikulan",
+        "form travelers casting symmetric concrete segments over active traffic",
+        "golden-cyan tension glow pulsing along prestressing tendons"
+      ]
+    },
+    {
+      "id": "S05_Warisan_RekorMuriLrtKuningan",
+      "startFrame": 1026,
+      "durationInFrames": 269,
+      "wordsFrom": 1033,
+      "componentPath": "src/scenes/S05WarisanRekorMuriLrtKuningan.tsx",
+      "beat": "Beat 5 — Dua Rekor MURI, Uji Pondasi 4.400 Ton & Payoff Senja",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:kuningan-muri-monument-overpass-3d",
+        "new:lrt-golden-hour-curve-panorama-3d",
+        "kit:Person(modern-project-engineer)"
+      ],
+      "light": "gold",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "staggered-cascade",
+        "spring-pop",
+        "puppet-sway"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S05a",
+          "start": 34.2,
+          "end": 38.9,
+          "drift": 1.5,
+          "focus": 25,
+          "dof": 0.2,
+          "keys": [
+            {
+              "at": 1026,
+              "pos": [
+                8.4,
+                8.4,
+                -18.5
+              ],
+              "target": [
+                0.5,
+                13.5,
+                6
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1167,
+              "pos": [
+                7.2,
+                8.8,
+                -16.8
+              ],
+              "target": [
+                0.5,
+                14,
+                7.5
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S05b",
+          "start": 38.9,
+          "end": 43.17,
+          "drift": 1.5,
+          "focus": 55,
+          "dof": 0.14,
+          "keys": [
+            {
+              "at": 1167,
+              "pos": [
+                -20,
+                21,
+                -34
+              ],
+              "target": [
+                2,
+                14.5,
+                10
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1271,
+              "pos": [
+                -27.5,
+                24.5,
+                -44
+              ],
+              "target": [
+                2,
+                15,
+                12
+              ],
+              "ease": "settle"
+            },
+            {
+              "at": 1295,
+              "pos": [
+                -28.5,
+                25,
+                -45.5
+              ],
+              "target": [
+                2,
+                15.2,
+                12.5
+              ],
+              "ease": "glide"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": null,
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "gold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 230,
+            "radius": 360,
+            "color": "#FFDD8A",
+            "kind": "glow",
+            "source": "warm Jakarta sunset light over Kuningan towers"
+          }
+        ],
+        "rays": [
+          {
+            "x": 520,
+            "y": 205,
+            "angle": 112,
+            "length": 1420,
+            "spread": 32,
+            "count": 5,
+            "color": "#FFDD8A",
+            "intensity": 0.42,
+            "source": "golden twilight city rays"
+          }
+        ],
+        "beats": [
+          {
+            "at": 231,
+            "kind": "pulse",
+            "color": "#FFDD8A",
+            "length": 24
+          }
+        ]
+      },
+      "drift": 1.5,
+      "impacts": [],
+      "ambient": [
+        "warm golden reflections across Kuningan office glass",
+        "LRT Jabodebek gliding smoothly over glowing evening traffic",
+        "golden dusk dust drifting over viaduct"
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "name": "city-toll-traffic-loop",
+      "atFrame": 0,
+      "volume": 0.06
+    },
+    {
+      "name": "lrt-glide-whoosh",
+      "atFrame": 83,
+      "volume": 0.17
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 103,
+      "volume": 0.16
+    },
+    {
+      "name": "sparkle",
+      "atFrame": 135,
+      "volume": 0.3
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 157,
+      "volume": 0.16
+    },
+    {
+      "name": "ping",
+      "atFrame": 205,
+      "volume": 0.3
+    },
+    {
+      "name": "tap",
+      "atFrame": 350,
+      "volume": 0.26
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 390,
+      "volume": 0.17
+    },
+    {
+      "name": "concrete-weight-swell",
+      "atFrame": 396,
+      "volume": 0.16
+    },
+    {
+      "name": "tick",
+      "atFrame": 466,
+      "volume": 0.28
+    },
+    {
+      "name": "heavy-traffic-hum-loop",
+      "atFrame": 511,
+      "volume": 0.07
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 525,
+      "volume": 0.16
+    },
+    {
+      "name": "pulse",
+      "atFrame": 593,
+      "volume": 0.31
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 609,
+      "volume": 0.16
+    },
+    {
+      "name": "torsion-creak-snap",
+      "atFrame": 661,
+      "volume": 0.32
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 713,
+      "volume": 0.16
+    },
+    {
+      "name": "rattle",
+      "atFrame": 763,
+      "volume": 0.27
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 807,
+      "volume": 0.16
+    },
+    {
+      "name": "tap",
+      "atFrame": 837,
+      "volume": 0.28
+    },
+    {
+      "name": "cantilever-join-chime",
+      "atFrame": 891,
+      "volume": 0.33
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 920,
+      "volume": 0.17
+    },
+    {
+      "name": "tendon-pull-zing",
+      "atFrame": 942,
+      "volume": 0.32
+    },
+    {
+      "name": "pier-tendon-lock",
+      "atFrame": 991,
+      "volume": 0.31
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1029,
+      "volume": 0.17
+    },
+    {
+      "name": "golden-lrt-loop",
+      "atFrame": 1054,
+      "volume": 0.05
+    },
+    {
+      "name": "sparkle",
+      "atFrame": 1079,
+      "volume": 0.31
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 1167,
+      "volume": 0.15
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1257,
+      "volume": 0.17
+    }
+  ]
+}
