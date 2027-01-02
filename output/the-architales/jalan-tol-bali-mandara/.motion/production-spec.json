@@ -1,0 +1,1184 @@
+{
+  "project": "Jalan Tol Bali Mandara — Tol di Tengah Laut dengan Jalur Motor dan Sensor Angin",
+  "version": "1.0.0",
+  "channel": "the-architales",
+  "format": "kisah-sejarah",
+  "staging": "pov-3d",
+  "fps": 30,
+  "composition": {
+    "id": "JalanTolBaliMandara",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "totalDurationFrames": 1305
+  },
+  "cover": {
+    "badge": "THE ARCHITALES",
+    "title": "Tol Laut Bali Mandara"
+  },
+  "style": {
+    "selectionPath": ".motion/style-selection.yaml",
+    "directionPath": ".motion/style-direction.md",
+    "tokensPath": ".motion/style-tokens.json",
+    "motionPackage": "explorer-2-5d"
+  },
+  "requiredRemotionSkills": [
+    "remotion-best-practices",
+    "remotion-markup",
+    "remotion-captions",
+    "remotion-render"
+  ],
+  "audio": {
+    "narration": {
+      "file": "public/audio/narration.mp3",
+      "wordTimings": "public/audio/narration-words.json",
+      "manifest": ".motion/audio-manifest.json",
+      "durationSeconds": 42.7,
+      "durationFrames": 1281,
+      "startFrame": 0,
+      "volume": 1,
+      "engine": "edge-tts id-ID-ArdiNeural (rate +0%)",
+      "wordTimingMethod": "edge-tts-sentence-boundary-pause-aligned"
+    },
+    "music": {
+      "file": "public/sfx/bed.mp3",
+      "volume": 0.2
+    },
+    "sfxDir": "public/sfx",
+    "sfxGenerator": "scripts/make-bed.py"
+  },
+  "captions": {
+    "maxWordsPerGroup": 2,
+    "mergeWordsUpToChars": 3,
+    "centerY": 1344,
+    "switchOn": "spoken word start",
+    "stripPunctuation": true,
+    "replacements": [
+      {
+        "words": [
+          "dua",
+          "ribu",
+          "tiga",
+          "belas"
+        ],
+        "text": "2013"
+      },
+      {
+        "words": [
+          "dua",
+          "belas",
+          "koma",
+          "tujuh",
+          "kilometer"
+        ],
+        "text": "12,7 km"
+      },
+      {
+        "words": [
+          "empat",
+          "belas",
+          "ribu"
+        ],
+        "text": "14.000"
+      },
+      {
+        "words": [
+          "empat",
+          "belas",
+          "bulan"
+        ],
+        "text": "14 bulan"
+      },
+      {
+        "words": [
+          "empat",
+          "puluh",
+          "kilometer",
+          "per",
+          "jam"
+        ],
+        "text": "40 km/jam"
+      },
+      {
+        "words": [
+          "delapan",
+          "puluh"
+        ],
+        "text": "80 km/jam"
+      },
+      {
+        "words": [
+          "sepuluh",
+          "tahun"
+        ],
+        "text": "10 tahun"
+      }
+    ]
+  },
+  "jokeBeats": [],
+  "texture": {
+    "kit": "motion-kit/cinema/Texture.tsx",
+    "paper": 0.4,
+    "line": 0.32,
+    "rough": false,
+    "surfaces": [
+      {
+        "target": "control-room-walls-and-concrete-piles",
+        "layers": [
+          "plaster",
+          "stone"
+        ]
+      },
+      {
+        "target": "toll-asphalt-and-seabed-sand",
+        "layers": [
+          "patches",
+          "sand"
+        ]
+      },
+      {
+        "target": "map-desk-stilt-house-and-gate-railings",
+        "layers": [
+          "wood",
+          "woodV"
+        ]
+      },
+      {
+        "target": "map-cloth-and-wind-flags",
+        "layers": [
+          "fabric"
+        ]
+      },
+      {
+        "target": "benoa-mangrove-and-coastal-grass",
+        "layers": [
+          "grass",
+          "leaf"
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S01_Hook_TolLautJalurMotor",
+      "startFrame": 0,
+      "durationInFrames": 175,
+      "wordsFrom": 0,
+      "componentPath": "src/scenes/S01HookTolLautJalurMotor.tsx",
+      "beat": "Beat 1 — Inversion Hook",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:bali-mandara-sea-toll-3d",
+        "new:motorcycle-lane-anemometer-gate-3d",
+        "kit:Person(modern-rider)"
+      ],
+      "light": "warm",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "puppet-sway",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S01a",
+          "start": 0,
+          "end": 3.4,
+          "drift": 2.2,
+          "focus": 18,
+          "dof": 0.16,
+          "keys": [
+            {
+              "at": 0,
+              "pos": [
+                -4.2,
+                1.55,
+                -10.5
+              ],
+              "target": [
+                0.5,
+                1.35,
+                8
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 102,
+              "pos": [
+                -3.6,
+                1.7,
+                -8.2
+              ],
+              "target": [
+                0.8,
+                1.4,
+                10
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S01b",
+          "start": 3.4,
+          "end": 5.83,
+          "drift": 2,
+          "focus": 15,
+          "dof": 0.18,
+          "keys": [
+            {
+              "at": 102,
+              "pos": [
+                7.8,
+                4.6,
+                -15
+              ],
+              "target": [
+                0.5,
+                2.2,
+                0
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 175,
+              "pos": [
+                6.2,
+                4.2,
+                -12
+              ],
+              "target": [
+                0.5,
+                2.1,
+                0.5
+              ],
+              "ease": "snap"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "cut",
+        "reason": "Potong langsung pada ketukan dari gerbang sensor angin S01 menuju meja peta Teluk Benoa di pos pantau S02."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 240,
+            "radius": 340,
+            "color": "#FFE2A8",
+            "kind": "glow",
+            "source": "Bali tropical midday sunlight over Teluk Benoa"
+          },
+          {
+            "x": 580,
+            "y": 290,
+            "radius": 260,
+            "color": "#F4B62F",
+            "kind": "glow",
+            "source": "sea glare along motorcycle lane and toll gate"
+          }
+        ],
+        "rays": [
+          {
+            "x": 540,
+            "y": 210,
+            "angle": 102,
+            "length": 1360,
+            "spread": 28,
+            "count": 5,
+            "color": "#FFE2A8",
+            "intensity": 0.32,
+            "source": "coastal midday sun rays"
+          }
+        ],
+        "beats": [
+          {
+            "at": 106,
+            "kind": "sweep",
+            "color": "#F4B62F",
+            "length": 16
+          }
+        ]
+      },
+      "drift": 2.2,
+      "impacts": [],
+      "ambient": [
+        "coastal clouds drifting in daySky",
+        "Teluk Benoa waves rippling beside deck",
+        "anemometer cups spinning and wind flag fluttering"
+      ]
+    },
+    {
+      "id": "S02_Lokasi_TelukBenoa2013",
+      "startFrame": 175,
+      "durationInFrames": 279,
+      "wordsFrom": 182,
+      "componentPath": "src/scenes/S02LokasiTelukBenoa2013.tsx",
+      "beat": "Beat 2 — Peta Teluk Benoa, Peresmian 2013 & Bentang 12,7 km",
+      "archetypeId": "close-up-detail",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "room-module-basic",
+        "new:teluk-benoa-map-table-3d",
+        "new:bali-mandara-12-7km-panorama-3d"
+      ],
+      "light": "warm",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "puppet-sway"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S02a",
+          "start": 5.83,
+          "end": 11.6,
+          "drift": 1.5,
+          "focus": 2.8,
+          "dof": 0.28,
+          "keys": [
+            {
+              "at": 175,
+              "pos": [
+                1.1,
+                2.1,
+                -2.4
+              ],
+              "target": [
+                3,
+                0.78,
+                -0.4
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 348,
+              "pos": [
+                1.55,
+                1.85,
+                -1.85
+              ],
+              "target": [
+                3,
+                0.78,
+                -0.4
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S02b",
+          "start": 11.6,
+          "end": 15.13,
+          "drift": 2,
+          "focus": 55,
+          "dof": 0.14,
+          "keys": [
+            {
+              "at": 348,
+              "pos": [
+                -24,
+                19.5,
+                -38
+              ],
+              "target": [
+                1,
+                3,
+                14
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 454,
+              "pos": [
+                -18.5,
+                21,
+                -32
+              ],
+              "target": [
+                1,
+                3.2,
+                16
+              ],
+              "ease": "settle"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 12,
+        "reason": "Peralihan suasana dari panorama laut cerah 12,7 km menuju ancaman timbunan, korosi air garam, dan angin laut Beat 3."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          }
+        ],
+        "lights": [
+          {
+            "x": 480,
+            "y": 310,
+            "radius": 300,
+            "color": "#FFF3C8",
+            "kind": "glow",
+            "source": "control room desk lamp over Teluk Benoa map"
+          },
+          {
+            "x": 540,
+            "y": 230,
+            "radius": 340,
+            "color": "#FFE2A8",
+            "kind": "glow",
+            "source": "midday sun across Teluk Benoa bay"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 64,
+            "kind": "pulse",
+            "color": "#F4B62F",
+            "length": 18
+          }
+        ]
+      },
+      "drift": 2,
+      "impacts": [],
+      "ambient": [
+        "map pin pulse at Teluk Benoa",
+        "control room dust motes",
+        "sea waves and vehicles along 12.7 km span"
+      ]
+    },
+    {
+      "id": "S03_Ancaman_TimbunanKorosiAngin",
+      "startFrame": 442,
+      "durationInFrames": 235,
+      "wordsFrom": 448,
+      "componentPath": "src/scenes/S03AncamanTimbunanKorosiAngin.tsx",
+      "beat": "Beat 3 — Ancaman Timbunan, Korosi Air Garam & Angin Laut",
+      "archetypeId": "comparison",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "flow-arrow-connector",
+        "new:reclamation-blockage-corrosion-3d",
+        "new:sea-crosswind-rider-3d"
+      ],
+      "light": "night",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "pulse-ripple",
+        "kinetic-whip",
+        "spring-pop"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S03a",
+          "start": 14.73,
+          "end": 19.13,
+          "drift": 3.4,
+          "focus": 21,
+          "dof": 0.18,
+          "keys": [
+            {
+              "at": 442,
+              "pos": [
+                11.5,
+                4.2,
+                -16
+              ],
+              "target": [
+                -1,
+                1.6,
+                2
+              ],
+              "roll": -2,
+              "ease": "glide"
+            },
+            {
+              "at": 574,
+              "pos": [
+                9,
+                3.6,
+                -12.5
+              ],
+              "target": [
+                -1,
+                1.5,
+                2.5
+              ],
+              "roll": 1.5,
+              "ease": "snap"
+            }
+          ]
+        },
+        {
+          "id": "S03b",
+          "start": 19.13,
+          "end": 22.57,
+          "drift": 3.8,
+          "focus": 10,
+          "dof": 0.22,
+          "keys": [
+            {
+              "at": 574,
+              "pos": [
+                -6.8,
+                2.3,
+                -6.5
+              ],
+              "target": [
+                0.6,
+                1.5,
+                2
+              ],
+              "roll": -3.2,
+              "ease": "glide"
+            },
+            {
+              "at": 677,
+              "pos": [
+                -5.2,
+                2.1,
+                -4.6
+              ],
+              "target": [
+                0.8,
+                1.45,
+                2.5
+              ],
+              "roll": 2.8,
+              "ease": "snap"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "iris",
+        "origin": [
+          0.5,
+          0.5
+        ],
+        "durationInFrames": 18,
+        "reason": "Bukaan iris dari pusat adegan terpaan angin menuju peraga rumah panggung pesisir S04."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "tension"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 250,
+            "radius": 320,
+            "color": "#93C5FD",
+            "kind": "glow",
+            "source": "stormy overcast coastal sky over Teluk Benoa"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 143,
+            "kind": "flash",
+            "color": "#EF4444",
+            "length": 14
+          }
+        ]
+      },
+      "drift": 3.8,
+      "impacts": [
+        143
+      ],
+      "ambient": [
+        "dark churning bay waves",
+        "salt corrosion speckles on concrete",
+        "crosswind streaks buffeting motorcycle"
+      ]
+    },
+    {
+      "id": "S04_Rahasia_TiangPancangAnemometer",
+      "startFrame": 659,
+      "durationInFrames": 431,
+      "wordsFrom": 666,
+      "componentPath": "src/scenes/S04RahasiaTiangPancangAnemometer.tsx",
+      "beat": "Beat 4 — Analogi Rumah Panggung, 13.991 Tiang, Antikorosi & Anemometer",
+      "archetypeId": "cutaway",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "flow-arrow-connector",
+        "product-ui-panel",
+        "new:coastal-stilt-house-analogy-3d",
+        "new:underdeck-13991-piles-sea-3d",
+        "new:pile-anticorrosion-coating-cutaway-3d",
+        "new:toll-gate-anemometer-panel-3d"
+      ],
+      "light": "night",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "spring-pop",
+        "staggered-cascade",
+        "pulse-ripple"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S04a",
+          "start": 21.97,
+          "end": 24.3,
+          "drift": 1.5,
+          "focus": 4.8,
+          "dof": 0.24,
+          "keys": [
+            {
+              "at": 659,
+              "pos": [
+                2.8,
+                1.8,
+                -4.6
+              ],
+              "target": [
+                0,
+                1.15,
+                0
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 729,
+              "pos": [
+                2.2,
+                1.65,
+                -3.7
+              ],
+              "target": [
+                0,
+                1.15,
+                0
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S04b",
+          "start": 24.3,
+          "end": 25.8,
+          "drift": 1.8,
+          "focus": 35,
+          "dof": 0.16,
+          "keys": [
+            {
+              "at": 729,
+              "pos": [
+                -12.5,
+                2.4,
+                -22
+              ],
+              "target": [
+                1.5,
+                2.6,
+                12
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 774,
+              "pos": [
+                -9,
+                2.9,
+                -17.5
+              ],
+              "target": [
+                1.5,
+                2.8,
+                14
+              ],
+              "ease": "snap"
+            }
+          ]
+        },
+        {
+          "id": "S04c",
+          "start": 25.8,
+          "end": 29.27,
+          "drift": 1.6,
+          "focus": 5.5,
+          "dof": 0.24,
+          "keys": [
+            {
+              "at": 774,
+              "pos": [
+                3.8,
+                2.1,
+                -4.5
+              ],
+              "target": [
+                0,
+                1.4,
+                0
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 878,
+              "pos": [
+                3,
+                1.95,
+                -3.4
+              ],
+              "target": [
+                0,
+                1.4,
+                0
+              ],
+              "ease": "snap"
+            }
+          ]
+        },
+        {
+          "id": "S04d",
+          "start": 29.27,
+          "end": 36.33,
+          "drift": 1.6,
+          "focus": 16,
+          "dof": 0.18,
+          "keys": [
+            {
+              "at": 878,
+              "pos": [
+                -9.2,
+                3.6,
+                -12.5
+              ],
+              "target": [
+                1.2,
+                2.2,
+                1.5
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1090,
+              "pos": [
+                -7.4,
+                3.8,
+                -10.2
+              ],
+              "target": [
+                1.2,
+                2.3,
+                1.8
+              ],
+              "ease": "settle"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": {
+        "type": "light-leak",
+        "reason": "Sapuan cahaya senja keemasan Bali membawa penonton menuju lebih dari satu dekade operasi tol di S05."
+      },
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "aha"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 240,
+            "radius": 340,
+            "color": "#38BDF8",
+            "kind": "glow",
+            "source": "analytical sea light under pile slab and anemometer panel"
+          }
+        ],
+        "rays": [
+          {
+            "x": 540,
+            "y": 220,
+            "angle": 96,
+            "length": 1320,
+            "spread": 26,
+            "count": 4,
+            "color": "#BAE6FD",
+            "intensity": 0.3,
+            "source": "engineering cutaway inspection rays"
+          }
+        ],
+        "beats": [
+          {
+            "at": 130,
+            "kind": "pulse",
+            "color": "#22C55E",
+            "length": 18
+          },
+          {
+            "at": 380,
+            "kind": "sweep",
+            "color": "#F59E0B",
+            "length": 18
+          }
+        ]
+      },
+      "drift": 1.8,
+      "impacts": [],
+      "ambient": [
+        "smooth tidal current flowing under stilt house and piles",
+        "glowing anti-corrosion coating repelling salt",
+        "spinning anemometer and blinking gate threshold lights"
+      ]
+    },
+    {
+      "id": "S05_Warisan_TolLautBaliMandara",
+      "startFrame": 1090,
+      "durationInFrames": 215,
+      "wordsFrom": 1097,
+      "componentPath": "src/scenes/S05WarisanTolLautBaliMandara.tsx",
+      "beat": "Beat 5 — Lebih dari 10 Tahun Operasi & Payoff Senja Bali",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "assetIds": [
+        "building-shell-basic",
+        "new:bali-mandara-golden-hour-traffic-3d",
+        "new:teluk-benoa-sunset-panorama-3d",
+        "kit:Person(modern-rider)"
+      ],
+      "light": "gold",
+      "cameraPreset": "none",
+      "objectMotionPresets": [
+        "staggered-cascade",
+        "spring-pop",
+        "puppet-sway"
+      ],
+      "cameraKeys": [],
+      "shots": [
+        {
+          "id": "S05a",
+          "start": 36.33,
+          "end": 40.1,
+          "drift": 1.5,
+          "focus": 18,
+          "dof": 0.2,
+          "keys": [
+            {
+              "at": 1090,
+              "pos": [
+                6.8,
+                2.4,
+                -12
+              ],
+              "target": [
+                -0.5,
+                1.7,
+                5
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1203,
+              "pos": [
+                5.6,
+                2.6,
+                -10.2
+              ],
+              "target": [
+                -0.5,
+                1.8,
+                6
+              ],
+              "ease": "settle"
+            }
+          ]
+        },
+        {
+          "id": "S05b",
+          "start": 40.1,
+          "end": 43.5,
+          "drift": 1.5,
+          "focus": 48,
+          "dof": 0.14,
+          "keys": [
+            {
+              "at": 1203,
+              "pos": [
+                -18,
+                15.5,
+                -30
+              ],
+              "target": [
+                1,
+                3.5,
+                12
+              ],
+              "ease": "glide"
+            },
+            {
+              "at": 1281,
+              "pos": [
+                -25.5,
+                19,
+                -40.5
+              ],
+              "target": [
+                1,
+                3.8,
+                14
+              ],
+              "ease": "settle"
+            },
+            {
+              "at": 1305,
+              "pos": [
+                -26.5,
+                19.5,
+                -42
+              ],
+              "target": [
+                1,
+                3.9,
+                14.5
+              ],
+              "ease": "glide"
+            }
+          ]
+        }
+      ],
+      "focusPulls": [],
+      "transition": null,
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "gold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 540,
+            "y": 230,
+            "radius": 360,
+            "color": "#FFDD8A",
+            "kind": "glow",
+            "source": "warm Bali sunset over Teluk Benoa"
+          }
+        ],
+        "rays": [
+          {
+            "x": 520,
+            "y": 205,
+            "angle": 112,
+            "length": 1420,
+            "spread": 32,
+            "count": 5,
+            "color": "#FFDD8A",
+            "intensity": 0.42,
+            "source": "golden twilight coastal rays"
+          }
+        ],
+        "beats": [
+          {
+            "at": 145,
+            "kind": "pulse",
+            "color": "#FFDD8A",
+            "length": 24
+          }
+        ]
+      },
+      "drift": 1.5,
+      "impacts": [],
+      "ambient": [
+        "golden sunset shimmer across Teluk Benoa",
+        "motorcycles and cars cruising smoothly side by side",
+        "warm sunset clouds drifting over Bali horizon"
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "name": "sea-breeze-traffic-loop",
+      "atFrame": 0,
+      "volume": 0.045
+    },
+    {
+      "name": "moto-pass-whoosh",
+      "atFrame": 73,
+      "volume": 0.16
+    },
+    {
+      "name": "anemometer-whir",
+      "atFrame": 102,
+      "volume": 0.17
+    },
+    {
+      "name": "clunk",
+      "atFrame": 109,
+      "volume": 0.32
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 177,
+      "volume": 0.16
+    },
+    {
+      "name": "ping",
+      "atFrame": 239,
+      "volume": 0.3
+    },
+    {
+      "name": "tap",
+      "atFrame": 304,
+      "volume": 0.26
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 348,
+      "volume": 0.17
+    },
+    {
+      "name": "sparkle",
+      "atFrame": 393,
+      "volume": 0.3
+    },
+    {
+      "name": "storm-waves-loop",
+      "atFrame": 444,
+      "volume": 0.05
+    },
+    {
+      "name": "pulse",
+      "atFrame": 476,
+      "volume": 0.32
+    },
+    {
+      "name": "rattle",
+      "atFrame": 525,
+      "volume": 0.28
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 574,
+      "volume": 0.17
+    },
+    {
+      "name": "crosswind-gust-snap",
+      "atFrame": 583,
+      "volume": 0.33
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 663,
+      "volume": 0.16
+    },
+    {
+      "name": "water",
+      "atFrame": 706,
+      "volume": 0.14
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 729,
+      "volume": 0.17
+    },
+    {
+      "name": "pile-drive-thud",
+      "atFrame": 765,
+      "volume": 0.31
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 774,
+      "volume": 0.16
+    },
+    {
+      "name": "coating-shield-zing",
+      "atFrame": 789,
+      "volume": 0.33
+    },
+    {
+      "name": "tick",
+      "atFrame": 843,
+      "volume": 0.28
+    },
+    {
+      "name": "warn-beep-40",
+      "atFrame": 956,
+      "volume": 0.31
+    },
+    {
+      "name": "stop-alarm-80",
+      "atFrame": 1039,
+      "volume": 0.34
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1093,
+      "volume": 0.17
+    },
+    {
+      "name": "golden-sea-traffic-loop",
+      "atFrame": 1116,
+      "volume": 0.04
+    },
+    {
+      "name": "sparkle",
+      "atFrame": 1181,
+      "volume": 0.3
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 1203,
+      "volume": 0.15
+    },
+    {
+      "name": "warm-swell",
+      "atFrame": 1235,
+      "volume": 0.17
+    }
+  ]
+}
