@@ -4,6 +4,7 @@ Centang platform setelah video diunggah. File MP4 hanya ada di komputer ini, tid
 
 | Video | MP4 | Teks unggah | IG | TikTok | YouTube |
 |---|---|---|---|---|---|
+| Jalan Tol Bali Mandara, Teluk Benoa, Bali — Tol Tengah Laut 12,7 km dengan Jalur Motor dan Sensor Angin (`pov-3d`) | [MP4](jalan-tol-bali-mandara/out/jalan-tol-bali-mandara.mp4) | [UPLOAD.md](jalan-tol-bali-mandara/UPLOAD.md) | [ ] | [ ] | [ ] |
 | Longspan LRT Kuningan, Jakarta Selatan — Jembatan Kereta Beton Lengkung 148 Meter Tanpa Tiang Tengah (`pov-3d`) | [MP4](longspan-lrt-kuningan/out/longspan-lrt-kuningan.mp4) | [UPLOAD.md](longspan-lrt-kuningan/UPLOAD.md) | [ ] | [ ] | [ ] |
 | Rel Kereta Bergigi Ambarawa–Bedono, Kab. Semarang — Lokomotif Uap 31 Ton Mendaki Tanjakan 6,5% Lewat Rel Ketiga (`pov-3d`) | [MP4](rel-bergigi-ambarawa-bedono/out/rel-bergigi-ambarawa-bedono.mp4) | [UPLOAD.md](rel-bergigi-ambarawa-bedono/UPLOAD.md) | [ ] | [ ] | [ ] |
 | Sistem Irigasi Dujiangyan, Sichuan — Pengendali Banjir Tanpa Tembok Bendungan Sejak 256 SM (`pov-3d`) | [MP4](sistem-irigasi-dujiangyan/out/sistem-irigasi-dujiangyan.mp4) | [UPLOAD.md](sistem-irigasi-dujiangyan/UPLOAD.md) | [ ] | [ ] | [ ] |

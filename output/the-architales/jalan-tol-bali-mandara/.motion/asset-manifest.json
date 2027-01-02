@@ -1,0 +1,50 @@
+{
+  "project": "jalan-tol-bali-mandara",
+  "preset": "faceless-2d-cutout",
+  "staging": "pov-3d",
+  "tokensSource": ".motion/style-tokens.json",
+  "assets": [
+    {
+      "id": "building-shell-basic",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "Architectural shell primitives for toll gate canopy, concrete barrier walls, deck slabs, and sea-pile substructure across S01, S03, S04, S05"
+    },
+    {
+      "id": "room-module-basic",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "Coastal monitoring room walls and window opening in S02a and stilt-house analogy room in S04a"
+    },
+    {
+      "id": "flow-arrow-connector",
+      "source": "catalog",
+      "renderer": "svg",
+      "usage": "3D-projected tidal current arrows, blocked reclamation markers, salt corrosion droplets, and crosswind vectors in S03 and S04"
+    },
+    {
+      "id": "product-ui-panel",
+      "source": "catalog",
+      "renderer": "html-css",
+      "usage": "Technical inspection callouts for anti-corrosion pile coating in S04c and anemometer 40/80 km/h threshold panel in S04d"
+    },
+    {
+      "id": "benoa-worlds-3d",
+      "source": "src/pov/BenoaWorlds.tsx",
+      "renderer": "svg",
+      "usage": "Teluk Benoa open-sea 3D seascape with distant Bali coastline and mangrove edge, 12.7 km pile-slab sea highway with separated motorcycle lane and toll gate, coastal monitoring map room, coastal stilt-house analogy stage, and under-deck forest of 13,991 concrete spun piles"
+    },
+    {
+      "id": "benoa-props-3d",
+      "source": "src/pov/BenoaProps.tsx",
+      "renderer": "svg",
+      "usage": "Modern motorcycles and cars, rotating anemometer mast with 40/80 km/h gauge and red-white lane barriers, affineTo South Bali Y-route map (Nusa Dua - Ngurah Rai - Benoa) with 23 September 2013 plaque, 12.7 km ruler, crossed-out sea reclamation wall and salt corrosion particles, coastal stilt house miniature, 13,991 pile and 14-month markers, glowing anti-corrosion pile cutaway, >10 Tahun Karya Insinyur Indonesia badge, and mini citation card"
+    },
+    {
+      "id": "kit:Person",
+      "source": "src/art/Kit.tsx + src/pov/person.tsx",
+      "renderer": "svg",
+      "usage": "Modern faceless motorcycle riders (jacket and riding helmet, seated via sitFor and handAt on handlebars) in S01a, S03b, and S05a, and modern toll gate officer (navy work shirt and safety vest) in S04d"
+    }
+  ]
+}

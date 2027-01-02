@@ -1,0 +1,56 @@
+# Creative Brief: Jalan Tol Bali Mandara — Tol di Tengah Laut dengan Jalur Motor dan Sensor Angin
+
+## 1. Project Specifications
+- **Channel:** The Architales (`output/the-architales/`)
+- **Project slug:** `jalan-tol-bali-mandara`
+- **Topic:** Jalan Tol Bali Mandara di perairan Teluk Benoa, Provinsi Bali (menghubungkan Nusa Dua, Bandara Internasional Ngurah Rai, dan Pelabuhan Benoa; dikerjakan konsorsium BUMN Indonesia dalam masa konstruksi efektif 14 bulan pada 2012–2013 dan diresmikan 23 September 2013) — jalan tol atas laut sepanjang 12,7 kilometer yang berdiri di atas sekitar 14.000 tiang pancang beton tanpa menimbun perairan laut, satu-satunya jalan tol di Indonesia yang memiliki jalur khusus sepeda motor, serta dilengkapi sensor kecepatan angin (*anemometer*) yang memicu penutupan jalur motor saat angin melampaui 60 km/jam dan jalur mobil di atas 80 km/jam.
+- **Usulan topik alternatif (jika pemilik memilih lain):**
+  1. `jembatan-kota-intan` — Jembatan Kota Intan (Kota Tua, Jakarta, 1628): jembatan kayu jungkit (*ophaalbrug*) tertua di Indonesia sepanjang sekitar 30 meter yang bagian tengahnya dulu bisa terangkat ke udara tanpa mesin lewat balok pengimbang dan rantai agar kapal layar bisa melintas di bawahnya.
+  2. `monorel-gantung-wuppertal` — Monorel Gantung Wuppertal / *Schwebebahn* (Jerman, 1901): kereta api listrik sepanjang 13,3 kilometer (sekitar 10 kilometer di atas Sungai Wupper) yang melaju terbalik menggantung sekitar 12 meter di atas air selama lebih dari 125 tahun dengan gerbong yang sengaja dibuat mengayun saat berbelok.
+- **Pola data tayangan yang diikuti:** Video berkinerja terkuat dibanding umurnya di channel ini — Teknik Sosrobahu Jakarta (1.421 tayangan dalam 2 hari / ~710 per hari), Rel Bergigi Ambarawa (1.081 dalam 1 hari), Jembatan Cirahong (2.053 dalam 4 hari / ~513 per hari), Fondasi Cakar Ayam (1.513 dalam 3 hari / ~504 per hari), dan Jembatan Ampera (1.821 dalam 7 hari) — sama-sama mengangkat infrastruktur atau rekayasa nyata di Indonesia dengan satu paradoks fisik yang langsung terbayang dalam satu gambar serta kendaraan yang berinteraksi langsung dengan strukturnya. Sebaliknya, struktur statis seperti Atap GBK (832 dalam 6 hari / ~139 per hari) atau nama asing kurang akrab seperti Maeslantkering (1.023 dalam 3 hari / ~341 per hari) melaju lebih pelan.
+- **Formula:** Paradox Reveal, varian `kisah-sejarah` (default dari `motion-video-plugin/style-library/channel-defaults.json`, struktur 5 beat di `motion-scriptwriting/references/formats/kisah-sejarah.md`)
+- **Core conflict / misconception:** Banyak orang mengira sepeda motor mutlak dilarang masuk jalan tol di Indonesia, dan membangun jalan tol di tengah laut pasti harus menimbun laut dengan tanah reklamasi. Faktanya, Jalan Tol Bali Mandara sepanjang 12,7 kilometer berdiri di atas sekitar 14.000 tiang pancang beton agar arus pasang surut Teluk Benoa tetap mengalir, menyediakan jalur khusus sepeda motor terpisah di samping jalur mobil, dan memasang sensor angin (*anemometer*) untuk menutup jalur secara bertahap saat angin laut terlalu kencang.
+- **Target audience:** Penonton Indonesia usia 16–40 tahun yang menyukai arsitektur, rekayasa sipil, infrastruktur ikonik Indonesia, dan fakta teknik yang mudah dibayangkan dalam format video singkat.
+- **Platform:** YouTube Shorts, TikTok, Instagram Reels
+- **Aspect ratio:** `9:16` Portrait
+- **Resolution:** `1080x1920`
+- **Safe zones:** `top >= 220px, bottom >= 320px, side >= 40px`
+- **Target duration:** Maksimal 60 detik (~52–57 detik total termasuk jeda penutup 15–25 frame / ~0,5–0,8 detik; <= 1.800 frames @ 30fps; batas maksimal 60 detik dari pemilik menimpa default `kisah-sejarah` 60–70 detik)
+- **Voiceover:** Ya, Edge-TTS `id-ID-ArdiNeural` (aturan mesin ini: hanya Edge-TTS; tanpa OmniRoute, tanpa ElevenLabs, tanpa `.env.local`)
+- **Target TTS WPM:** ~140 WPM (~2,33 kata/detik, sesuai kecepatan nyata Edge-TTS), anggaran **120–130 kata** (~51–56 detik narasi + buffer akhir <= 0,8 detik agar total pasti <= 60 detik; dikalibrasi ulang dari durasi audio nyata via `ffprobe` di Gate 2/5)
+- **Burned-in captions:** Ya (`NarrationCaptions` dari `motion-kit`, 1–2 kata per tampilan, posisi tengah ~70% tinggi frame)
+
+## 2. Narrative Hook
+- **Hook archetype:** Inversion Hook (`formats/kisah-sejarah.md`, pernyataan fakta mengejutkan tanpa pembuka generik)
+- **Opening line (draft):** "Jalan tol di tengah laut Bali ini justru punya jalur khusus sepeda motor, tapi jalurnya langsung ditutup begitu sensor angin mendeteksi badai."
+- **Visual opportunity:** Layar membuka dari sudut jalan di atas perairan Teluk Benoa yang biru luas: pengendara motor melaju di jalur khusus berpagar beton tepat di samping mobil dan permukaan air laut terbuka, lalu angin laut bertiup kencang memutar mangkuk sensor anemometer di tepi tol hingga palang jalur motor turun.
+- **Curiosity anchor:** Bagaimana jalan tol sepanjang 12,7 kilometer bisa berdiri di tengah laut dalam 14 bulan tanpa menimbun perairan, sekaligus aman dilintasi sepeda motor di tengah hembusan angin laut?
+
+## 3. Lolos Tes Topik & Fakta Awal (untuk diverifikasi penuh di Gate 2)
+1. **Visual nyata terlihat kamera:** Ya. Peta lokasi segitiga Teluk Benoa (Nusa Dua–Bandara Ngurah Rai–Pelabuhan Benoa, Bali), jalur khusus sepeda motor berdampingan dengan jalur mobil di atas ombak terbuka, penyelaman kamera ke kolong dek memperlihatkan deretan sekitar 14.000 tiang pancang beton menancap ke dasar laut dengan arus pasang surut mengalir di antaranya, serta sensor angin (*anemometer*) dengan papan ambang 40 / 60 / 80 km/jam dan palang penutupan gerbang motor.
+2. **Sebab teknik dalam dua kalimat:** Ya. Alih-alih menimbun laut yang dapat menyumbat arus pasang surut Teluk Benoa dan merusak ekosistem mangrove sekitar, konsorsium insinyur Indonesia memancang sekitar 14.000 tiang beton pracetak ke dasar laut sebagai struktur panggung dalam waktu 14 bulan. Karena jalan tol terbuka penuh terhadap angin laut lintas bentang, jalur motor dipisahkan dinding beton dan dipantau sensor *anemometer* yang memberi peringatan pada 40 km/jam serta memicu penutupan jalur motor di atas 60 km/jam.
+3. **Analogi sehari-hari Indonesia:** Ya. Seperti rumah panggung di pesisir pantai yang berdiri di atas ribuan kaki tiang agar ombak pasang bebas mengalir di kolongnya, sambil dilengkapi kincir pengukur angin di tepi dermaga yang memberi tanda sebelum embusan kencang menjatuhkan pengendara motor.
+4. **Konsekuensi visual untuk payoff:** Ya. Diresmikan pada 23 September 2013 tepat menjelang KTT APEC Bali sebagai jalan tol atas laut pertama di Indonesia, Jalan Tol Bali Mandara kini dilintasi mobil dan sepeda motor setiap hari sekaligus menjadi tol laut buatan konsorsium BUMN Indonesia yang terus beroperasi lebih dari satu dekade.
+5. **Sumber awal & batas bukti untuk diverifikasi penuh di Gate 2:**
+   - Spesifikasi struktur resmi (panjang total 12,7 km, porsi bentang di atas laut vs darat, lebar jalur mobil dan jalur khusus motor, jumlah pasti sekitar 14.000 tiang pancang *spun pile*, kedalaman pemancangan ke dasar laut, dan spesifikasi beton tahan korosi air garam) — wajib diverifikasi dari dokumen BPJT Kementerian PUPR, PT Jasamarga Bali Tol (JBT), dan publikasi teknik sipil/akademis di Gate 2.
+   - Kronologi konstruksi 14 bulan (Maret 2012–pertengahan 2013), tanggal peresmian 23 September 2013, dan peran konsorsium BUMN pelaksana — wajib diverifikasi dari arsip Sekretariat Negara / Kementerian PUPR / PT Jasamarga Bali Tol.
+   - SOP ambang batas kecepatan angin *anemometer* (40 km/jam peringatan, >60 km/jam penutupan jalur sepeda motor, >80 km/jam penutupan jalur mobil) — wajib diverifikasi ke rilis resmi PT Jasamarga Bali Tol / BPJT (pastikan penulisan akurat bahwa petugas menutup jalur berdasarkan pembacaan sensor, bukan palang otomatis tanpa petugas).
+   - Dampak lingkungan terhadap hutan mangrove Taman Hutan Raya (Tahura) Ngurah Rai: sajikan secara berimbang bahwa sistem tiang pancang menghindari penimbunan laut penuh, tanpa mengklaim proyek bebas dampak lingkungan sama sekali.
+
+## 4. Visual & Motion Intent (not final style selection)
+- **Desired mood:** Cerah-terbuka khas pesisir Bali lalu tegang saat angin laut menerpa dan dingin-presisi saat membedah kolong laut: biru-hangat Teluk Benoa saat membuka pengendara motor melaju di atas ombak, biru-kelabu tegang saat awan angin kencang datang dan menguji keseimbangan pengendara serta keganasan air laut bergaram, jernih-teknis di bawah dek saat membedah deretan ribuan tiang pancang dan sistem ambang sensor anemometer, lalu hangat keemasan senja Bali saat arus motor dan mobil melaju mulus hari ini.
+- **Staging:** `pov-3d` (disetujui pemilik di Gate 1; alternatif `stage-2d`, serta pilihan tambahan `cel-3d` dengan peringatan berat dan lama).
+  - **Alasan `pov-3d`:** Cerita berlangsung di ruang nyata terbuka yang bisa dimasuki penonton (jalur sepeda motor di atas laut Teluk Benoa dan kolong jembatan di antara deretan tiang pancang), sudut pandang dari dalam jalur motor hingga menyelam ke bawah dek menuntut ruang tiga dimensi, dan bentangan panjang 12,7 km di atas permukaan laut terbuka membawa drama utama pada adegan pembuka maupun klimaksnya.
+- **Motion package:** `explorer-2-5d` (default dari `style-library/channel-defaults.json`)
+- **Preferred camera presets:** none (pov-3d, world shots at Gate 4)
+- **Preferred object motion presets:** `puppet-sway`, `spring-pop`, `pulse-ripple` (default dari `style-library/channel-defaults.json`)
+- **Sound:** Musik bed rendah sintetis, naik di titik balik dan payoff. SFX di tiap aksi fisik (deru mesin sepeda motor dan mobil, desau angin laut kencang, bunyi tiang pancang menghujam dasar laut, putaran dan bunyi peringatan sensor anemometer, bunyi palang gerbang menutup). (default dari `style-library/channel-defaults.json`)
+- **Visual references:** `output/the-architales/_look-reference` (acuan tampilan dan tempo saja; seluruh adegan ditulis baru dari storyboard Jalan Tol Bali Mandara).
+- **Must preserve:** Karakter tanpa wajah, badge `THE ARCHITALES` dan judul cover dari frame 0 (`CoverBadge`), caption `NarrationCaptions` 1–2 kata, peta lokasi Teluk Benoa Bali di awal, angka teknik (12,7 km, ~14.000 tiang pancang, 14 bulan, 40/60/80 km/jam) jadi properti dengan pembanding skala pengendara motor dan mobil nyata, ruang 3D bertekstur (`pov-3d` + `Texture`) atau 4–7 bidang kedalaman (`DepthStage`) bila `stage-2d`, tekstur buku cerita hanya di set (bukan di tokoh/caption/kartu), serta pakaian figur pengendara motor dan pekerja/insinyur proyek Indonesia modern yang wajar di `motion-kit/art/costumes.ts`.
+- **Must avoid:** Meniru gaya lama `_legacy` (TimeForge, stickman, atau latar perkamen lama), menyalin struktur adegan `tes-edge-15s`/`tes-edge-15s-3d`/`_look-reference`, wajah karikatur tokoh nyata, klaim superlatif tanpa sumber ("terpanjang di dunia" atau "nol dampak lingkungan"), pola kalimat AI ("bukan X, tapi Y"), dan outro/ajakan follow generik.
+
+Style preset selection and token values are resolved separately in `.motion/style-selection.yaml`, `.motion/style-direction.md`, and `.motion/style-tokens.json`.
+
+## 5. Sign-Off
+- **Status:** APPROVED (Gate 1; staging dikunci ke `pov-3d`)
+- **Date:** 2027-01-02
